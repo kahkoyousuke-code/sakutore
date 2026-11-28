@@ -7,6 +7,7 @@ import {
   pushupLoadRows,
 } from "@/lib/bodyweightStandards";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import GearPick from "@/components/GearPick";
 
 export const metadata = pageMetadata({
@@ -274,6 +275,8 @@ export default function ChestHomePage() {
                 </ul>
               </div>
             </section>
+
+            <RelatedLinks slug="chest-home" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

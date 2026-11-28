@@ -58,7 +58,7 @@ npm run seo:report
 - **数字は `src/lib/` が単一ソース。** CLAUDE.md の「絶対に守るルール」を読むこと。
   記事に数字を書く前に、該当モジュールがあるか探す
 - **数字が小さいうちに動かさない。** 表示回数が2桁前半のクエリは偶然で上下する
-- 記事を追加したら `src/app/column/page.tsx` の一覧と `seo.config.mjs` の `keywords` にも足す
+- 記事を追加したら `src/lib/columns.ts` の一覧と `seo.config.mjs` の `keywords` にも足す
 
 ## 検証してから PR を出す
 

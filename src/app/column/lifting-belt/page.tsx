@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import GearPick from "@/components/GearPick";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import {
   BELT_START_RATIO,
   MEN_WEIGHTS,
@@ -294,6 +295,8 @@ export default function LiftingBeltPage() {
                 ベルトありの記録となしの記録は、比べないでください。<span className="font-bold">使い始めた日から、記録に「ベルトあり」と書いて区別しておく</span>のが基本です。ありはあり同士、なしはなし同士で比べれば、伸びたのか道具が変わっただけなのかを取り違えません。
               </p>
             </section>
+
+            <RelatedLinks slug="lifting-belt" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

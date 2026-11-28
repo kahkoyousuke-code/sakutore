@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import {
   LEVEL_STEP_PERIOD,
   MEN_WEIGHTS,
@@ -289,6 +290,8 @@ export default function SquatWeightLevelPage() {
                 表の上ではそうなります。ただし体重が増えれば扱える重量も上がるので、<span className="font-bold">増量しながら重量が伸びていれば位置は維持されます。</span>減量中に重量だけ維持できた場合は、体重比が上がるぶん位置が上がります。
               </p>
             </section>
+
+            <RelatedLinks slug="squat-weight-level" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

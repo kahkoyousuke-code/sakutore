@@ -5,6 +5,7 @@ import { DAY_ORDER } from "@/lib/dayOrder";
 import { BAR_KG, warmupSets } from "@/lib/strengthStandards";
 import { SESSION_FLOW, SESSION_FLOW_TOTAL, aboutMinutes, flowTime } from "@/lib/sessionPlan";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SessionFlowDiagram from "@/components/diagrams/SessionFlowDiagram";
 
@@ -374,6 +375,8 @@ export default function TrainingOrderPage() {
                 にあります。
               </p>
             </section>
+
+            <RelatedLinks slug="training-order" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

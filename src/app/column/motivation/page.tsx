@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "筋トレのモチベーション維持法｜意志ではなく仕組みで続ける - サクトレ",
@@ -298,6 +299,8 @@ export default function MotivationPage() {
                 </div>
               </div>
             </section>
+
+            <RelatedLinks slug="motivation" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

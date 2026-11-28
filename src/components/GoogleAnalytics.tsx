@@ -69,6 +69,18 @@ function AffiliateClickTracker() {
         return;
       }
 
+      // 記事内の「合わせて読みたい」（RelatedLinks）からの回遊
+      const relatedFrom =
+        anchor.closest<HTMLElement>("[data-related-from]")?.dataset.relatedFrom;
+      if (relatedFrom) {
+        window.gtag("event", "related_click", {
+          from: relatedFrom,
+          to: url.pathname,
+          transport_type: "beacon",
+        });
+        return;
+      }
+
       const program = affiliateProgram(url);
       if (!program) return;
 

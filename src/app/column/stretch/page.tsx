@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "筋トレ前後のストレッチ｜前に静的ストレッチをしてはいけない理由 - サクトレ",
@@ -285,6 +286,8 @@ export default function StretchPage() {
                 にまとめています。
               </p>
             </section>
+
+            <RelatedLinks slug="stretch" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

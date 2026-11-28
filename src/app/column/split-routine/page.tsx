@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import { recoveryRows, recoveryFor } from "@/lib/recoveryStandards";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SplitWeekCalendar, { type SplitDay } from "@/components/diagrams/SplitWeekCalendar";
@@ -249,6 +250,8 @@ export default function SplitRoutinePage() {
                 </div>
               </div>
             </section>
+
+            <RelatedLinks slug="split-routine" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

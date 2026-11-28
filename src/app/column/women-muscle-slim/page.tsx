@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "女性が筋トレしても「太くならない」理由｜張りの正体はむくみ - サクトレ",
@@ -193,6 +194,8 @@ export default function WomenMuscleSlimPage() {
                 </ul>
               </div>
             </section>
+
+            <RelatedLinks slug="women-muscle-slim" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

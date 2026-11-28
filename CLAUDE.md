@@ -74,7 +74,8 @@ Next.js 14 App Router / TypeScript / React 18 / Tailwind CSS 3.4 / Anthropic SDK
 1. `pageMetadata({ title, description, path })` で metadata をエクスポート（直書きしない）
 2. `AuthorBox` を記事末尾に置く（全記事に設置済み。E-E-A-Tの一貫性のため例外を作らない）
 3. `ShareButtons` を置く
-4. **`src/app/column/page.tsx` のリストに `href` / `title` / `description` を追記**（忘れると内部リンクが張られず、Googleに発見されない）
+4. **`src/lib/columns.ts` のリストに `href` / `title` / `description` を追記**（コラム一覧ページの単一ソース。忘れると内部リンクが張られず、Googleに発見されない）
+4.5. **「合わせて読みたい」を置く**：`src/lib/relatedLinks.ts` の `RELATED` に `"<slug>": [3本]` を足し、記事の「まとめ」セクションの直前に `<RelatedLinks slug="<slug>" />` を置く（エントリが無いとビルドが止まる）。3本は「読み終えた人が次に持つ疑問」に答えるページを手で選ぶ。ツール（`/weight-checker` など）も選べる。関連の深い既存記事の3本に新記事を入れることも検討する
 5. `src/app/sitemap.ts` は `src/app/column` を読んで自動生成するので**追記不要**。ただし **`src/lib/lastModified.ts` に `"/column/<slug>": "公開日"` を足す**（無いとビルドが止まる）。既存記事の本文・表・数字・リンクを変えたときも、そのページの日付だけを更新する。見た目だけの変更では動かさない。共通モジュールの数字を変えたら、数字が動いたページの日付を更新する（全ページに同じ日付を付けると、Googleが lastmod を信用しなくなる）
 6. 悩み系（ダイエット・40代・リバウンド等）の記事なら `RizapCta`（`lead` propで記事ごとの導線文）をまとめ直後に置く
 6.5. **図解を入れる**：仕組み・順番・時間の変化・比率・器具の位置関係など、文章と表だけでは伝わりにくい箇所があれば図にする（`diagram-master` エージェントを使ってよい）。目安は1記事1〜2枚、無理に入れない

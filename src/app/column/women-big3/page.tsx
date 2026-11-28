@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import Big3RatioBars from "@/components/diagrams/Big3RatioBars";
 import {
@@ -262,6 +263,8 @@ export default function WomenBig3Page() {
                 で説明しています。
               </p>
             </section>
+
+            <RelatedLinks slug="women-big3" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import { recoveryFor } from "@/lib/recoveryStandards";
 import { dumbbellWeight, formatDumbbell } from "@/lib/dumbbellStandards";
 
@@ -299,6 +300,8 @@ export default function ArmTrainingPage() {
                 に書いています。二の腕を引き締めたい場合も、鍛えるのは三頭筋のほうです。
               </p>
             </section>
+
+            <RelatedLinks slug="arm-training" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

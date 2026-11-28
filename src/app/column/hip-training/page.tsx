@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import RizapCta from "@/components/RizapCta";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import { recoveryFor } from "@/lib/recoveryStandards";
 import {
   rowsFor,
@@ -362,6 +363,8 @@ export default function HipTrainingPage() {
                 にまとめました。
               </p>
             </section>
+
+            <RelatedLinks slug="hip-training" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

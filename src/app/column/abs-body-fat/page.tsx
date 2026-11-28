@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import RizapCta from "@/components/RizapCta";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import BodyCompositionBars from "@/components/diagrams/BodyCompositionBars";
 import {
@@ -364,6 +365,8 @@ export default function AbsBodyFatPage() {
                 にまとめています。
               </p>
             </section>
+
+            <RelatedLinks slug="abs-body-fat" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

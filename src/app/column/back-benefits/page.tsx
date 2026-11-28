@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "背中を鍛えるべき3つの理由｜引く方向で鍛わる場所が変わる - サクトレ",
@@ -282,6 +283,8 @@ export default function BackBenefitsPage() {
                 にまとめました。懸垂は体重の100%を引く種目なので、できないのが普通です。
               </p>
             </section>
+
+            <RelatedLinks slug="back-benefits" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

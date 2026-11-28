@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import GearPick from "@/components/GearPick";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import {
   MEN_WEIGHTS,
   WOMEN_WEIGHTS,
@@ -323,6 +324,8 @@ export default function DumbbellPressLevelPage() {
                 {formatDumbbell(25)}前後を10回が目安です。
               </p>
             </section>
+
+            <RelatedLinks slug="dumbbell-press-level" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

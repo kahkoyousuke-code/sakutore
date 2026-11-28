@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import DeltoidPartsDiagram from "@/components/diagrams/DeltoidPartsDiagram";
 import { dayOrderFor } from "@/lib/dayOrder";
@@ -335,6 +336,8 @@ export default function LegTrainingPage() {
                 痛みが出たら、その日はその動きを中止してください。しゃがむと膝が内側に入るなら、足首の硬さや、お尻まわりの力不足が関わっていることがあります。まず重さを落として、膝とつま先を同じ方向に向けたまま、痛みの出ない深さで動きを確かめてください。重さを落としても痛むときや、痛みが続くときは、整形外科を受診してください。
               </p>
             </section>
+
+            <RelatedLinks slug="leg-training" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import PullupStepsStaircase from "@/components/diagrams/PullupStepsStaircase";
 import { absSteps, ABS_STEP_GOAL, ABS_STEP_FLOOR, pullupSteps } from "@/lib/bodyweightStandards";
@@ -178,6 +179,8 @@ export default function AbsTrainingPage() {
                 膝をついたまま、転がす距離を短くしてください。腰が反る手前で止めるのが正しい使い方です。それでもきついなら、レッグレイズに戻り、{ABS_STEP_GOAL}が楽にできるまで続けて構いません。
               </p>
             </section>
+
+            <RelatedLinks slug="abs-training" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import GearPick from "@/components/GearPick";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "デッドリフトで握力が足りない・持たないときの対処｜握り方3種類とパワーグリップ - サクトレ",
@@ -302,6 +303,8 @@ export default function DeadliftGripPage() {
                 手のひらの真ん中でバーを握ると、引いた瞬間にバーが指のほうへずれて皮が寄り、マメができやすくなります。<span className="font-bold">最初から指の付け根あたり（手のひらとの境目のすぐ指先側）にバーを引っかけて握る</span>と、皮が寄りにくくなります。痛みが強いときや皮がめくれたときは、治るまで素手のセットは休んでください。
               </p>
             </section>
+
+            <RelatedLinks slug="deadlift-grip" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

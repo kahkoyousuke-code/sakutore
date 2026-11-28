@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import { GOAL_ZONES, SET_RESERVE_REPS, SET_SCHEMES } from "@/lib/strengthStandards";
 
 export const metadata = pageMetadata({
@@ -206,6 +207,8 @@ export default function RestIntervalPage() {
                 必要です。腕立て伏せや懸垂でも、限界近くまでやるなら、1セット15回以上できる場合でも{size.rest}休んで、次のセットで回数がそろうか確かめてください。
               </p>
             </section>
+
+            <RelatedLinks slug="rest-interval" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>

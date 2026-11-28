@@ -3,6 +3,7 @@ import { FAT_KCAL_PER_KG, formatKcal } from "@/lib/fatConversion";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "筋トレとお酒の付き合い方｜種類別カロリー比較表つき - サクトレ",
@@ -249,6 +250,8 @@ export default function AlcoholPage() {
                 </ul>
               </div>
             </section>
+
+            <RelatedLinks slug="alcohol" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

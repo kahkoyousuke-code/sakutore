@@ -131,7 +131,7 @@ npm run seo:report
 - `title` は 32文字前後まで。検索結果で切られる。`- サクトレ` の手前が本体なので、
   クエリに当たる語は**前半**に置く
 - `description` は 80〜120字。記事で答える具体的な論点を入れる（「〜を解説します」だけにしない）
-- 記事一覧（`src/app/column/page.tsx`）の `title` / `description` も揃えるかは内容で判断する
+- 記事一覧（`src/lib/columns.ts`）の `title` / `description` も揃えるかは内容で判断する
 
 ### 本文に加筆するとき
 
@@ -143,7 +143,7 @@ npm run seo:report
 
 1. **先に競合の混雑度を見る**（`docs/column-backlog.md` の「どれを先に書くかの基準」）
 2. `docs/column-backlog.md` に候補として足す
-3. 書いたら `src/app/column/page.tsx` の一覧に追記（忘れると内部リンクが張られない）
+3. 書いたら `src/lib/columns.ts` の一覧に追記（忘れると内部リンクが張られない）
 4. `seo.config.mjs` の `keywords` にその記事のキーワードを足す
 
 レポートのクエリをそのまま記事のテーマにしない。クエリは検索窓に打たれた言葉で、

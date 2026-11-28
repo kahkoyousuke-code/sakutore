@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import ProgressionStairs from "@/components/diagrams/ProgressionStairs";
 import {
@@ -311,6 +312,8 @@ export default function SetsAndRepsPage() {
                 ダンベル種目やショルダープレスのように扱う重さが軽い種目は、{WEIGHT_STEP_KG}kgでも上げ幅が大きすぎることがあります。その場合は、重さを変えずに回数を1回ずつ増やし、決めた回数より{SET_RESERVE_REPS}回多くできるようになってから上げてください。
               </p>
             </section>
+
+            <RelatedLinks slug="sets-and-reps" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

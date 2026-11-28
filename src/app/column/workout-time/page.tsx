@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SessionFlowDiagram from "@/components/diagrams/SessionFlowDiagram";
 import { SET_SCHEMES } from "@/lib/strengthStandards";
@@ -252,6 +253,8 @@ export default function WorkoutTimePage() {
                 考え方は同じです。自宅でやる自重やダンベルの種目は、3セット・休憩{SET_SCHEMES.find((x) => x.label === "3×10")!.rest}で組むことが多いので、1種目あたりの時間は表の3×8・3×10の行（{range(threeByTen)}）が目安になります。
               </p>
             </section>
+
+            <RelatedLinks slug="workout-time" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SessionFlowDiagram from "@/components/diagrams/SessionFlowDiagram";
 import {
@@ -315,6 +316,8 @@ export default function PlateauPage() {
                 減量中なら普通です。体重が減ると、扱える重さも伸びにくくなります。重量を保てているなら、筋肉を残せているサインのひとつです。
               </p>
             </section>
+
+            <RelatedLinks slug="plateau" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

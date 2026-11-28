@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import PushupPostures from "@/components/diagrams/PushupPostures";
 import {
@@ -421,6 +422,8 @@ export default function PushupPullupAveragePage() {
                 にまとめています。
               </p>
             </section>
+
+            <RelatedLinks slug="pushup-pullup-average" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

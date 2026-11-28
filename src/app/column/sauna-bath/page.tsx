@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SessionFlowDiagram from "@/components/diagrams/SessionFlowDiagram";
 
@@ -284,6 +285,8 @@ export default function SaunaBathPage() {
                 <li>・消費者庁（2024年6月）サウナ浴での事故に注意</li>
               </ul>
             </section>
+
+            <RelatedLinks slug="sauna-bath" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import GearPick from "@/components/GearPick";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import {
   BELT_START_RATIO,
   LEVEL_STEP_PERIOD,
@@ -351,6 +352,8 @@ export default function DeadliftWeightLevelPage() {
                 にあります。
               </p>
             </section>
+
+            <RelatedLinks slug="deadlift-weight-level" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

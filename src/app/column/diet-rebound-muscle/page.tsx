@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import RizapCta from "@/components/RizapCta";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import ReboundLoopDiagram from "@/components/diagrams/ReboundLoopDiagram";
@@ -261,6 +262,8 @@ export default function DietReboundMusclePage() {
                 </div>
               </div>
             </section>
+
+            <RelatedLinks slug="diet-rebound-muscle" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

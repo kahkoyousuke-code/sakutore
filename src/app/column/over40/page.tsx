@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import RizapCta from "@/components/RizapCta";
 
 export const metadata = pageMetadata({
@@ -221,6 +222,8 @@ export default function Over40Page() {
                 </div>
               </div>
             </section>
+
+            <RelatedLinks slug="over40" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

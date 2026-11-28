@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SupercompensationDiagram from "@/components/diagrams/SupercompensationDiagram";
 import { recoveryFor } from "@/lib/recoveryStandards";
@@ -238,6 +239,8 @@ export default function RestPage() {
                 で概算できます。
               </p>
             </section>
+
+            <RelatedLinks slug="rest" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

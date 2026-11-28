@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import {
   LEVEL_STEP_PERIOD,
   MEN_WEIGHTS,
@@ -307,6 +308,8 @@ export default function Big3TotalPage() {
                 <span className="font-bold">デッドリフト</span>です。3種目の中で最も重い重量を扱えるぶん、同じ割合の伸びでも合計への上乗せが大きくなります。始めて半年ほどで体重の1.5倍に届く人も珍しくありません。
               </p>
             </section>
+
+            <RelatedLinks slug="big3-total" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

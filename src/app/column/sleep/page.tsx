@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import BedtimeCountdown from "@/components/diagrams/BedtimeCountdown";
 
@@ -260,6 +261,8 @@ export default function SleepPage() {
                 ただし、軽いストレッチやヨガであれば就寝前でも問題なく、むしろ副交感神経を優位にしてリラックス効果があります。
               </p>
             </section>
+
+            <RelatedLinks slug="sleep" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

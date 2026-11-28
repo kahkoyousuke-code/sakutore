@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import { AUTHOR } from "@/lib/author";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import SisterArticleCard from "@/components/SisterArticleCard";
 import GearPick from "@/components/GearPick";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
@@ -765,6 +766,8 @@ export default function StrengthStandardsPage() {
                 productIds={["alloutNylonBelt", "alloutPowerGrip"]}
               />
             </section>
+
+            <RelatedLinks slug="strength-standards" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

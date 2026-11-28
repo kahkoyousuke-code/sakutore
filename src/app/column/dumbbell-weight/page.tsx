@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import GearPick from "@/components/GearPick";
 import {
   DUMBBELL_LEVELS,
@@ -337,6 +338,8 @@ export default function DumbbellWeightPage() {
                 床に置く音が問題になります。<span className="font-bold">厚めのマットは必須</span>で、そのうえで「床に落とさない種目」を選んでください。寝て行うプレス系より、立って行うショルダープレスやカール、ロウのほうが安全です。
               </p>
             </section>
+
+            <RelatedLinks slug="dumbbell-weight" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

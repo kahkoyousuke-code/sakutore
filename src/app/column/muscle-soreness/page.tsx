@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SorenessCurveDiagram from "@/components/diagrams/SorenessCurveDiagram";
 import {
@@ -383,6 +384,8 @@ export default function MuscleSorenessPage() {
                 痛みが消えるわけではありませんが、<span className="font-bold">材料が足りていない状態よりは回復が進みます。</span>体重1kgあたり1.6〜2.2gを目安に、1日を通して足りているかを見てください。
               </p>
             </section>
+
+            <RelatedLinks slug="muscle-soreness" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

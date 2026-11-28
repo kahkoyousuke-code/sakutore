@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import { GOAL_ZONES } from "@/lib/strengthStandards";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "筋トレ初心者が最初にやるべき5つのこと｜種目表・負荷設定表つき - サクトレ",
@@ -223,6 +224,8 @@ export default function BeginnerGuidePage() {
                 また、トレーニング記録をつけることでモチベーションを維持しやすくなります。前回より1回でも多くできた、重量を少し増やせたなど、小さな成長を実感することが継続の原動力になります。
               </p>
             </section>
+
+            <RelatedLinks slug="beginner-guide" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

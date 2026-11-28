@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import GearPick from "@/components/GearPick";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import LiftLevelScale from "@/components/diagrams/LiftLevelScale";
@@ -636,6 +637,8 @@ export default function DeadliftAveragePage() {
                 へどうぞ。合計に占める割合はデッドリフトが最も大きいので、合計を伸ばしたいならこの種目が主役になります。
               </p>
             </section>
+
+            <RelatedLinks slug="deadlift-average" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

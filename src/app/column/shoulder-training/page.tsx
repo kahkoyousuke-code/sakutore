@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import DeltoidPartsDiagram from "@/components/diagrams/DeltoidPartsDiagram";
 import {
@@ -279,6 +280,8 @@ export default function ShoulderTrainingPage() {
                 動かすと鋭く痛むときや、セット中に痛みが強くなるときは、その日は肩の種目を中止してください。違和感程度なら、重さを下げる、下ろす深さを浅くする、サイドレイズは肩の高さより上げない、といった調整をして様子を見てください。痛みが数日続く、夜に痛んで目が覚める、腕が上がらない、しびれるといった場合は、整形外科を受診してください。
               </p>
             </section>
+
+            <RelatedLinks slug="shoulder-training" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

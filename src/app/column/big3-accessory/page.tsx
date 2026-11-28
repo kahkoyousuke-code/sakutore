@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import { LIFTS, type LiftId } from "@/lib/strengthStandards";
 
 export const metadata = pageMetadata({
@@ -303,6 +304,8 @@ export default function Big3AccessoryPage() {
                 そうとは限りません。補助種目が多すぎると、疲れが抜けないままBIG3の日が来て、メイン種目の重量が落ちやすくなります。<span className="font-bold">増やすより、止まる場所に合った1〜2種目に絞る</span>ほうが確実です。
               </p>
             </section>
+
+            <RelatedLinks slug="big3-accessory" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

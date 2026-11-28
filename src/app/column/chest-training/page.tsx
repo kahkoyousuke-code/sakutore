@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import DeltoidPartsDiagram from "@/components/diagrams/DeltoidPartsDiagram";
 import { dayOrderFor } from "@/lib/dayOrder";
@@ -330,6 +331,8 @@ export default function ChestTrainingPage() {
                 どちらでも胸は鍛えられます。ダンベルは可動域を広く取れ、マシンは一人でも安全に追い込めます。初めはマシンで動きを覚え、慣れてきたらダンベルを足す、という順番でもかまいません。
               </p>
             </section>
+
+            <RelatedLinks slug="chest-training" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>

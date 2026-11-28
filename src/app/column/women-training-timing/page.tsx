@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "筋トレは朝と夜どっち？｜時間帯別メリット比較表 - サクトレ",
@@ -194,6 +195,8 @@ export default function WomenTrainingTimingPage() {
                 </div>
               </div>
             </section>
+
+            <RelatedLinks slug="women-training-timing" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

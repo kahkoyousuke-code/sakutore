@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import { AUTHOR_LIFTS } from "@/lib/author";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import LevelLadderChart from "@/components/diagrams/LevelLadderChart";
@@ -304,6 +305,8 @@ export default function Big3ProgressPage() {
                 」にあります。
               </p>
             </section>
+
+            <RelatedLinks slug="big3-progress" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>

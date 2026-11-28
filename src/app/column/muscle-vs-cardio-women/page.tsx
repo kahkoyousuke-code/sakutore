@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "脂肪燃焼は筋トレと有酸素どっち？｜消費カロリー比較表つき - サクトレ",
@@ -203,6 +204,8 @@ export default function MuscleVsCardioWomenPage() {
                 </div>
               </div>
             </section>
+
+            <RelatedLinks slug="muscle-vs-cardio-women" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

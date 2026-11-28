@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import RelatedLinks from "@/components/RelatedLinks";
 import GearPick from "@/components/GearPick";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import PowerRackHeights from "@/components/diagrams/PowerRackHeights";
@@ -288,6 +289,8 @@ export default function PowerRackPage() {
                 デッドリフトは床から引く種目なので、ラックの中でやる必要はありません。混んでいる時間にラックを使うと、スクワットやベンチプレスをしたい人が待つことになります。デッドリフト用の台（プラットフォーム）があるなら、そちらを使ってください。
               </p>
             </section>
+
+            <RelatedLinks slug="power-rack" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">

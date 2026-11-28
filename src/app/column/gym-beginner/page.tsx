@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import { GOAL_ZONES } from "@/lib/strengthStandards";
+import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata = pageMetadata({
   title: "ジム初心者が最初にやるべきマシン5選｜回る順番つき - サクトレ",
@@ -258,6 +259,8 @@ export default function GymBeginnerPage() {
                 にまとめています。
               </p>
             </section>
+
+            <RelatedLinks slug="gym-beginner" />
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
