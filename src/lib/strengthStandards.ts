@@ -27,13 +27,61 @@ export type LiftId = "bench" | "squat" | "deadlift";
 export const MEN_WEIGHTS = [50, 60, 70, 80, 90, 100];
 export const WOMEN_WEIGHTS = [45, 50, 55, 60, 65];
 
+/**
+ * 次のレベルに上がるまでの期間（月）。[短いほう, 長いほう]。
+ * 上級者→エリートは幅を決められないので null（文章は LEVEL_STEP_PERIOD の文言を使う）。
+ */
+export const LEVEL_STEP_MONTHS: Record<Level, readonly [number, number] | null> = {
+  未経験: [6, 12],
+  初心者: [12, 24],
+  中級者: [36, 60],
+  上級者: null,
+  エリート: null,
+};
+
+/** 月数を「6ヶ月」「1年」「1年半」の形にする。 */
+export const formatMonths = (m: number) => {
+  if (m < 12) return `${m}ヶ月`;
+  const years = Math.floor(m / 12);
+  const rest = m % 12;
+  if (rest === 0) return `${years}年`;
+  if (rest === 6) return `${years}年半`;
+  return `${years}年${rest}ヶ月`;
+};
+
+/** [短いほう, 長いほう] の月数を「約6ヶ月〜1年」「約1〜2年」の形にする。 */
+export const formatMonthRange = ([a, b]: readonly [number, number], about = true) => {
+  const head = about ? "約" : "";
+  if (a % 12 === 0 && b % 12 === 0) return `${head}${a / 12}〜${b / 12}年`;
+  return `${head}${formatMonths(a)}〜${formatMonths(b)}`;
+};
+
 /** How long the step up to the next level typically takes. */
 export const LEVEL_STEP_PERIOD: Record<Level, string | null> = {
-  未経験: "約6ヶ月〜1年",
-  初心者: "約1〜2年",
-  中級者: "約3〜5年",
+  未経験: formatMonthRange(LEVEL_STEP_MONTHS.未経験!),
+  初心者: formatMonthRange(LEVEL_STEP_MONTHS.初心者!),
+  中級者: formatMonthRange(LEVEL_STEP_MONTHS.中級者!),
   上級者: "数年〜（到達者はごく一部）",
   エリート: null,
+};
+
+const LEVEL_ORDER: Level[] = ["未経験", "初心者", "中級者", "上級者", "エリート"];
+
+/**
+ * 始めてから、そのレベルに届くまでの期間（月）。LEVEL_STEP_MONTHS を下から足し上げたもの。
+ * 未経験は [0, 0]（始めた時点）。途中に null の段があるレベルは null。
+ */
+export const levelArrivalMonths = (level: Level): readonly [number, number] | null => {
+  let lo = 0;
+  let hi = 0;
+  for (const lv of LEVEL_ORDER) {
+    if (lv === level) return [lo, hi];
+    const step = LEVEL_STEP_MONTHS[lv];
+    if (!step) return null;
+    lo += step[0];
+    hi += step[1];
+  }
+  return null;
 };
 
 // Notes that mention time must read from LEVEL_STEP_PERIOD, so a page that

@@ -131,6 +131,10 @@ export default function PlateauPage() {
                 <Link href="/weight-checker" className="text-orange-600 font-bold underline">
                   適正重量チェッカー
                 </Link>
+                で、始めてから何年でどのレベルに届くかは
+                <Link href="/column/big3-progress" className="text-orange-600 font-bold underline">
+                  筋トレ1年でベンチプレスは何kg？
+                </Link>
                 で確かめられます。
               </p>
               <p className="mt-2">

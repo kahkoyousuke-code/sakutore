@@ -72,8 +72,8 @@
 
 **食事・栄養・サプリの話は書かない。** 食事は姉妹サイトのサクメシ、サプリはサクサプの領域（2026-11-22 決定。下の「見送り」に移した4件を参照）。サクトレはトレーニングのやり方・重さ・器具に絞る。
 
-- [ ] BIG3は1年でどこまで伸びる？（レベルごとの到達期間）— 狙うクエリ `ベンチプレス 1年 何キロ`・`筋トレ 1年 ベンチ`・`スクワット 半年`。重量目安の領域の隣で、専用ページが無い。期間は `strengthStandards.ts` の `LEVEL_STEP_PERIOD`／`LEVEL_EXPERIENCE` だけで書き、新しい期間の数字を作らない。`/column/plateau`（「本当に止まっているか」を同じ期間で確かめる節）と `/column/10years` と食い違わせない。角度は「今のペースは普通か」に絞り、停滞の対処は plateau に任せる（2026-11-25 追加）
 - [ ] ラットプルダウンは何kg？（体重比の目安）— 狙うクエリ `ラットプルダウン 重量 目安`・`ラットプルダウン 体重 何割`。背中の記事（home-back・back-benefits）は自宅とダンベル中心で、マシンの重さの受け皿が無い。`bodyweightStandards.ts` の `LAT_PULLDOWN_TO_PULLUP_RATIO`（懸垂の前の目印）と `/column/pullup-progression` の値と食い違わせない。**レベル別の体重比は今のモジュールに無い**ので、書く前に条件を固定した「サクトレの基準」としてモジュールに足せるか（一次出典か既存の比率から導けるか）を確かめ、足せなければ見送る（2026-11-25 追加）
+- [ ] セット間の休憩（インターバル）は何分？ — 狙うクエリ `筋トレ インターバル 何分`・`セット間 休憩 時間`・`ベンチプレス インターバル`。休憩だけを扱う専用ページが無い（`/column/rest` は日単位の休息）。値は `strengthStandards.ts` の `SET_SCHEMES`（restMin/restMax）と `sessionPlan.ts` から読み、`beginner-guide` の目的別の表（30〜60秒の行は SET_SCHEMES に無いので、書くならモジュールに足してから）・`sets-and-reps`・`workout-time` と食い違わせない。角度は「型ごとに何分か・短くするとどうなるか・時間がない日の詰め方」（2026-11-30 追加）
 
 ## 見送り（理由つき）
 
@@ -134,3 +134,4 @@
 - [x] BIG3のウォームアップ（アップセットの重さと回数） → `/column/warmup-sets`（2026-11-23公開。領域内の隣接候補から。アップの割合は training-order の例（本番80kg → バーだけ10回・40kg×5回・60kg×3回）と同じ「バーだけ・50%・75%」を `strengthStandards.ts` の `WARMUP_STEPS`／`warmupSets()` に置き、training-order の例もそこから読むようにした。プレートの丸めは `toPlate`）
 - [x] 筋トレ1回は何分やればいいか → `/column/workout-time`（2026-11-25公開。領域外リストから。training-order の時間配分（60分）を `src/lib/sessionPlan.ts` に移して両方から読むようにし、1種目の時間は「セット数×（1セット1分＋休憩）」、休憩は `SET_SCHEMES` の数字から出した。削る順番は sets-and-reps の FAQ（メインの5×5を守ってほかを減らす）に合わせた。training-order の「30分しかない日は4と6を削る」は計算すると40分になっていたので直した）
 - [x] ジムで胸を鍛える（ベンチ以外の種目と重さ）→ `/column/chest-training`（2026-11-27公開。領域外リストから。ネタ帳の注記どおり title に「平均」「何kg」を入れず、ベンチの目安は bench-press-average に任せた。並びは `dayOrder.ts` の胸の日、ベンチで組む重さは `schemeWeight`／`toPlate`、ダンベルプレスの体重別の重さは `dumbbellStandards.ts` から出した。インクラインとフライの重さはモジュールに数字が無いので「表より軽く」とだけ書いた）
+- [x] BIG3は1年でどこまで伸びる？（レベルごとの到達期間）→ `/column/big3-progress`（2026-11-30公開。次のレベルまでの期間 `LEVEL_STEP_PERIOD` を数字（`LEVEL_STEP_MONTHS`）に直して足し上げる `levelArrivalMonths()` を `strengthStandards.ts` に置き、文言は数字から作るようにした（表示は変わらない）。筆者の記録は 10years の「年表は記録していない」に合わせ、始点と自己ベストだけを書いた。筆者のBIG3の数字は `author.ts` の `AUTHOR_LIFTS` に置いた）

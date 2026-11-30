@@ -14,7 +14,7 @@
  */
 export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/": "2026-08-11",
-  "/column": "2026-11-27",
+  "/column": "2026-11-30",
   "/questions": "2026-08-01",
   "/rm-calculator": "2026-11-08",
   "/weight-checker": "2026-11-08",
@@ -34,7 +34,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/back-benefits": "2026-11-19",
   "/column/back-pain": "2026-11-19",
   "/column/beginner-guide": "2026-10-19",
-  "/column/bench-press-average": "2026-11-08",
+  "/column/bench-press-average": "2026-11-30",
   "/column/big3-accessory": "2026-10-19",
   "/column/big3-balance": "2026-11-02",
   "/column/big3-total": "2026-11-02",
@@ -59,7 +59,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/muscle-vs-cardio-women": "2026-09-18",
   "/column/over40": "2026-08-02",
   "/column/personal-gym-cost": "2026-07-18",
-  "/column/plateau": "2026-11-12",
+  "/column/plateau": "2026-11-30",
   "/column/power-rack": "2026-11-07",
   "/column/protein": "2026-11-08",
   "/column/protein-guide": "2026-11-08",
@@ -73,7 +73,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/split-routine": "2026-10-25",
   "/column/squat-average": "2026-11-08",
   "/column/squat-weight-level": "2026-10-22",
-  "/column/strength-standards": "2026-11-22",
+  "/column/strength-standards": "2026-11-30",
   "/column/stretch": "2026-09-18",
   "/column/training-order": "2026-11-27",
   "/column/women-40s-training": "2026-09-22",
@@ -83,6 +83,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/warmup-sets": "2026-11-23",
   "/column/workout-time": "2026-11-25",
   "/column/chest-training": "2026-11-27",
+  "/column/big3-progress": "2026-11-30",
 };
 
 /**

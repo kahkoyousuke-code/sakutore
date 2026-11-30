@@ -317,8 +317,8 @@ export default function StrengthStandardsPage() {
               </p>
               <DiagramFigure
                 title="レベルが1つ上がるごとに、必要な体重比はこう伸びる（男性）"
-                label={`男性のBIG3の体重比をレベル別に並べた折れ線グラフ。${AVG_LEVEL}はベンチ×${formatRatio(avgMen.bench)}、スクワット×${formatRatio(avgMen.squat)}、デッドリフト×${formatRatio(avgMen.deadlift)}。1段ごとに伸びる体重比の幅は大きく変わらないが、届くまでのトレ歴は上のレベルほど長くなる。`}
-                caption={`※ レベル名の下は、そのレベルに届くトレ歴の目安です。${AVG_LEVEL}（色付きの列）が、平均の代わりに使う物差しです。`}
+                label={`男性のBIG3の体重比をレベル別に並べた折れ線グラフ。${AVG_LEVEL}はベンチ×${formatRatio(avgMen.bench)}、スクワット×${formatRatio(avgMen.squat)}、デッドリフト×${formatRatio(avgMen.deadlift)}。1段ごとに伸びる体重比の幅は大きく変わらないが、そのレベルにいる人のトレ歴は上のレベルほど長くなる。`}
+                caption={`※ レベル名の下は、そのレベルにいる人の筋トレ歴の目安です。${AVG_LEVEL}（色付きの列）が、平均の代わりに使う物差しです。`}
               >
                 <LevelLadderChart
                   levels={levelsFor("male").map((level) => ({
