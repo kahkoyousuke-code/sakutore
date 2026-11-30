@@ -14,6 +14,7 @@ import {
   formatRatio,
   levelArrivalMonths,
   levelForRatio,
+  LEVEL_EXPERIENCE,
   squatRows,
   targetWeight,
   type Level,
@@ -39,9 +40,11 @@ const LIFT_ROWS: { name: string; short: string; rows: Row[] }[] = [
 
 const ratioOf = (rows: Row[], level: Level) => rows.find((r) => r.level === level)!.ratio;
 
-// 「1年後」「3年後」の表に使うレベル。到達期間の長いほうが、その年数以内に収まるレベル。
-const ONE_YEAR: Level = "初心者";
-const THREE_YEARS: Level = "中級者";
+// 「1年」「3年」続けたら届いているレベル。届くまでの期間の長いほうが、その月数以内に収まるいちばん上のレベル。
+const levelWithin = (months: number): Level =>
+  LEVELS.filter((lv) => levelArrivalMonths(lv)![1] <= months).at(-1)!;
+const ONE_YEAR = levelWithin(12);
+const THREE_YEARS = levelWithin(36);
 
 // 例に使う体重（kg）。
 const SAMPLE_BW = 70;
@@ -52,12 +55,22 @@ const goalLevel = levelForRatio(benchRows, goalRatio);
 
 const arrivalLabel = (level: Level, about = true) => {
   const m = levelArrivalMonths(level)!;
-  return m[1] === 0 ? "始めた時点" : formatMonthRange(m, about);
+  return m[1] === 0 ? "始めたころ" : formatMonthRange(m, about);
 };
 
 export default function Big3ProgressPage() {
-  const oneYearMonths = levelArrivalMonths(ONE_YEAR)!;
-  const threeYearMonths = levelArrivalMonths(THREE_YEARS)!;
+  const pace = (from: Level, to: Level) => {
+    const gain = targetWeight(SAMPLE_BW, ratioOf(benchRows, to)) - targetWeight(SAMPLE_BW, ratioOf(benchRows, from));
+    const m = levelArrivalMonths(to)!;
+    const f = levelArrivalMonths(from)!;
+    const lo = m[0] - f[0];
+    const hi = m[1] - f[1];
+    return { gain, min: Math.round((gain / hi) * 10) / 10, max: Math.round((gain / lo) * 10) / 10 };
+  };
+  const firstPace = pace("未経験", ONE_YEAR);
+  const secondPace = pace(ONE_YEAR, THREE_YEARS);
+  const heavyBw = 90;
+  const heavyRatio = Math.round((BENCH_GOAL / heavyBw) * 100) / 100;
 
   return (
     <main className="min-h-screen flex flex-col items-center px-4 py-8">
@@ -71,10 +84,10 @@ export default function Big3ProgressPage() {
           <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
             <section>
               <p>
-                「筋トレを始めて1年たったけど、この重さは普通なのか」。BIG3（ベンチプレス・スクワット・デッドリフト）の伸びるペースは、人と比べにくいぶん気になるところです。
+                結論から書くと、筋トレ1年の目安は、ベンチプレスが体重の{formatRatio(ratioOf(benchRows, ONE_YEAR))}倍（体重{SAMPLE_BW}kgなら{targetWeight(SAMPLE_BW, ratioOf(benchRows, ONE_YEAR))}kg）です。BIG3（ベンチプレス・スクワット・デッドリフト）の伸びるペースは、人と比べにくいぶん気になるところなので、この記事で目安をまとめます。
               </p>
               <p className="mt-2">
-                サクトレの基準では、続けていれば{arrivalLabel(ONE_YEAR)}で「初心者」のラインに届きます。体重の何倍かで言うと、
+                サクトレの基準では、週2〜3回続けて、記録を見ながら重さを上げていけば、{arrivalLabel(ONE_YEAR)}で「{ONE_YEAR}」のラインに届きます。体重の何倍かで言うと、
                 <span className="font-bold">
                   ベンチプレス×{formatRatio(ratioOf(benchRows, ONE_YEAR))}・スクワット×{formatRatio(ratioOf(squatRows, ONE_YEAR))}・デッドリフト×{formatRatio(ratioOf(deadliftRows, ONE_YEAR))}
                 </span>
@@ -122,14 +135,24 @@ export default function Big3ProgressPage() {
                 </table>
               </div>
               <p className="mt-2 text-xs text-gray-500">
-                ※ 男性の目安です。公的な平均の統計はなく、サクトレの基準として体重比で出しています。女性の目安は「
+                ※ 表の重さはすべて1RM（1回だけ挙げられる最大の重さ）の体重比です。未経験の数字は、フォームを覚えた最初のころの目安で、始めた日から届いていなくても普通です。
+              </p>
+              <p className="mt-2 text-xs text-gray-500">
+                ※「始めてから」は、そのレベルに初めて届くまでの期間です。「
+                <Link href="/weight-checker" className="text-orange-600 font-bold underline">
+                  重量チェッカー
+                </Link>
+                」や「BIG3の目安一覧」にある「筋トレ歴の目安」は、そのレベルにいる人が何年目くらいかを表すので、少し後ろにずれています（例：中級者に届くのは{arrivalLabel("中級者")}、中級者でいる人の筋トレ歴は{LEVEL_EXPERIENCE.中級者}）。
+              </p>
+              <p className="mt-2 text-xs text-gray-500">
+                ※ 男性の目安です。体重比にも期間にも公的な統計はなく、サクトレの基準として出しています。女性の目安は「
                 <Link href="/column/women-big3" className="text-orange-600 font-bold underline">
                   女性のBIG3の目安
                 </Link>
                 」にあります。
               </p>
               <DiagramFigure
-                title="最初の1年がいちばん大きく伸び、上に行くほど1段に時間がかかる"
+                title="1段上がる幅はあまり変わらないのに、届くまでの期間は上ほど長くなる"
                 label={`レベルごとの体重比と、始めてから届くまでの期間。${LEVELS.map((lv) => `${lv}（${arrivalLabel(lv, false)}）はベンチ×${formatRatio(ratioOf(benchRows, lv))}・スクワット×${formatRatio(ratioOf(squatRows, lv))}・デッド×${formatRatio(ratioOf(deadliftRows, lv))}`).join("、")}。`}
                 caption="横軸の下の期間は、始めてからそのレベルに届くまでの目安です。縦は体重の何倍か。オレンジの帯が、1年で届く目安の初心者です。"
               >
@@ -147,14 +170,25 @@ export default function Big3ProgressPage() {
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
-                体重別：1年後・3年後の重さの目安
+                体重別：1年・3年続けたら届く重さの目安（男性）
               </h2>
               <p>
-                1年後は「{ONE_YEAR}」（{arrivalLabel(ONE_YEAR)}で届く）、3年後は「{THREE_YEARS}」（{arrivalLabel(THREE_YEARS)}で届く）のラインで計算しています。
+                1年続けていれば届いている目安として「{ONE_YEAR}」（{arrivalLabel(ONE_YEAR)}で届く）、3年なら「{THREE_YEARS}」（{arrivalLabel(THREE_YEARS)}で届く）のラインで計算しています。早い人は、この表より上にいます。
+              </p>
+              <p className="mt-2">
+                表の重さはすべて1RMです。「◯kgを10回」の記録と比べるときは、「
+                <Link href="/rm-calculator" className="text-orange-600 font-bold underline">
+                  RM計算機
+                </Link>
+                」で1RMに直してから見てください。ベンチプレスだけの体重別・男女別の表は「
+                <Link href="/column/bench-press-average" className="text-orange-600 font-bold underline">
+                  ベンチプレスの平均は何kg？
+                </Link>
+                」にあります。
               </p>
               {[
-                { label: `1年後（${ONE_YEAR}）`, level: ONE_YEAR, months: oneYearMonths },
-                { label: `3年後（${THREE_YEARS}）`, level: THREE_YEARS, months: threeYearMonths },
+                { label: `1年続けたら届くライン（${ONE_YEAR}）`, level: ONE_YEAR },
+                { label: `3年続けたら届くライン（${THREE_YEARS}）`, level: THREE_YEARS },
               ].map((block) => (
                 <div key={block.label} className="mt-3">
                   <p className="font-bold text-gray-800 mb-2">{block.label}</p>
@@ -208,7 +242,7 @@ export default function Big3ProgressPage() {
                   ▸ <span className="font-bold">表の期間の中にいれば普通</span>：期間には幅があります。長いほうの端に近くても、遅いわけではありません
                 </li>
                 <li>
-                  ▸ <span className="font-bold">期間を過ぎても届かない</span>：記録が何ヶ月も動いていないなら、停滞の対処を試すタイミングです（「
+                  ▸ <span className="font-bold">期間を過ぎても届かない</span>：同じ重さで決めた回数に届かない日が数週間続き、回数も増えていないなら、停滞の対処を試すタイミングです（「
                   <Link href="/column/plateau" className="text-orange-600 font-bold underline">
                     筋トレの停滞期の抜け方
                   </Link>
@@ -227,7 +261,7 @@ export default function Big3ProgressPage() {
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
-                」）。1回の上げ幅は小さくても、続けるとこの表の差になります。
+                」）。1回の上げ幅は小さくても、続けるとこの表の差になります。体重{SAMPLE_BW}kgのベンチプレスなら、未経験から{ONE_YEAR}までは{firstPace.gain}kgを月{firstPace.min}〜{firstPace.max}kgほど、{ONE_YEAR}から{THREE_YEARS}までは同じ{secondPace.gain}kgを月{secondPace.min}〜{secondPace.max}kgほどのペースで進む計算です。
               </p>
             </section>
 
@@ -236,26 +270,34 @@ export default function Big3ProgressPage() {
                 筆者（筋トレ歴15年・フィジーク大会入賞）の場合
               </p>
               <p className="text-xs leading-relaxed">
-                私は、BIG3がすべて{AUTHOR_LIFTS.start}kg前後の状態から始めて、自己ベストはベンチプレス{AUTHOR_LIFTS.bench}kg・スクワット{AUTHOR_LIFTS.squat}kg・デッドリフト{AUTHOR_LIFTS.deadlift}kgです。ただ、何年目に何kgだったかという年表は記録していないので、1年目にどこまで伸びたかは出せません。確かなのは、始めた地点と今の自己ベストだけです。
+                私は、BIG3がすべて{AUTHOR_LIFTS.start}kg前後の状態から始めて、自己ベストはベンチプレス{AUTHOR_LIFTS.bench}kg・スクワット{AUTHOR_LIFTS.squat}kg・デッドリフト{AUTHOR_LIFTS.deadlift}kgです。ただ、何年目に何kgだったかという年表は記録していないので、1年目にどこまで伸びたかは出せません。確かなのは、始めた地点と自己ベスト（体重80kg台の頃の記録）だけです（「
+                <Link href="/column/10years" className="text-orange-600 font-bold underline">
+                  10年筋トレを続けてわかったこと
+                </Link>
+                」）。
                 <br />
                 <br />
-                だから、これから始める人には、<span className="font-bold">最初から記録を残しておく</span>ことをおすすめします。重さと回数が残っていれば、この記事の表と比べて、自分のペースが普通かどうかを自分で確かめられます。
+                だから、これから始める人には、<span className="font-bold">最初から記録を残しておく</span>ことをおすすめします。重さと回数が残っていれば、この記事の表と比べて、自分のペースが普通かどうかを自分で確かめられます。サクトレで作ったメニューには、種目ごとに重さと回数をその場で記録できます。
               </p>
             </section>
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
-              <h3 className="font-bold text-gray-800 mt-5 mb-2">半年でどれくらい伸びますか？</h3>
+              <h3 className="font-bold text-gray-800 mt-5 mb-2">半年でスクワット・ベンチはどれくらい伸びますか？</h3>
               <p>
-                早い人は、始めて半年ほどで初心者のラインに届きます（表の「{arrivalLabel(ONE_YEAR)}」の短いほうの端）。始めたばかりの時期は、フォームが固まるだけでも重さが伸びやすいので、最初の半年は記録が動きやすい時期です。
+                早い人は、始めて半年ほどで{ONE_YEAR}のライン（体重{SAMPLE_BW}kgならスクワット{targetWeight(SAMPLE_BW, ratioOf(squatRows, ONE_YEAR))}kg・ベンチプレス{targetWeight(SAMPLE_BW, ratioOf(benchRows, ONE_YEAR))}kg・デッドリフト{targetWeight(SAMPLE_BW, ratioOf(deadliftRows, ONE_YEAR))}kg）に届きます。届くまでの目安は{arrivalLabel(ONE_YEAR)}なので、半年で届いていなくても遅くはありません。始めたばかりのころは、筋肉が太くなる前に、力の出し方を体が覚えるだけでも重さが伸びます（「
+                <Link href="/column/effect-timeline" className="text-orange-600 font-bold underline">
+                  筋トレの効果はいつから出る？
+                </Link>
+                」）。そのため、最初の半年は記録が動きやすい時期です。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">1年でベンチプレス{BENCH_GOAL}kgは無理ですか？</h3>
               <p>
-                体重{SAMPLE_BW}kgの男性なら、ベンチプレス{BENCH_GOAL}kgは体重の約{formatRatio(goalRatio)}倍で、表では「{goalLevel}」の欄に入ります。表の目安では、上級者に届くのは始めて{arrivalLabel("上級者")}なので、1年で届くのはかなり速いペースです。届かなくても、遅いわけではありません。
+                体重{SAMPLE_BW}kgの男性なら、ベンチプレス{BENCH_GOAL}kgは体重の約{formatRatio(goalRatio)}倍で、表では「{goalLevel}」の欄に入ります。表の目安では、上級者に届くのは始めて{arrivalLabel("上級者")}なので、1年で届くのはかなり速いペースです。届かなくても、遅いわけではありません。体重が重いほど近くなり、体重{heavyBw}kgなら約{formatRatio(heavyRatio)}倍で「{levelForRatio(benchRows, heavyRatio)}」の欄です。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">年齢が上がると伸びにくくなりますか？</h3>
               <p>
-                この記事の期間は、年齢で分けていません。40代から始める場合の考え方は「
+                40代から始めても重さは伸びます。ただ、年齢が上がるほど回復に時間がかかるので、表の期間の長いほうの端を目安にしてください。この記事の期間は年齢で分けていません。40代から始める場合の考え方は「
                 <Link href="/column/over40" className="text-orange-600 font-bold underline">
                   40代からの筋トレ
                 </Link>
