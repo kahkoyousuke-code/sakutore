@@ -24,7 +24,7 @@ import {
 export const metadata = pageMetadata({
   title: "筋トレ1年でベンチプレスは何kg？BIG3が伸びるペースと、レベルごとに届くまでの期間 - サクトレ",
   description:
-    "始めて1年でベンチプレスは体重の0.75倍、スクワットは1.25倍、デッドリフトは1.5倍が目安です。始めてから何年でどのレベルに届くかの早見表と、体重別に1年後・3年後の重さ、今のペースが普通かの確かめ方をまとめました。",
+    "始めて1年でベンチプレスは体重の0.75倍、スクワットは1.25倍、デッドリフトは1.5倍が目安です。始めてから何年でどのレベルに届くかの早見表と、体重別の1年後・3年後の重さ、今のペースが普通かどうかの確かめ方をまとめました。",
   path: "/column/big3-progress",
 });
 // description の倍率は benchRows / squatRows / deadliftRows の「初心者」と同じ値（seo.config.mjs が文字列のまま読むので直書き）。
@@ -84,10 +84,10 @@ export default function Big3ProgressPage() {
           <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
             <section>
               <p>
-                結論から書くと、筋トレ1年の目安は、ベンチプレスが体重の{formatRatio(ratioOf(benchRows, ONE_YEAR))}倍（体重{SAMPLE_BW}kgなら{targetWeight(SAMPLE_BW, ratioOf(benchRows, ONE_YEAR))}kg）です。BIG3（ベンチプレス・スクワット・デッドリフト）の伸びるペースは、人と比べにくいぶん気になるところなので、この記事で目安をまとめます。
+                結論から書くと、筋トレを始めて1年の目安は、ベンチプレスが体重の{formatRatio(ratioOf(benchRows, ONE_YEAR))}倍（体重{SAMPLE_BW}kgなら{targetWeight(SAMPLE_BW, ratioOf(benchRows, ONE_YEAR))}kg）です。BIG3（ベンチプレス・スクワット・デッドリフト）が伸びるペースは、人と比べにくいぶん気になるところなので、この記事で目安をまとめます。
               </p>
               <p className="mt-2">
-                サクトレの基準では、週2〜3回続けて、記録を見ながら重さを上げていけば、{arrivalLabel(ONE_YEAR)}で「{ONE_YEAR}」のラインに届きます。体重の何倍かで言うと、
+                サクトレの基準では、週2〜3回のトレーニングを続けて、記録を見ながら重さを上げていけば、{arrivalLabel(ONE_YEAR)}で「{ONE_YEAR}」のラインに届きます。体重の何倍かで言うと、
                 <span className="font-bold">
                   ベンチプレス×{formatRatio(ratioOf(benchRows, ONE_YEAR))}・スクワット×{formatRatio(ratioOf(squatRows, ONE_YEAR))}・デッドリフト×{formatRatio(ratioOf(deadliftRows, ONE_YEAR))}
                 </span>
@@ -100,11 +100,11 @@ export default function Big3ProgressPage() {
                 始めてから何年で、どのレベルに届くか
               </h2>
               <p>
-                レベルごとの体重比と、始めてからそのレベルに届くまでの目安です。期間は、次のレベルに上がるまでの期間（「
+                レベルごとの体重比と、始めてからそのレベルに届くまでの目安です。期間は、1つ上のレベルに上がるまでにかかる目安（「
                 <Link href="/column/plateau" className="text-orange-600 font-bold underline">
                   筋トレの停滞期の抜け方
                 </Link>
-                」の表と同じ値）を、下から足し上げて出しています。
+                」の表と同じ値）を、下のレベルから順に足して出しています。
               </p>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
                 <table className="w-full text-xs md:text-sm border-collapse">
@@ -135,14 +135,14 @@ export default function Big3ProgressPage() {
                 </table>
               </div>
               <p className="mt-2 text-xs text-gray-500">
-                ※ 表の重さはすべて1RM（1回だけ挙げられる最大の重さ）の体重比です。未経験の数字は、フォームを覚えた最初のころの目安で、始めた日から届いていなくても普通です。
+                ※ 表の数字はすべて、1RM（1回だけ挙げられる最大の重さ）が体重の何倍かを表しています。未経験の数字は、フォームを覚えた最初のころの目安で、始めてすぐは届いていなくても普通です。
               </p>
               <p className="mt-2 text-xs text-gray-500">
-                ※「始めてから」は、そのレベルに初めて届くまでの期間です。「
+                ※ 「始めてから」は、そのレベルに初めて届くまでの期間です。「
                 <Link href="/weight-checker" className="text-orange-600 font-bold underline">
                   重量チェッカー
                 </Link>
-                」や「BIG3の目安一覧」にある「筋トレ歴の目安」は、そのレベルにいる人が何年目くらいかを表すので、少し後ろにずれています（例：中級者に届くのは{arrivalLabel("中級者")}、中級者でいる人の筋トレ歴は{LEVEL_EXPERIENCE.中級者}）。
+                」や「BIG3の目安一覧」にある「筋トレ歴の目安」は、そのレベルにいる人が筋トレを始めて何年目くらいかを表すので、少し後ろにずれています（例：中級者に届くのは{arrivalLabel("中級者")}、中級者の人の筋トレ歴は{LEVEL_EXPERIENCE.中級者}）。
               </p>
               <p className="mt-2 text-xs text-gray-500">
                 ※ 男性の目安です。体重比にも期間にも公的な統計はなく、サクトレの基準として出しています。女性の目安は「
@@ -152,9 +152,9 @@ export default function Big3ProgressPage() {
                 」にあります。
               </p>
               <DiagramFigure
-                title="1段上がる幅はあまり変わらないのに、届くまでの期間は上ほど長くなる"
+                title="1段上がる幅はあまり変わらないのに、届くまでの期間は上のレベルほど長くなる"
                 label={`レベルごとの体重比と、始めてから届くまでの期間。${LEVELS.map((lv) => `${lv}（${arrivalLabel(lv, false)}）はベンチ×${formatRatio(ratioOf(benchRows, lv))}・スクワット×${formatRatio(ratioOf(squatRows, lv))}・デッド×${formatRatio(ratioOf(deadliftRows, lv))}`).join("、")}。`}
-                caption="横軸の下の期間は、始めてからそのレベルに届くまでの目安です。縦は体重の何倍か。オレンジの帯が、1年で届く目安の初心者です。"
+                caption="横軸に並ぶ期間は、始めてからそのレベルに届くまでの目安です。縦軸は体重の何倍かを表します。オレンジの帯は、1年で届く目安の「初心者」です。"
               >
                 <LevelLadderChart
                   levels={LEVELS.map((lv) => ({ level: lv, experience: arrivalLabel(lv, false) }))}
@@ -173,7 +173,7 @@ export default function Big3ProgressPage() {
                 体重別：1年・3年続けたら届く重さの目安（男性）
               </h2>
               <p>
-                1年続けていれば届いている目安として「{ONE_YEAR}」（{arrivalLabel(ONE_YEAR)}で届く）、3年なら「{THREE_YEARS}」（{arrivalLabel(THREE_YEARS)}で届く）のラインで計算しています。早い人は、この表より上にいます。
+                1年続けた場合は「{ONE_YEAR}」（{arrivalLabel(ONE_YEAR)}で届く）、3年続けた場合は「{THREE_YEARS}」（{arrivalLabel(THREE_YEARS)}で届く）のラインで計算しています。伸びが早い人は、この表より上にいます。
               </p>
               <p className="mt-2">
                 表の重さはすべて1RMです。「◯kgを10回」の記録と比べるときは、「
@@ -221,7 +221,7 @@ export default function Big3ProgressPage() {
                 </div>
               ))}
               <p className="mt-3">
-                今の重さが何レベルにあたるかは「
+                今の重さがどのレベルにあたるかは「
                 <Link href="/weight-checker" className="text-orange-600 font-bold underline">
                   重量チェッカー
                 </Link>
@@ -239,10 +239,10 @@ export default function Big3ProgressPage() {
               </h2>
               <ul className="space-y-2">
                 <li>
-                  ▸ <span className="font-bold">表の期間の中にいれば普通</span>：期間には幅があります。長いほうの端に近くても、遅いわけではありません
+                  ▸ <span className="font-bold">表の期間の中にいれば普通</span>：期間には幅があります。長いほうに近くても、遅いわけではありません
                 </li>
                 <li>
-                  ▸ <span className="font-bold">期間を過ぎても届かない</span>：同じ重さで決めた回数に届かない日が数週間続き、回数も増えていないなら、停滞の対処を試すタイミングです（「
+                  ▸ <span className="font-bold">期間を過ぎても届かない</span>：同じ重さで決めた回数ができない日が数週間続き、できる回数も増えていないなら、停滞への対処を試すタイミングです（「
                   <Link href="/column/plateau" className="text-orange-600 font-bold underline">
                     筋トレの停滞期の抜け方
                   </Link>
@@ -253,15 +253,15 @@ export default function Big3ProgressPage() {
                   <Link href="/rm-calculator" className="text-orange-600 font-bold underline">
                     RM計算機
                   </Link>
-                  」で1RM（1回だけ挙げられる最大の重さ）に換算すると、伸びが見えます
+                  」で1RMに換算すると、伸びがわかります
                 </li>
               </ul>
               <p className="mt-3">
-                重さの上げ方は、全セットで決めた回数ができたら{WEIGHT_STEP_KG}kgずつです（「
+                重さは、全セットで決めた回数ができたら{WEIGHT_STEP_KG}kgずつ上げます（「
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
-                」）。1回の上げ幅は小さくても、続けるとこの表の差になります。体重{SAMPLE_BW}kgのベンチプレスなら、未経験から{ONE_YEAR}までは{firstPace.gain}kgを月{firstPace.min}〜{firstPace.max}kgほど、{ONE_YEAR}から{THREE_YEARS}までは同じ{secondPace.gain}kgを月{secondPace.min}〜{secondPace.max}kgほどのペースで進む計算です。
+                」）。1回の上げ幅は小さくても、続けるうちに表のレベル差になります。体重{SAMPLE_BW}kgの人のベンチプレスなら、未経験から{ONE_YEAR}までは{firstPace.gain}kgを月{firstPace.min}〜{firstPace.max}kgほど、{ONE_YEAR}から{THREE_YEARS}までは同じ{secondPace.gain}kgを月{secondPace.min}〜{secondPace.max}kgほどのペースで上げていく計算です。
               </p>
             </section>
 
@@ -270,14 +270,14 @@ export default function Big3ProgressPage() {
                 筆者（筋トレ歴15年・フィジーク大会入賞）の場合
               </p>
               <p className="text-xs leading-relaxed">
-                私は、BIG3がすべて{AUTHOR_LIFTS.start}kg前後の状態から始めて、自己ベストはベンチプレス{AUTHOR_LIFTS.bench}kg・スクワット{AUTHOR_LIFTS.squat}kg・デッドリフト{AUTHOR_LIFTS.deadlift}kgです。ただ、何年目に何kgだったかという年表は記録していないので、1年目にどこまで伸びたかは出せません。確かなのは、始めた地点と自己ベスト（体重80kg台の頃の記録）だけです（「
+                BIG3がすべて{AUTHOR_LIFTS.start}kg前後の状態から始めて、自己ベストはベンチプレス{AUTHOR_LIFTS.bench}kg・スクワット{AUTHOR_LIFTS.squat}kg・デッドリフト{AUTHOR_LIFTS.deadlift}kgです。ただ、何年目に何kgだったかは記録を残していなかったので、1年目にどこまで伸びたかはお伝えできません。確かなのは、始めたときの重さと自己ベスト（体重80kg台のころの記録）だけです（「
                 <Link href="/column/10years" className="text-orange-600 font-bold underline">
                   10年筋トレを続けてわかったこと
                 </Link>
                 」）。
                 <br />
                 <br />
-                だから、これから始める人には、<span className="font-bold">最初から記録を残しておく</span>ことをおすすめします。重さと回数が残っていれば、この記事の表と比べて、自分のペースが普通かどうかを自分で確かめられます。サクトレで作ったメニューには、種目ごとに重さと回数をその場で記録できます。
+                そのため、これから始める人には、<span className="font-bold">最初から記録を残しておく</span>ことをおすすめします。重さと回数が残っていれば、この記事の表と比べて、自分のペースが普通かどうかを確かめられます。サクトレで作ったメニューでは、種目ごとに重さと回数をその場で記録できます。
               </p>
             </section>
 
@@ -289,15 +289,15 @@ export default function Big3ProgressPage() {
                 <Link href="/column/effect-timeline" className="text-orange-600 font-bold underline">
                   筋トレの効果はいつから出る？
                 </Link>
-                」）。そのため、最初の半年は記録が動きやすい時期です。
+                」）。そのため、最初の半年は記録が伸びやすい時期です。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">1年でベンチプレス{BENCH_GOAL}kgは無理ですか？</h3>
               <p>
-                体重{SAMPLE_BW}kgの男性なら、ベンチプレス{BENCH_GOAL}kgは体重の約{formatRatio(goalRatio)}倍で、表では「{goalLevel}」の欄に入ります。表の目安では、上級者に届くのは始めて{arrivalLabel("上級者")}なので、1年で届くのはかなり速いペースです。届かなくても、遅いわけではありません。体重が重いほど近くなり、体重{heavyBw}kgなら約{formatRatio(heavyRatio)}倍で「{levelForRatio(benchRows, heavyRatio)}」の欄です。
+                体重{SAMPLE_BW}kgの男性なら、ベンチプレス{BENCH_GOAL}kgは体重の約{formatRatio(goalRatio)}倍で、表では「{goalLevel}」の欄に入ります。上級者に届くのは始めて{arrivalLabel("上級者")}が目安なので、1年で届くのはかなり速いペースです。届かなくても、遅いわけではありません。体重が重い人ほど届きやすくなり、体重{heavyBw}kgなら約{formatRatio(heavyRatio)}倍で「{levelForRatio(benchRows, heavyRatio)}」の欄です。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">年齢が上がると伸びにくくなりますか？</h3>
               <p>
-                40代から始めても重さは伸びます。ただ、年齢が上がるほど回復に時間がかかるので、表の期間の長いほうの端を目安にしてください。この記事の期間は年齢で分けていません。40代から始める場合の考え方は「
+                40代から始めても重さは伸びます。ただ、年齢が上がるほど回復に時間がかかります。この記事の期間は年齢で分けていないので、40代から始める場合は、表の期間の長いほうを目安にしてください。40代から始める場合の考え方は「
                 <Link href="/column/over40" className="text-orange-600 font-bold underline">
                   40代からの筋トレ
                 </Link>
@@ -309,12 +309,12 @@ export default function Big3ProgressPage() {
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>
-                  ▸ 始めて{arrivalLabel(ONE_YEAR)}で初心者のライン（ベンチ×{formatRatio(ratioOf(benchRows, ONE_YEAR))}・スクワット×{formatRatio(ratioOf(squatRows, ONE_YEAR))}・デッド×{formatRatio(ratioOf(deadliftRows, ONE_YEAR))}）
+                  ▸ 始めて{arrivalLabel(ONE_YEAR)}で初心者のラインに届く（ベンチプレス×{formatRatio(ratioOf(benchRows, ONE_YEAR))}・スクワット×{formatRatio(ratioOf(squatRows, ONE_YEAR))}・デッドリフト×{formatRatio(ratioOf(deadliftRows, ONE_YEAR))}）
                 </li>
                 <li>
-                  ▸ 中級者は{arrivalLabel(THREE_YEARS)}、上級者は{arrivalLabel("上級者")}。上に行くほど1段に時間がかかる
+                  ▸ 中級者は{arrivalLabel(THREE_YEARS)}、上級者は{arrivalLabel("上級者")}。上のレベルほど、1段上がるのに時間がかかる
                 </li>
-                <li>▸ 表の期間の中にいれば普通。期間を過ぎても動かなければ停滞の対処へ</li>
+                <li>▸ 表の期間の中にいれば普通。期間を過ぎても記録が伸びなければ、停滞への対処を試す</li>
                 <li>▸ 最初から重さと回数の記録を残しておく</li>
               </ul>
             </section>
