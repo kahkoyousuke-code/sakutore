@@ -146,6 +146,7 @@ const config = {
     { kw: "三頭", path: "/column/arm-training" },
     { kw: "インターバル", path: "/column/rest-interval" },
     { kw: "セット間", path: "/column/rest-interval" },
+    { kw: "休憩", path: "/column/rest-interval" },
     { kw: "1年 ベンチ", path: "/column/big3-progress" },
     { kw: "半年 スクワット", path: "/column/big3-progress" },
     { kw: "半年 ベンチ", path: "/column/big3-progress" },

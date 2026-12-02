@@ -2,11 +2,10 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
-import { GOAL_ZONES, SET_SCHEMES } from "@/lib/strengthStandards";
-import { exerciseMinutes } from "@/lib/sessionPlan";
+import { GOAL_ZONES, SET_RESERVE_REPS, SET_SCHEMES } from "@/lib/strengthStandards";
 
 export const metadata = pageMetadata({
-  title: "筋トレのインターバルは何分？セット間の休憩時間を目的別・5×5・3×10別に - サクトレ",
+  title: "筋トレのインターバルは何分？セット間の休憩時間の目安｜目的別・5×5・3×10の早見表 - サクトレ",
   description:
     "セット間の休憩は、重さを伸ばすなら3〜5分、体を大きくするなら1〜2分、引き締め・持久力なら30〜60秒が目安です。目的別・セットの型別の休憩時間の表と、休憩を短くしすぎたときのサイン、時間がない日の詰め方をまとめました。",
   path: "/column/rest-interval",
@@ -14,9 +13,8 @@ export const metadata = pageMetadata({
 // description の休憩時間は GOAL_ZONES と同じ値（seo.config.mjs が文字列のまま読むので直書き）。
 
 const fiveByFive = SET_SCHEMES.find((s) => s.label === "5×5")!;
+const threeByEight = SET_SCHEMES.find((s) => s.label === "3×8")!;
 const threeByTen = SET_SCHEMES.find((s) => s.label === "3×10")!;
-
-const range = (m: { min: number; max: number }) => `${m.min}〜${m.max}分`;
 
 export default function RestIntervalPage() {
   const strength = GOAL_ZONES[0];
@@ -29,7 +27,7 @@ export default function RestIntervalPage() {
         <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
-            筋トレのインターバルは何分？セット間の休憩時間を目的別・5×5・3×10別に
+            筋トレのインターバルは何分？セット間の休憩時間の目安｜目的別・5×5・3×10の早見表
           </h1>
 
           <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
@@ -38,7 +36,11 @@ export default function RestIntervalPage() {
                 結論から書くと、セット間の休憩（インターバル）は、<span className="font-bold">重いセットほど長く</span>とります。重さを伸ばしたいなら{strength.rest}、体を大きくしたいなら{size.rest}、引き締め・持久力が目的なら{endurance.rest}が目安です。
               </p>
               <p className="mt-2">
-                この記事では、目的別とセットの型別の休憩時間、休憩を短くしすぎたときのサイン、時間がない日の詰め方を説明します。
+                この記事では、目的別とセットの型別の休憩時間、休憩を短くしすぎたときのサイン、時間がない日の詰め方を説明します。トレーニングの日と日のあいだに何日休むかは「
+                <Link href="/column/rest" className="text-orange-600 font-bold underline">
+                  筋肉を育てる休息の重要性
+                </Link>
+                」にまとめています。
               </p>
             </section>
 
@@ -76,7 +78,10 @@ export default function RestIntervalPage() {
                 」の目的別の表と同じ値です。
               </p>
               <p className="mt-3">
-                重いセットほど、体が次のセットで同じ回数をこなせる状態に戻るまで時間がかかります。重さを伸ばしたい日に休憩を削ると、2セット目以降で回数が落ちて、重さを伸ばす練習になりません。
+                重いセットや限界に近いセット、スクワットのように大きな筋肉を使う種目ほど、次のセットで同じ回数をこなせる状態に戻るまで時間がかかります。重さを伸ばしたい日に休憩を削ると、2セット目以降で回数が落ちやすく、重さを伸ばす練習としては効率が下がります。
+              </p>
+              <p className="mt-2">
+                筋肉を大きくしたい場合も、休憩は長めで不利になるわけではありません。1分と3分を比べて、3分のほうが筋肉が大きくなったという研究もあります。表の{size.rest}は「時間内に終えやすく、回数もそろいやすい目安」で、上限ではありません。回数がそろわないなら、2分を超えて休んでかまいません。
               </p>
             </section>
 
@@ -85,11 +90,11 @@ export default function RestIntervalPage() {
                 5×5・3×8・3×10の休憩時間
               </h2>
               <p>
-                セットの型で決めている人は、こちらの表で見てください。1種目にかかる時間は、1セットを約1分として「セット数×（1セット＋休憩）」で出しています（「
+                セットの型で決めている人は、こちらの表で見てください。1種目に何分かかるかは「
                 <Link href="/column/workout-time" className="text-orange-600 font-bold underline">
                   筋トレ1回は何分やればいい？
                 </Link>
-                」と同じ数え方です）。
+                」の表で計算できます。
               </p>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
                 <table className="w-full text-xs md:text-sm border-collapse">
@@ -97,7 +102,6 @@ export default function RestIntervalPage() {
                     <tr className="bg-orange-50">
                       <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">型</th>
                       <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">休憩</th>
-                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">1種目の時間</th>
                       <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700">向いている目的</th>
                     </tr>
                   </thead>
@@ -106,7 +110,6 @@ export default function RestIntervalPage() {
                       <tr key={s.label}>
                         <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{s.label}</td>
                         <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{s.rest}</td>
-                        <td className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap">{range(exerciseMinutes(s.label))}</td>
                         <td className="border border-gray-200 px-2 py-2 text-gray-600">{s.purpose}</td>
                       </tr>
                     ))}
@@ -114,7 +117,7 @@ export default function RestIntervalPage() {
                 </table>
               </div>
               <p className="mt-3">
-                同じ日のなかでも、休憩は種目ごとに変えてかまいません。たとえば、最初のベンチプレスは{fiveByFive.label}で{fiveByFive.rest}、後半のダンベルの種目は{threeByTen.label}で{threeByTen.rest}、という組み方です。型と重さの決め方は「
+                {fiveByFive.label}の重さは、目的別の表の「筋力を上げる」行（1RMの85%以上）より少し軽めですが、5回の型なので休憩は筋力の行と同じにしています。同じ日のなかでも、休憩は種目ごとに変えてかまいません。たとえば、最初のベンチプレスは{fiveByFive.label}で{fiveByFive.rest}、後半のダンベルの種目は{threeByTen.label}で{threeByTen.rest}、という組み方です。型と重さの決め方は「
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
@@ -128,7 +131,7 @@ export default function RestIntervalPage() {
               </h2>
               <ul className="space-y-2">
                 <li>
-                  ▸ <span className="font-bold">2セット目以降で、決めた回数ができない</span>：1セット目はできたのに後半で回数が落ちるなら、休憩を目安の長いほうに寄せます
+                  ▸ <span className="font-bold">2セット目以降で、決めた回数ができない</span>：1セット目で余裕が{SET_RESERVE_REPS}回残っていたのに後半で回数が落ちるなら、休憩を目安の長いほうに寄せます。1セット目から余裕がなかったなら、休憩より先に重さを見直します
                 </li>
                 <li>
                   ▸ <span className="font-bold">息が整う前に次のセットを始めている</span>：とくにスクワットやデッドリフトは、息が上がったまま始めるとフォームが崩れやすくなります
@@ -147,14 +150,14 @@ export default function RestIntervalPage() {
                 時間がない日の詰め方
               </h2>
               <p>
-                時間がない日に、全部の種目の休憩を一律に削るのはおすすめしません。重いメイン種目の休憩は残して、補助種目の数を減らすほうが、重さの伸びを保ちやすくなります。30分・45分・60分の日の組み方は「
+                時間がない日に、全部の種目の休憩を一律に削るのはおすすめしません。重いメイン種目の休憩は残して、補助種目の数を減らすほうが、重さの伸びを保ちやすくなります。それでも収まらない日は、メインの型を{fiveByFive.label}から{threeByEight.label}に替えます。重さも軽くなるので、休憩が短くなっても回数がそろいます。休憩だけを削って、重さはそのまま、という組み方は避けてください。30分・45分・60分の日の組み方は「
                 <Link href="/column/workout-time" className="text-orange-600 font-bold underline">
                   筋トレ1回は何分やればいい？
                 </Link>
                 」で紹介しています。
               </p>
               <p className="mt-2">
-                休憩がつい長くなる人は、スマホのタイマーで目安の長いほうを測ってください。セットの合間にスマホを見続けると、気づかないうちに休憩が延びがちです。ジムでは、休憩のあいだにマシンを長く占有しないのもマナーです（詳しくは「
+                予定の時間に終えたい日は、タイマーで休憩を測りましょう。セットの合間にスマホを見続けると、知らないうちに休憩が延びて、予定より遅く終わりがちです。サクトレで作ったメニューなら、種目ごとの休憩時間のボタンを押すとタイマーが動きます。ジムでは、休憩のあいだにマシンを長く占有しないのもマナーです（詳しくは「
                 <Link href="/column/gym-beginner" className="text-orange-600 font-bold underline">
                   ジム初心者が最初にやるべきマシン5選
                 </Link>
@@ -170,12 +173,16 @@ export default function RestIntervalPage() {
                 私は40代で週5回トレーニングしていて、時間がない日は種目の数を減らしてでもウォームアップは残す、という優先順位にしています。
                 <br />
                 <br />
-                休憩も同じ考え方で組むのがおすすめです。時間を合わせたいときは、休憩を一律に削るより、まず種目の数で調整してください。重い種目の休憩を削ると、回数がそろわない日が増えて、結局その日の練習の質が下がります。
+                休憩も、ウォームアップと同じく「削ると、結局その日の練習の質が落ちる」側に入れて考えるのがおすすめです。
               </p>
             </section>
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
+              <h3 className="font-bold text-gray-800 mt-5 mb-2">ベンチプレスのインターバルは何分ですか？</h3>
+              <p>
+                5回前後の重い日（{fiveByFive.label}）なら{fiveByFive.rest}、10回前後（{threeByTen.label}）なら{threeByTen.rest}が目安です。スクワットやデッドリフトのように大きな筋肉を使う種目は、同じ回数でも目安の長いほうに寄せてください。本番前のアップセットのあいだは短くてかまいません。
+              </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">アップセットのあいだも、同じだけ休みますか？</h3>
               <p>
                 アップセットのあいだの休みは短くてかまいません。最後のアップセットと本番のあいだだけ、息が整うまで少し空けます。アップセットの組み方は「
@@ -190,7 +197,7 @@ export default function RestIntervalPage() {
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">自重トレーニングでも休憩は必要ですか？</h3>
               <p>
-                必要です。腕立て伏せや懸垂も、限界近くまでやるなら、次のセットで回数をそろえるための休憩をとってください。目安は、回数に合わせて上の目的別の表で見ます。
+                必要です。腕立て伏せや懸垂も、限界近くまでやるなら、15回以上でも{size.rest}ほど休んで、次のセットで回数がそろうか確かめてください。
               </p>
             </section>
 
@@ -198,19 +205,22 @@ export default function RestIntervalPage() {
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>
-                  ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力{strength.rest}・筋肥大{size.rest}・持久力{endurance.rest}</span>
+                  ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力{strength.rest}・筋肥大{size.rest}（長めでも可）・持久力{endurance.rest}</span>
                 </li>
                 <li>▸ 2セット目以降で回数が落ちるなら、休憩を長いほうに寄せる</li>
                 <li>▸ 長く休んでも回数がそろうなら問題ない</li>
                 <li>▸ 時間がない日は休憩を一律に削らず、補助種目の数で調整する</li>
               </ul>
+              <p className="mt-3">
+                サクトレのメニュー作成では、種目ごとに休憩時間が表示され、押すとタイマーが動きます。重さを伸ばしたい日は、最初の重い種目だけ休憩を{strength.rest}に延ばしてかまいません。
+              </p>
             </section>
           </div>
         </div>
 
         <ShareButtons
           url="https://sakutore.jp/column/rest-interval"
-          title="筋トレのインターバルは何分？セット間の休憩時間を目的別・5×5・3×10別に"
+          title="筋トレのインターバルは何分？セット間の休憩時間の目安｜目的別・5×5・3×10の早見表"
         />
 
         <AuthorBox />
