@@ -232,6 +232,26 @@ export const SET_SCHEMES = [
 ] as const;
 
 /**
+ * 目的別の重さ・回数・休憩（/column/beginner-guide の表、/column/rest-interval）。
+ * 筋力と筋肥大の休憩は SET_SCHEMES と同じ値を読む。持久力の行は SET_SCHEMES に型が無いのでここに置く。
+ */
+export const GOAL_ZONES = [
+  {
+    goal: "筋力を上げる",
+    load: "85%以上",
+    reps: "1〜5回",
+    rest: SET_SCHEMES.find((s) => s.label === "5×5")!.rest,
+  },
+  {
+    goal: "筋肉を大きくする",
+    load: "67〜85%",
+    reps: "6〜12回",
+    rest: SET_SCHEMES.find((s) => s.label === "3×10")!.rest,
+  },
+  { goal: "引き締め・持久力", load: "67%以下", reps: "15回以上", rest: "30〜60秒" },
+] as const;
+
+/**
  * 1セット目の最後に残す余裕の回数。全セット同じ重さでやり切るために、
  * 「決めた回数＋この回数」で限界が来る重さを使う（後半のセットで余裕が減るのは想定内）。
  */

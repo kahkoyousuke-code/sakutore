@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { GOAL_ZONES } from "@/lib/strengthStandards";
 
 export const metadata = pageMetadata({
   title: "筋トレ初心者が最初にやるべき5つのこと｜種目表・負荷設定表つき - サクトレ",
@@ -129,7 +130,7 @@ export default function BeginnerGuidePage() {
                 初心者の場合、まずは「10〜15回で限界がくる重さ」を目安に設定しましょう。軽すぎると筋肉への刺激が足りず、重すぎるとフォームが崩れてケガのリスクが高まります。
               </p>
               <p className="mt-2">
-                セット数は1種目あたり2〜3セットが目安です。セット間の休憩は1〜2分程度取りましょう。最初の数週間は筋肉痛がひどくなりやすいので、無理をせず、体の反応を見ながら徐々に負荷を上げていくことが大切です。
+                セット数は1種目あたり2〜3セットが目安です。セット間の休憩は{GOAL_ZONES[1].rest}程度取りましょう。最初の数週間は筋肉痛がひどくなりやすいので、無理をせず、体の反応を見ながら徐々に負荷を上げていくことが大切です。
               </p>
               <p className="mt-2">
                 なぜ10〜15回なのかというと、重量・回数・セットの組み合わせは目的によって変わり、初心者はその中で最もフォームが崩れにくい帯だからです。目的別の目安はこうなります。
@@ -154,24 +155,14 @@ export default function BeginnerGuidePage() {
                     </tr>
                   </thead>
                   <tbody>
-                    <tr>
-                      <td className="border border-gray-200 px-2 py-2 font-bold text-gray-700 whitespace-nowrap">筋力を上げる</td>
-                      <td className="border border-gray-200 px-2 py-2">85%以上</td>
-                      <td className="border border-gray-200 px-2 py-2">1〜5回</td>
-                      <td className="border border-gray-200 px-2 py-2">3〜5分</td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border border-gray-200 px-2 py-2 font-bold text-gray-700 whitespace-nowrap">筋肉を大きくする</td>
-                      <td className="border border-gray-200 px-2 py-2">67〜85%</td>
-                      <td className="border border-gray-200 px-2 py-2">6〜12回</td>
-                      <td className="border border-gray-200 px-2 py-2">1〜2分</td>
-                    </tr>
-                    <tr>
-                      <td className="border border-gray-200 px-2 py-2 font-bold text-gray-700 whitespace-nowrap">引き締め・持久力</td>
-                      <td className="border border-gray-200 px-2 py-2">67%以下</td>
-                      <td className="border border-gray-200 px-2 py-2">15回以上</td>
-                      <td className="border border-gray-200 px-2 py-2">30〜60秒</td>
-                    </tr>
+                    {GOAL_ZONES.map((z, idx) => (
+                      <tr key={z.goal} className={idx % 2 === 1 ? "bg-gray-50" : undefined}>
+                        <td className="border border-gray-200 px-2 py-2 font-bold text-gray-700 whitespace-nowrap">{z.goal}</td>
+                        <td className="border border-gray-200 px-2 py-2">{z.load}</td>
+                        <td className="border border-gray-200 px-2 py-2">{z.reps}</td>
+                        <td className="border border-gray-200 px-2 py-2">{z.rest}</td>
+                      </tr>
+                    ))}
                   </tbody>
                 </table>
               </div>
