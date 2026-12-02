@@ -74,7 +74,11 @@ export default function WorkoutTimePage() {
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
-                」と同じ値）を使います。
+                」と同じ値）を使います。休憩時間の決め方は「
+                <Link href="/column/rest-interval" className="text-orange-600 font-bold underline">
+                  筋トレのインターバルは何分？
+                </Link>
+                」で説明しています。
               </p>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
                 <table className="w-full text-xs md:text-sm border-collapse">

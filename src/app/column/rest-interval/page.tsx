@@ -1,0 +1,234 @@
+import Link from "next/link";
+import ShareButtons from "@/components/ShareButtons";
+import { pageMetadata } from "@/lib/metadata";
+import AuthorBox from "@/components/AuthorBox";
+import { GOAL_ZONES, SET_SCHEMES } from "@/lib/strengthStandards";
+import { exerciseMinutes } from "@/lib/sessionPlan";
+
+export const metadata = pageMetadata({
+  title: "筋トレのインターバルは何分？セット間の休憩時間を目的別・5×5・3×10別に - サクトレ",
+  description:
+    "セット間の休憩は、重さを伸ばすなら3〜5分、体を大きくするなら1〜2分、引き締め・持久力なら30〜60秒が目安です。目的別・セットの型別の休憩時間の表と、休憩を短くしすぎたときのサイン、時間がない日の詰め方をまとめました。",
+  path: "/column/rest-interval",
+});
+// description の休憩時間は GOAL_ZONES と同じ値（seo.config.mjs が文字列のまま読むので直書き）。
+
+const fiveByFive = SET_SCHEMES.find((s) => s.label === "5×5")!;
+const threeByTen = SET_SCHEMES.find((s) => s.label === "3×10")!;
+
+const range = (m: { min: number; max: number }) => `${m.min}〜${m.max}分`;
+
+export default function RestIntervalPage() {
+  const strength = GOAL_ZONES[0];
+  const size = GOAL_ZONES[1];
+  const endurance = GOAL_ZONES[2];
+
+  return (
+    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+      <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
+        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+          <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
+          <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
+            筋トレのインターバルは何分？セット間の休憩時間を目的別・5×5・3×10別に
+          </h1>
+
+          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+            <section>
+              <p>
+                結論から書くと、セット間の休憩（インターバル）は、<span className="font-bold">重いセットほど長く</span>とります。重さを伸ばしたいなら{strength.rest}、体を大きくしたいなら{size.rest}、引き締め・持久力が目的なら{endurance.rest}が目安です。
+              </p>
+              <p className="mt-2">
+                この記事では、目的別とセットの型別の休憩時間、休憩を短くしすぎたときのサイン、時間がない日の詰め方を説明します。
+              </p>
+            </section>
+
+            <section>
+              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+                目的別の休憩時間
+              </h2>
+              <div className="overflow-x-auto -mx-2 px-2">
+                <table className="w-full text-xs md:text-sm border-collapse">
+                  <thead>
+                    <tr className="bg-orange-50">
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">目的</th>
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">重さ（1RM比）</th>
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">回数</th>
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">休憩</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {GOAL_ZONES.map((z) => (
+                      <tr key={z.goal}>
+                        <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{z.goal}</td>
+                        <td className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap">{z.load}</td>
+                        <td className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap">{z.reps}</td>
+                        <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{z.rest}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-2 text-xs text-gray-500">
+                ※ 1RM＝1回だけ挙げられる最大の重さ。表は「
+                <Link href="/column/beginner-guide" className="text-orange-600 font-bold underline">
+                  筋トレ初心者が最初にやるべき5つのこと
+                </Link>
+                」の目的別の表と同じ値です。
+              </p>
+              <p className="mt-3">
+                重いセットほど、体が次のセットで同じ回数をこなせる状態に戻るまで時間がかかります。重さを伸ばしたい日に休憩を削ると、2セット目以降で回数が落ちて、重さを伸ばす練習になりません。
+              </p>
+            </section>
+
+            <section>
+              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+                5×5・3×8・3×10の休憩時間
+              </h2>
+              <p>
+                セットの型で決めている人は、こちらの表で見てください。1種目にかかる時間は、1セットを約1分として「セット数×（1セット＋休憩）」で出しています（「
+                <Link href="/column/workout-time" className="text-orange-600 font-bold underline">
+                  筋トレ1回は何分やればいい？
+                </Link>
+                」と同じ数え方です）。
+              </p>
+              <div className="overflow-x-auto -mx-2 px-2 mt-3">
+                <table className="w-full text-xs md:text-sm border-collapse">
+                  <thead>
+                    <tr className="bg-orange-50">
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">型</th>
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">休憩</th>
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap">1種目の時間</th>
+                      <th className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700">向いている目的</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {SET_SCHEMES.map((s) => (
+                      <tr key={s.label}>
+                        <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{s.label}</td>
+                        <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{s.rest}</td>
+                        <td className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap">{range(exerciseMinutes(s.label))}</td>
+                        <td className="border border-gray-200 px-2 py-2 text-gray-600">{s.purpose}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-3">
+                同じ日のなかでも、休憩は種目ごとに変えてかまいません。たとえば、最初のベンチプレスは{fiveByFive.label}で{fiveByFive.rest}、後半のダンベルの種目は{threeByTen.label}で{threeByTen.rest}、という組み方です。型と重さの決め方は「
+                <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
+                  5×5・3×10の重量はどう決める？
+                </Link>
+                」にあります。
+              </p>
+            </section>
+
+            <section>
+              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+                休憩が短すぎるときのサイン
+              </h2>
+              <ul className="space-y-2">
+                <li>
+                  ▸ <span className="font-bold">2セット目以降で、決めた回数ができない</span>：1セット目はできたのに後半で回数が落ちるなら、休憩を目安の長いほうに寄せます
+                </li>
+                <li>
+                  ▸ <span className="font-bold">息が整う前に次のセットを始めている</span>：とくにスクワットやデッドリフトは、息が上がったまま始めるとフォームが崩れやすくなります
+                </li>
+                <li>
+                  ▸ <span className="font-bold">フォームが崩れてきた</span>：重さを落とすか、休憩を長くします
+                </li>
+              </ul>
+              <p className="mt-3">
+                反対に、目安より長く休んでも、決めた回数がそろうなら問題ありません。休憩は「次のセットで決めた回数をこなすための時間」と考えて、回数がそろう長さをとってください。
+              </p>
+            </section>
+
+            <section>
+              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+                時間がない日の詰め方
+              </h2>
+              <p>
+                時間がない日に、全部の種目の休憩を一律に削るのはおすすめしません。重いメイン種目の休憩は残して、補助種目の数を減らすほうが、重さの伸びを保ちやすくなります。30分・45分・60分の日の組み方は「
+                <Link href="/column/workout-time" className="text-orange-600 font-bold underline">
+                  筋トレ1回は何分やればいい？
+                </Link>
+                」で紹介しています。
+              </p>
+              <p className="mt-2">
+                休憩がつい長くなる人は、スマホのタイマーで目安の長いほうを測ってください。セットの合間にスマホを見続けると、気づかないうちに休憩が延びがちです。ジムでは、休憩のあいだにマシンを長く占有しないのもマナーです（詳しくは「
+                <Link href="/column/gym-beginner" className="text-orange-600 font-bold underline">
+                  ジム初心者が最初にやるべきマシン5選
+                </Link>
+                」）。
+              </p>
+            </section>
+
+            <section className="bg-orange-50 border border-orange-100 rounded-xl p-4">
+              <p className="font-bold text-orange-600 mb-2">
+                筆者（筋トレ歴15年・フィジーク大会入賞）の場合
+              </p>
+              <p className="text-xs leading-relaxed">
+                私は40代で週5回トレーニングしていて、時間がない日は種目の数を減らしてでもウォームアップは残す、という優先順位にしています。
+                <br />
+                <br />
+                休憩も同じ考え方で組むのがおすすめです。時間を合わせたいときは、休憩を一律に削るより、まず種目の数で調整してください。重い種目の休憩を削ると、回数がそろわない日が増えて、結局その日の練習の質が下がります。
+              </p>
+            </section>
+
+            <section>
+              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
+              <h3 className="font-bold text-gray-800 mt-5 mb-2">アップセットのあいだも、同じだけ休みますか？</h3>
+              <p>
+                アップセットのあいだの休みは短くてかまいません。最後のアップセットと本番のあいだだけ、息が整うまで少し空けます。アップセットの組み方は「
+                <Link href="/column/warmup-sets" className="text-orange-600 font-bold underline">
+                  アップセットの重量と回数
+                </Link>
+                」にあります。
+              </p>
+              <h3 className="font-bold text-gray-800 mt-5 mb-2">休憩中は何をすればいいですか？</h3>
+              <p>
+                座って息を整えるだけで十分です。次のセットの重さを確かめたり、前のセットの回数を記録したりするのにも使えます。
+              </p>
+              <h3 className="font-bold text-gray-800 mt-5 mb-2">自重トレーニングでも休憩は必要ですか？</h3>
+              <p>
+                必要です。腕立て伏せや懸垂も、限界近くまでやるなら、次のセットで回数をそろえるための休憩をとってください。目安は、回数に合わせて上の目的別の表で見ます。
+              </p>
+            </section>
+
+            <section>
+              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
+              <ul className="space-y-2">
+                <li>
+                  ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力{strength.rest}・筋肥大{size.rest}・持久力{endurance.rest}</span>
+                </li>
+                <li>▸ 2セット目以降で回数が落ちるなら、休憩を長いほうに寄せる</li>
+                <li>▸ 長く休んでも回数がそろうなら問題ない</li>
+                <li>▸ 時間がない日は休憩を一律に削らず、補助種目の数で調整する</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+        <ShareButtons
+          url="https://sakutore.jp/column/rest-interval"
+          title="筋トレのインターバルは何分？セット間の休憩時間を目的別・5×5・3×10別に"
+        />
+
+        <AuthorBox />
+
+        <div className="text-center space-y-3">
+          <Link
+            href="/questions"
+            className="inline-block w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-2xl transition-all duration-200 hover:shadow-lg"
+          >
+            今日の分のメニューを作る
+          </Link>
+          <div>
+            <Link href="/column" className="text-orange-500 font-bold hover:text-orange-600 transition-colors text-sm">
+              コラム一覧に戻る
+            </Link>
+          </div>
+        </div>
+      </div>
+    </main>
+  );
+}
