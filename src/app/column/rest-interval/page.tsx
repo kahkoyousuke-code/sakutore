@@ -33,7 +33,7 @@ export default function RestIntervalPage() {
           <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
             <section>
               <p>
-                結論から書くと、セット間の休憩（インターバル）は、<span className="font-bold">重いセットほど長く</span>とります。重さを伸ばしたいなら{strength.rest}、体を大きくしたいなら{size.rest}、引き締め・持久力が目的なら{endurance.rest}が目安です。
+                結論から書くと、セット間の休憩（インターバル）は、<span className="font-bold">重いセットほど長く</span>とります。重さを伸ばしたい（筋力を上げる）なら{strength.rest}、体を大きくしたい（筋肉を大きくする）なら{size.rest}、引き締め・持久力が目的なら{endurance.rest}が目安です。
               </p>
               <p className="mt-2">
                 この記事では、目的別とセットの型別の休憩時間、休憩を短くしすぎたときのサイン、時間がない日の詰め方を説明します。トレーニングの日と日のあいだに何日休むかは「
@@ -78,10 +78,10 @@ export default function RestIntervalPage() {
                 」の目的別の表と同じ値です。
               </p>
               <p className="mt-3">
-                重いセットや限界に近いセット、スクワットのように大きな筋肉を使う種目ほど、次のセットで同じ回数をこなせる状態に戻るまで時間がかかります。重さを伸ばしたい日に休憩を削ると、2セット目以降で回数が落ちやすく、重さを伸ばす練習としては効率が下がります。
+                重いセットや限界に近いセット、スクワットのように大きな筋肉を使う種目ほど、次のセットで同じ回数をこなせる状態に戻るまで時間がかかります。重さを伸ばしたい日に休憩を削ると、2セット目以降で回数が落ちやすく、練習の効率が下がります。
               </p>
               <p className="mt-2">
-                筋肉を大きくしたい場合も、休憩は長めで不利になるわけではありません。1分と3分を比べて、3分のほうが筋肉が大きくなったという研究もあります。表の{size.rest}は「時間内に終えやすく、回数もそろいやすい目安」で、上限ではありません。回数がそろわないなら、2分を超えて休んでかまいません。
+                筋肉を大きくしたい場合も、休憩は長めで不利になるわけではありません。1分と3分を比べて、3分のほうが筋肉が大きくなったという研究もあります。表の{size.rest}は「時間内に終えやすく、回数もそろいやすい目安」で、上限ではありません。回数がそろわないなら、{threeByTen.restMax}分を超えて休んでかまいません。
               </p>
             </section>
 
@@ -90,7 +90,7 @@ export default function RestIntervalPage() {
                 5×5・3×8・3×10の休憩時間
               </h2>
               <p>
-                セットの型で決めている人は、こちらの表で見てください。1種目に何分かかるかは「
+                5×5のようなセットの型でメニューを決めている人は、こちらの表を見てください。1種目に何分かかるかは「
                 <Link href="/column/workout-time" className="text-orange-600 font-bold underline">
                   筋トレ1回は何分やればいい？
                 </Link>
@@ -117,7 +117,10 @@ export default function RestIntervalPage() {
                 </table>
               </div>
               <p className="mt-3">
-                {fiveByFive.label}の重さは、目的別の表の「筋力を上げる」行（1RMの85%以上）より少し軽めですが、5回の型なので休憩は筋力の行と同じにしています。同じ日のなかでも、休憩は種目ごとに変えてかまいません。たとえば、最初のベンチプレスは{fiveByFive.label}で{fiveByFive.rest}、後半のダンベルの種目は{threeByTen.label}で{threeByTen.rest}、という組み方です。型と重さの決め方は「
+                {fiveByFive.label}の重さは、目的別の表の「筋力を上げる」行（1RMの{strength.load}）より少し軽めですが、1セット5回の型なので、休憩は「筋力を上げる」行と同じにしています。
+              </p>
+              <p className="mt-2">
+                同じ日のなかでも、休憩は種目ごとに変えてかまいません。たとえば、最初のベンチプレスは{fiveByFive.label}で{fiveByFive.rest}、後半のダンベルの種目は{threeByTen.label}で{threeByTen.rest}、という組み方です。型と重さの決め方は「
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
@@ -127,11 +130,11 @@ export default function RestIntervalPage() {
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
-                休憩が短すぎるときのサイン
+                休憩を短くしすぎたときのサイン
               </h2>
               <ul className="space-y-2">
                 <li>
-                  ▸ <span className="font-bold">2セット目以降で、決めた回数ができない</span>：1セット目で余裕が{SET_RESERVE_REPS}回残っていたのに後半で回数が落ちるなら、休憩を目安の長いほうに寄せます。1セット目から余裕がなかったなら、休憩より先に重さを見直します
+                  ▸ <span className="font-bold">2セット目以降で、決めた回数ができない</span>：1セット目では、あと{SET_RESERVE_REPS}回できる余裕があったのに、後半で回数が落ちるなら、休憩を目安の長いほうに寄せます。1セット目から余裕がなかったなら、休憩より先に重さを見直します
                 </li>
                 <li>
                   ▸ <span className="font-bold">息が整う前に次のセットを始めている</span>：とくにスクワットやデッドリフトは、息が上がったまま始めるとフォームが崩れやすくなります
@@ -150,14 +153,17 @@ export default function RestIntervalPage() {
                 時間がない日の詰め方
               </h2>
               <p>
-                時間がない日に、全部の種目の休憩を一律に削るのはおすすめしません。重いメイン種目の休憩は残して、補助種目の数を減らすほうが、重さの伸びを保ちやすくなります。それでも収まらない日は、メインの型を{fiveByFive.label}から{threeByEight.label}に替えます。重さも軽くなるので、休憩が短くなっても回数がそろいます。休憩だけを削って、重さはそのまま、という組み方は避けてください。30分・45分・60分の日の組み方は「
+                時間がない日に、全部の種目の休憩を一律に削るのはおすすめしません。重いメイン種目の休憩は削らずに、補助種目の数を減らすほうが、重さの伸びを保ちやすくなります。それでも収まらない日は、メインの型を{fiveByFive.label}から{threeByEight.label}に替えます。{threeByEight.label}は{fiveByFive.label}より軽い重さで行うので、休憩を短くしても回数がそろいます。休憩だけを削って、重さはそのまま、という組み方は避けてください。
+              </p>
+              <p className="mt-2">
+                30分・45分・60分の日の組み方は「
                 <Link href="/column/workout-time" className="text-orange-600 font-bold underline">
                   筋トレ1回は何分やればいい？
                 </Link>
                 」で紹介しています。
               </p>
               <p className="mt-2">
-                予定の時間に終えたい日は、タイマーで休憩を測りましょう。セットの合間にスマホを見続けると、知らないうちに休憩が延びて、予定より遅く終わりがちです。サクトレで作ったメニューなら、種目ごとの休憩時間のボタンを押すとタイマーが動きます。ジムでは、休憩のあいだにマシンを長く占有しないのもマナーです（詳しくは「
+                予定どおりに終えたい日は、タイマーで休憩を測りましょう。セットの合間にスマホを見続けると、知らないうちに休憩が延びて、予定より遅く終わりがちです。サクトレで作ったメニューなら、種目ごとの休憩時間のボタンを押すとタイマーが動きます。ジムでは、休憩中にマシンを長く独り占めしないのもマナーです（詳しくは「
                 <Link href="/column/gym-beginner" className="text-orange-600 font-bold underline">
                   ジム初心者が最初にやるべきマシン5選
                 </Link>
@@ -170,7 +176,7 @@ export default function RestIntervalPage() {
                 筆者（筋トレ歴15年・フィジーク大会入賞）の場合
               </p>
               <p className="text-xs leading-relaxed">
-                私は40代で週5回トレーニングしていて、時間がない日は種目の数を減らしてでもウォームアップは残す、という優先順位にしています。
+                私は40代で週5回トレーニングしていて、時間がない日は種目の数を減らしてでもウォームアップは残す、という優先順位で組んでいます。
                 <br />
                 <br />
                 休憩も、ウォームアップと同じく「削ると、結局その日の練習の質が落ちる」側に入れて考えるのがおすすめです。
@@ -181,11 +187,11 @@ export default function RestIntervalPage() {
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">ベンチプレスのインターバルは何分ですか？</h3>
               <p>
-                5回前後の重い日（{fiveByFive.label}）なら{fiveByFive.rest}、10回前後（{threeByTen.label}）なら{threeByTen.rest}が目安です。スクワットやデッドリフトのように大きな筋肉を使う種目は、同じ回数でも目安の長いほうに寄せてください。本番前のアップセットのあいだは短くてかまいません。
+                5回前後の重い日（{fiveByFive.label}）なら{fiveByFive.rest}、10回前後の日（{threeByTen.label}）なら{threeByTen.rest}が目安です。スクワットやデッドリフトのように大きな筋肉を使う種目は、同じ回数でも目安の長いほうに寄せてください。アップセット（本番前の軽いセット）のあいだの休憩は短くてかまいません。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">アップセットのあいだも、同じだけ休みますか？</h3>
               <p>
-                アップセットのあいだの休みは短くてかまいません。最後のアップセットと本番のあいだだけ、息が整うまで少し空けます。アップセットの組み方は「
+                アップセット同士の休憩は短くてかまいません。最後のアップセットと本番のセットのあいだだけ、息が整うまで少し空けます。アップセットの組み方は「
                 <Link href="/column/warmup-sets" className="text-orange-600 font-bold underline">
                   アップセットの重量と回数
                 </Link>
@@ -197,7 +203,7 @@ export default function RestIntervalPage() {
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">自重トレーニングでも休憩は必要ですか？</h3>
               <p>
-                必要です。腕立て伏せや懸垂も、限界近くまでやるなら、15回以上でも{size.rest}ほど休んで、次のセットで回数がそろうか確かめてください。
+                必要です。腕立て伏せや懸垂でも、限界近くまでやるなら、1セット15回以上できる場合でも{size.rest}休んで、次のセットで回数がそろうか確かめてください。
               </p>
             </section>
 
@@ -205,14 +211,14 @@ export default function RestIntervalPage() {
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>
-                  ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力{strength.rest}・筋肥大{size.rest}（長めでも可）・持久力{endurance.rest}</span>
+                  ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力アップ{strength.rest}／筋肉を大きくする{size.rest}（長めでも可）／引き締め・持久力{endurance.rest}</span>
                 </li>
                 <li>▸ 2セット目以降で回数が落ちるなら、休憩を長いほうに寄せる</li>
                 <li>▸ 長く休んでも回数がそろうなら問題ない</li>
                 <li>▸ 時間がない日は休憩を一律に削らず、補助種目の数で調整する</li>
               </ul>
               <p className="mt-3">
-                サクトレのメニュー作成では、種目ごとに休憩時間が表示され、押すとタイマーが動きます。重さを伸ばしたい日は、最初の重い種目だけ休憩を{strength.rest}に延ばしてかまいません。
+                サクトレのメニュー作成では、種目ごとに休憩時間のボタンが表示され、押すとタイマーが動きます。重さを伸ばしたい日は、最初の重い種目だけ休憩を{strength.rest}に延ばしてかまいません。
               </p>
             </section>
           </div>
