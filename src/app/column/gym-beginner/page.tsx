@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { GOAL_ZONES } from "@/lib/strengthStandards";
 
 export const metadata = pageMetadata({
   title: "ジム初心者が最初にやるべきマシン5選｜回る順番つき - サクトレ",
@@ -210,7 +211,7 @@ export default function GymBeginnerPage() {
                   <div>
                     <p className="font-bold">マシンを長時間占有する</p>
                     <p className="mt-1 text-gray-600">
-                      セットの合間に長時間スマホを見たり、次の人を待たせたりするのはマナー違反です。マシン中心なら、セット間の休憩は1〜2分を目安にし、混雑時は譲り合いを心がけましょう。
+                      セットの合間に長時間スマホを見たり、次の人を待たせたりするのはマナー違反です。マシン中心なら、セット間の休憩は{GOAL_ZONES[1].rest}を目安にし、混雑時は譲り合いを心がけましょう。
                     </p>
                   </div>
                 </div>

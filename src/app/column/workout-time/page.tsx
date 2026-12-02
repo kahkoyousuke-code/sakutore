@@ -74,7 +74,11 @@ export default function WorkoutTimePage() {
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
-                」と同じ値）を使います。
+                」と同じ値）を使います。休憩時間の決め方は「
+                <Link href="/column/rest-interval" className="text-orange-600 font-bold underline">
+                  筋トレのインターバルは何分？
+                </Link>
+                」で説明しています。
               </p>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
                 <table className="w-full text-xs md:text-sm border-collapse">
@@ -239,7 +243,7 @@ export default function WorkoutTimePage() {
                 予定より時間がかかってしまうのはなぜですか？
               </h3>
               <p>
-                よくある原因は、休憩が目安より長くなっていることです。セット間にスマホを見ていると、気づかないうちに延びがちです。タイマーを使って、型ごとの休憩の目安のうち、長いほうを超えないようにしてください。
+                よくある原因は、休憩が目安より長くなっていることです。セット間にスマホを見ていると、気づかないうちに延びがちです。予定の時間に収めたいなら、タイマーを使って、型ごとの休憩の目安のうち、長いほうを超えないようにしてください。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
                 自宅でやるときも同じですか？

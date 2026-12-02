@@ -108,7 +108,11 @@ export default function SetsAndRepsPage() {
                 <Link href="/column/beginner-guide" className="text-orange-600 font-bold underline">
                   筋トレ初心者が最初にやるべき5つのこと
                 </Link>
-                の目的別の表と同じ考え方です。5回は「筋力を上げる」範囲、8〜10回は「筋肉を大きくする」範囲に入ります。
+                の目的別の表と同じ考え方です。5回は「筋力を上げる」範囲、8〜10回は「筋肉を大きくする」範囲に入ります。休憩時間だけをまとめた表は「
+                <Link href="/column/rest-interval" className="text-orange-600 font-bold underline">
+                  筋トレのインターバルは何分？
+                </Link>
+                」にあります。
               </p>
               <p className="mt-2">
                 ただし、5×5の重さは初心者記事の表の「筋力を上げる」行（1RMの85%以上）より軽くなります。1RMの85%前後は、<span className="font-bold">5回がほぼ限界になる重さ</span>です。この重さで5回を5セットそろえるのは難しいので、5×5ではもう少し軽くします。
