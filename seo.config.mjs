@@ -144,6 +144,8 @@ const config = {
     { kw: "腕を太く", path: "/column/arm-training" },
     { kw: "二頭", path: "/column/arm-training" },
     { kw: "三頭", path: "/column/arm-training" },
+    { kw: "ダンベルカール", path: "/column/dumbbell-curl" },
+    { kw: "ハンマーカール", path: "/column/dumbbell-curl" },
     { kw: "インターバル", path: "/column/rest-interval" },
     { kw: "セット間", path: "/column/rest-interval" },
     { kw: "休憩", path: "/column/rest-interval" },

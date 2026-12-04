@@ -72,7 +72,6 @@
 
 **食事・栄養・サプリの話は書かない。** 食事は姉妹サイトのサクメシ、サプリはサクサプの領域（2026-11-22 決定。下の「見送り」に移した4件を参照）。サクトレはトレーニングのやり方・重さ・器具に絞る。
 
-- [ ] ダンベルカールは何kg？（体重別・レベル別）— 狙うクエリ `ダンベルカール 何キロ`・`ダンベルカール 重さ 目安`・`ダンベルカール 女性 何キロ`。重さは `dumbbellStandards.ts` の `curl`（男女×初心者・中級者）からそのまま出せる。`/column/arm-training`（三頭を優先する理由・カールの例あり）と `/column/dumbbell-weight`（種目別の一覧）と食い違わせない。title は「ダンベルカール」に絞り、「腕トレ」「腕を太く」は arm-training に任せる（2026-12-02 追加）
 - [ ] スミスマシンとフリーのバーベルで、重さはどう違う？ — 狙うクエリ `スミスマシン ベンチプレス 重さ 違い`・`スミスマシン バーの重さ`。power-rack・chest-training にスミスの受け皿が無い。**換算の数字（スミスのバーの重さ・フリーとの差）は機種で違い、共通モジュールにも無い**ので、数字で答えられる根拠が見つからなければ「機種で違う理由と、自分の換算の出し方」に角度を絞るか見送る（2026-12-02 追加）
 - [ ] 筋トレの記録のつけ方（何を残せば伸びが分かるか）— 狙うクエリ `筋トレ 記録 つけ方`・`筋トレ 記録 何を書く`。Bing で一番人が来ている `/rm-calculator` の隣の話題で、記録した「◯kg×◯回」を1RMに直して伸びを見る使い方を案内できる。`/column/effect-timeline` の「変化を見逃さないための記録の取り方」と `/column/big3-progress`（記録を残す）と食い違わせない。数字は `strengthStandards.ts`（`estimate1RM`・`WEIGHT_STEP_KG`・`SET_RESERVE_REPS`）だけ。アプリ比較はしない（2026-12-04 追加）
 
@@ -139,3 +138,4 @@
 - [x] ジムで胸を鍛える（ベンチ以外の種目と重さ）→ `/column/chest-training`（2026-11-27公開。領域外リストから。ネタ帳の注記どおり title に「平均」「何kg」を入れず、ベンチの目安は bench-press-average に任せた。並びは `dayOrder.ts` の胸の日、ベンチで組む重さは `schemeWeight`／`toPlate`、ダンベルプレスの体重別の重さは `dumbbellStandards.ts` から出した。インクラインとフライの重さはモジュールに数字が無いので「表より軽く」とだけ書いた）
 - [x] BIG3は1年でどこまで伸びる？（レベルごとの到達期間）→ `/column/big3-progress`（2026-11-30公開。次のレベルまでの期間 `LEVEL_STEP_PERIOD` を数字（`LEVEL_STEP_MONTHS`）に直して足し上げる `levelArrivalMonths()` を `strengthStandards.ts` に置き、文言は数字から作るようにした（表示は変わらない）。筆者の記録は 10years の「年表は記録していない」に合わせ、始点と自己ベストだけを書いた。筆者のBIG3の数字は `author.ts` の `AUTHOR_LIFTS` に置いた）
 - [x] セット間の休憩（インターバル）は何分？ → `/column/rest-interval`（2026-12-02公開。beginner-guide の目的別の表（重さ・回数・休憩）を `strengthStandards.ts` の `GOAL_ZONES` に移し、筋力・筋肥大の休憩は `SET_SCHEMES` から読むようにした（beginner-guide・gym-beginner の表示は変わらない）。型別の1種目の時間は `sessionPlan.ts` の `exerciseMinutes`）
+- [x] ダンベルカールは何kg？（体重別・レベル別）→ `/column/dumbbell-curl`（2026-12-04公開。重さは `dumbbellStandards.ts` の `curl` からそのまま出し、カールの種類ごとの重さはモジュールに数字が無いので「表と同じくらい／表より軽め」とだけ書いた。title は「ダンベルカール」に絞り、腕を太くする話は arm-training に任せた。筆者の話は arm-training の筆者欄の事実（腕が育ったのはベンチが伸びた時期）の範囲）
