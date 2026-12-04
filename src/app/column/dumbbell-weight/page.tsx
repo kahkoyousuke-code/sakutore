@@ -185,6 +185,10 @@ export default function DumbbellWeightPage() {
                 <Link href="/column/shoulder-training" className="text-orange-600 font-bold underline">
                   ショルダープレス・サイドレイズは何kg？
                 </Link>
+                に、ダンベルカールの体重別の重さは
+                <Link href="/column/dumbbell-curl" className="text-orange-600 font-bold underline">
+                  ダンベルカールは何kg？
+                </Link>
                 にまとめました。
               </p>
             </section>

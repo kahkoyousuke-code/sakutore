@@ -179,7 +179,11 @@ export default function ArmTrainingPage() {
                 <span className="font-bold">
                   初心者が片手{formatDumbbell(curlBeginner)}、中級者で{formatDumbbell(curlIntermediate)}
                 </span>
-                （どちらも反動なしで10回）です。他の種目の目安は
+                （どちらも反動なしで10回）です。体重別・男女別の表は
+                <Link href="/column/dumbbell-curl" className="text-orange-600 font-bold underline">
+                  ダンベルカールは何kg？
+                </Link>
+                に、他の種目の目安は
                 <Link href="/column/dumbbell-weight" className="text-orange-600 font-bold underline">
                   ダンベルは何kgを買えばいい？
                 </Link>

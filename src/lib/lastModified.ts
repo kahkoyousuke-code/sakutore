@@ -14,7 +14,7 @@
  */
 export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/": "2026-08-11",
-  "/column": "2026-12-02",
+  "/column": "2026-12-04",
   "/questions": "2026-08-01",
   "/rm-calculator": "2026-11-08",
   "/weight-checker": "2026-11-08",
@@ -30,7 +30,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/abs-body-fat": "2026-11-09",
   "/column/abs-training": "2026-11-09",
   "/column/alcohol": "2026-09-18",
-  "/column/arm-training": "2026-10-29",
+  "/column/arm-training": "2026-12-04",
   "/column/back-benefits": "2026-11-19",
   "/column/back-pain": "2026-11-19",
   "/column/beginner-guide": "2026-10-19",
@@ -44,7 +44,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/deadlift-weight-level": "2026-11-19",
   "/column/diet-rebound-muscle": "2026-10-25",
   "/column/dumbbell-press-level": "2026-10-01",
-  "/column/dumbbell-weight": "2026-10-29",
+  "/column/dumbbell-weight": "2026-12-04",
   "/column/effect-timeline": "2026-10-25",
   "/column/everyday-training": "2026-10-26",
   "/column/frequency": "2026-09-22",
@@ -85,6 +85,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/chest-training": "2026-11-27",
   "/column/big3-progress": "2026-11-30",
   "/column/rest-interval": "2026-12-02",
+  "/column/dumbbell-curl": "2026-12-04",
 };
 
 /**
