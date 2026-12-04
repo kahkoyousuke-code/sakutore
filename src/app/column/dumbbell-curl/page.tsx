@@ -20,9 +20,9 @@ import {
 import { findExerciseDetail } from "@/lib/exercises";
 
 export const metadata = pageMetadata({
-  title: "ダンベルカールは何kg？体重別・男女別の重さの目安と、効かせるための選び方 - サクトレ",
+  title: "ダンベルカールは何kg？体重別・男女別の重さの目安｜ハンマーカール・インクラインも - サクトレ",
   description:
-    "ダンベルカールの重さは、反動なしで10回できる重さが目安です。体重別・男女別の早見表と、3×8・3×10で組むときの重さ、ハンマーカールやインクラインカールとの違い、重すぎるときのサインをまとめました。",
+    "ダンベルカールの重さは、反動なしでちょうど10回できる重さが目安です。体重別・男女別の早見表と、3×8・3×10で組むときの重さ、ハンマーカールやインクラインカールとの違い、重すぎるときのサインをまとめました。",
   path: "/column/dumbbell-curl",
 });
 
@@ -34,24 +34,25 @@ const GENDERS: { id: Gender; label: string; weights: number[] }[] = [
 const threeByEight = SET_SCHEMES.find((s) => s.label === "3×8")!;
 const threeByTen = SET_SCHEMES.find((s) => s.label === "3×10")!;
 
-// 例に使う体重（kg）。
+// 例に使う体重（kg）。女性は /column/dumbbell-weight の例と同じ体重。
 const SAMPLE_BW = 70;
+const SAMPLE_FEMALE_BW = 55;
 
 // カールの種類。重さの数字はモジュールに無いので、ダンベルカールとの比べ方だけを書く。
 const VARIANTS = [
   {
     name: "ダンベルカール",
-    feature: "基本の種目。手のひらを上に向けて曲げる",
+    feature: "基本の種目。手のひらを上に向けながら曲げる",
     weight: "表の重さ",
   },
   {
     name: "ハンマーカール",
     feature: "手のひらを内側に向けたまま曲げる。腕の外側と前腕にも効く",
-    weight: "ダンベルカールと同じくらい",
+    weight: "同じくらい（人により前後）",
   },
   {
     name: "インクラインダンベルカール",
-    feature: "背もたれを倒したベンチで、肘を体の後ろに置いて曲げる。伸びた状態から曲げられる",
+    feature: "背もたれを倒したベンチで、肘を体の後ろに置いて曲げる。二頭筋を大きく伸ばした位置から曲げられる",
     weight: "表より軽め",
   },
   {
@@ -66,6 +67,8 @@ export default function DumbbellCurlPage() {
   const incline = findExerciseDetail("インクラインダンベルカール");
   const sampleBeginner = dumbbellWeight(SAMPLE_BW, "curl", "male", "初心者");
   const sampleMid = dumbbellWeight(SAMPLE_BW, "curl", "male", "中級者");
+  const femaleBeginner = dumbbellWeight(SAMPLE_FEMALE_BW, "curl", "female", "初心者");
+  const femaleMid = dumbbellWeight(SAMPLE_FEMALE_BW, "curl", "female", "中級者");
   const tableReps = threeByEight.reps + SET_RESERVE_REPS;
 
   return (
@@ -74,13 +77,13 @@ export default function DumbbellCurlPage() {
         <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
-            ダンベルカールは何kg？体重別・男女別の重さの目安と、効かせるための選び方
+            ダンベルカールは何kg？体重別・男女別の重さの目安｜ハンマーカール・インクラインも
           </h1>
 
           <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
             <section>
               <p>
-                結論から書くと、ダンベルカールの重さは<span className="font-bold">反動なしで10回できる重さ</span>が目安です。体重{SAMPLE_BW}kgの男性なら、初心者で片手{formatDumbbell(sampleBeginner)}、中級者で片手{formatDumbbell(sampleMid)}くらいです。
+                結論から書くと、ダンベルカールの重さは<span className="font-bold">反動なしでちょうど{tableReps}回できる（{tableReps}回で限界が来る）重さ</span>が目安です。体重{SAMPLE_BW}kgの男性なら、初心者で片手{formatDumbbell(sampleBeginner)}、中級者で片手{formatDumbbell(sampleMid)}くらいです。体重{SAMPLE_FEMALE_BW}kgの女性なら、初心者で片手{formatDumbbell(femaleBeginner)}、中級者で片手{formatDumbbell(femaleMid)}くらいです。
               </p>
               <p className="mt-2">
                 カールは、重くするほど体を後ろに反らす反動が入りやすい種目です。この記事では、体重別・男女別の重さの目安と、セットを組むときの重さ、カールの種類による違い、重すぎるときのサインを説明します。
@@ -93,7 +96,7 @@ export default function DumbbellCurlPage() {
               </h2>
               {GENDERS.map((g) => (
                 <div key={g.id} className="mt-3">
-                  <p className="font-bold text-gray-800 mb-2">{g.label}（片手1個・反動なしで10回できる重さ）</p>
+                  <p className="font-bold text-gray-800 mb-2">{g.label}（片手1個・反動なしでちょうど{tableReps}回できる重さ）</p>
                   <div className="overflow-x-auto -mx-2 px-2">
                     <table className="w-full text-xs md:text-sm border-collapse">
                       <thead>
@@ -132,7 +135,7 @@ export default function DumbbellCurlPage() {
                   <Link href="/column/dumbbell-weight" className="text-orange-600 font-bold underline">
                     ダンベルは何kgを買えばいい？
                   </Link>
-                  」の表と同じ基準です。ジムのダンベルは1kgや2kg刻みのことが多いので、表の重さに近いものを選んでください。
+                  」の表と同じ基準です。ジムや自宅のダンベルに表と同じ重さがないときは、近い重さのうち軽いほうから始めてください。
                 </li>
               </ul>
             </section>
@@ -142,14 +145,14 @@ export default function DumbbellCurlPage() {
                 セットを組むときの重さ
               </h2>
               <p>
-                表は「{tableReps}回で限界が来る重さ」なので、{threeByEight.label}ならそのまま使えます。{threeByTen.label}で組むなら、表より一段軽いダンベルで始めてください。休憩はどちらも{threeByTen.rest}が目安です（「
+                表は「{tableReps}回で限界が来る重さ」なので、{threeByEight.label}ならそのまま使えます。{threeByTen.label}で組むなら、表より一段軽いダンベルで始めてください。休憩は{threeByEight.label}なら{threeByEight.rest}、{threeByTen.label}なら{threeByTen.rest}が目安です（「
                 <Link href="/column/rest-interval" className="text-orange-600 font-bold underline">
                   筋トレのインターバルは何分？
                 </Link>
                 」）。
               </p>
               <p className="mt-2">
-                全セットで決めた回数がそろったら、次は一段重いダンベルにします。ダンベルは刻みが大きいので、重くした直後は回数が落ちても普通です。決めた回数に戻るまで、同じ重さで続けてください。
+                全セットで決めた回数がそろったら、次は一段重いダンベルにします。カールは扱う重さが軽いので、一段重くするだけでも負荷が大きく上がります。重くした直後は回数が落ちても普通です。決めた回数に戻るまで、同じ重さで続けてください。
               </p>
             </section>
 
@@ -178,7 +181,10 @@ export default function DumbbellCurlPage() {
                 </table>
               </div>
               <p className="mt-3">
-                インクラインダンベルカールは、腕が伸びた状態から曲げるぶん、同じ重さでもきつく感じます。表の重さから一段か二段軽いダンベルで、{tableReps}回できる重さを探してください。
+                ハンマーカールは、ダンベルカールと同じくらいの重さが目安です。手のひらを内側に向けたまま曲げるので、力こぶに加えて前腕の筋肉も使います。人によって少し重く持てたり軽くなったりするので、表の重さから始めて、反動なしで{tableReps}回できるかで調整してください。
+              </p>
+              <p className="mt-2">
+                インクラインダンベルカールは、肘が体の後ろにあり、二頭筋が引き伸ばされた位置から曲げます。反動も使えないので、同じ重さでもきつく感じます。表の重さから一段か二段軽いダンベルで、{tableReps}回できる重さを探してください。
                 {incline && <>ポイントは「{incline.formTips}」です。</>}
               </p>
             </section>
@@ -191,6 +197,7 @@ export default function DumbbellCurlPage() {
                 <li>▸ <span className="font-bold">体を後ろに反らして持ち上げている</span>：腰で反動をつけている状態です</li>
                 <li>▸ <span className="font-bold">肘が前に動いている</span>：肩の力で持ち上げています</li>
                 <li>▸ <span className="font-bold">下ろすときに一気に落ちる</span>：下ろす動きを支えきれていません</li>
+                <li>▸ <span className="font-bold">下まで下ろさず、途中で切り返している</span>：動かす幅が狭くなっています</li>
               </ul>
               <p className="mt-3">
                 どれかに当てはまったら、一段軽いダンベルに替えてください。
@@ -204,10 +211,10 @@ export default function DumbbellCurlPage() {
                 筆者（筋トレ歴15年・フィジーク大会入賞）の場合
               </p>
               <p className="text-xs leading-relaxed">
-                正直に書くと、私の腕が育った時期は、カールを増やした時期ではありませんでした。ベンチプレスの自己ベストは{AUTHOR_LIFTS.bench}kgですが、腕が太くなったのは、ベンチプレスの重さが伸びた時期と重なっています。腕の日だけを熱心にやっていた時期は、疲れてベンチの重さが落ち、腕も止まりました。
+                正直に書くと、私の腕が育った時期は、腕トレを増やした時期ではありませんでした。ベンチプレスの自己ベストは{AUTHOR_LIFTS.bench}kgですが、腕が太くなったのは、ベンチプレスの重さが伸びた時期と重なっています。腕の日だけを熱心にやっていた時期は、疲れてベンチの重さが落ち、腕も止まりました。
                 <br />
                 <br />
-                だからダンベルカールは、重さを競うより、表の重さを反動なしで丁寧に扱うのがおすすめです。腕を太くしたいなら、カールより先に腕の裏側（三頭筋）を鍛えることも考えてください（「
+                なので、カールの重さを伸ばすことにこだわる必要はありません。表の重さを反動なしで扱えれば十分で、腕を太くしたいなら、カールより先に腕の裏側（三頭筋）や、ベンチプレスのような押す種目を見直すほうが近道です（「
                 <Link href="/column/arm-training" className="text-orange-600 font-bold underline">
                   腕を太くする筋トレ
                 </Link>
@@ -219,7 +226,7 @@ export default function DumbbellCurlPage() {
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">片手と両手同時、どちらがいいですか？</h3>
               <p>
-                どちらでもかまいません。片手ずつ交互に行うと、反対の手を休めながら進められるので、1回ずつ丁寧に動かしやすくなります。両手同時は時間が短く済みます。
+                どちらでもかまいません。片手ずつ交互に行うと、反対の手を休めながら進められるので、1回ずつ丁寧に動かしやすい人が多いです。両手同時は時間が短く済みます。交互に行うときも、回数は片手ごとに数えます（片手{tableReps}回ずつ）。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">バーベルカールとどちらがいいですか？</h3>
               <p>
@@ -238,11 +245,11 @@ export default function DumbbellCurlPage() {
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
-                <li>▸ ダンベルカールの重さは、反動なしで10回できる重さ。体重別の表で確かめる</li>
+                <li>▸ ダンベルカールの重さは、反動なしでちょうど{tableReps}回できる重さ。体重別の表で確かめる</li>
                 <li>
                   ▸ {threeByEight.label}なら表の重さのまま、{threeByTen.label}なら一段軽く
                 </li>
-                <li>▸ インクラインやコンセントレーションは、表より軽め</li>
+                <li>▸ ハンマーカールは表と同じくらい、インクラインやコンセントレーションは表より軽め</li>
                 <li>▸ 体を反らす・肘が前に出る・一気に落ちるなら重すぎる</li>
                 <li>▸ 腕を太くしたいなら、カールより先に三頭筋も</li>
               </ul>
@@ -252,7 +259,7 @@ export default function DumbbellCurlPage() {
 
         <ShareButtons
           url="https://sakutore.jp/column/dumbbell-curl"
-          title="ダンベルカールは何kg？体重別・男女別の重さの目安と、効かせるための選び方"
+          title="ダンベルカールは何kg？体重別・男女別の重さの目安｜ハンマーカール・インクラインも"
         />
 
         <AuthorBox />
