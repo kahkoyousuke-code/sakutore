@@ -69,6 +69,8 @@ Next.js 14 App Router / TypeScript / React 18 / Tailwind CSS 3.4 / Anthropic SDK
 
 ## コラム記事を追加するときの手順
 
+既存記事を編集する前に `git status` とファイルの更新時刻を確認する。別セッションが編集中らしければ並行して編集せず報告する。
+
 `src/app/column/<slug>/page.tsx` を作り、以下を**全部**やる。
 
 1. `pageMetadata({ title, description, path })` で metadata をエクスポート（直書きしない）
@@ -106,6 +108,9 @@ Next.js 14 App Router / TypeScript / React 18 / Tailwind CSS 3.4 / Anthropic SDK
 - 未着手の候補は `docs/column-backlog.md` の未チェック項目を読む
 - レポートの「打ち手」には、上の「このサイトのゴール」の実測（効くのは順位とCTR、
   新記事は競合の混雑度で決める）を反映してある
+- GSC の画面操作は Chrome拡張で、プロパティ一覧 → URL検査バーから入る（検査URLを直接開くと失敗する）
+- インデックス登録リクエストで「割り当て超過」が出たら再試行せず、残りURLをメモリに「インデックス登録待ち」として記録して次へ進む
+- GSC データを比較するときは、メモリ内の GSC チェックファイルを日付順に並べて最新を基準にする（MEMORY.md の索引だけに頼らない）
 
 ## Bing（流入の最大の入口）
 
