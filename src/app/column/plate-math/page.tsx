@@ -11,7 +11,7 @@ import { BAR_KG, PLATE_SIZES, SET_RESERVE_REPS, WEIGHT_STEP_KG, platesPerSide } 
 export const metadata = pageMetadata({
   title: "バーベルに何kgのプレートを付ける？ベンチプレス60kg・100kgは片側何kg｜計算と早見表 - サクトレ",
   description:
-    "バーベルの重さは「バー20kg＋片側のプレート×2」です。20〜150kgの片側に付けるプレートの早見表と、片側の計算のしかた、付いているプレートから合計を出す逆算、2.5kgずつ上げるときの付け方をまとめました。",
+    "バーベルの重さは「バー20kg＋片側のプレート×2」です。合計20〜150kgで片側に付けるプレートの早見表と、片側の計算のしかた、付いているプレートから合計を出す逆算、2.5kgずつ上げるときの付け方をまとめました。",
   path: "/column/plate-math",
 });
 // description の「20kg」「2.5kg」「20〜150kg」は BAR_KG / WEIGHT_STEP_KG / TOTALS の値を直書き（seo.config.mjs が文字列のまま読むため）。
@@ -52,14 +52,14 @@ export default function PlateMathPage() {
           <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
             <section>
               <p>
-                結論から書くと、バーベルの重さは<span className="font-bold">「バー{BAR_KG}kg＋片側のプレート×2」</span>です。たとえばベンチプレスを{SAMPLE_TOTAL}kgでやりたいなら、片側に{perSide(SAMPLE_TOTAL)}kg{sample.length > 1 ? `（${platesText(sample)}）` : `のプレートを1枚ずつ`}付けます。
+                結論から書くと、バーベルの重さは<span className="font-bold">「バー{BAR_KG}kg＋片側のプレート×2」</span>です。たとえばベンチプレスを{SAMPLE_TOTAL}kgでやりたいなら、片側に{perSide(SAMPLE_TOTAL)}kg{sample.length > 1 ? `（${platesText(sample)}）` : `のプレートを1枚`}付けます。
               </p>
               <p className="mt-2">
                 ジムに慣れないうちは、「片側に何kg付ければいいのか」「付いているプレートで合計何kgなのか」で迷いがちです。この記事では、片側の計算のしかた、重さ別の早見表、逆算のしかた、少しずつ重さを上げるときの付け方を説明します。
               </p>
               <DiagramFigure
                 title={`${DIAGRAM_TOTAL}kgなら、片側に${platesText(diagram)}`}
-                label={`バーベルの片側の図。バー${BAR_KG}kgに、片側${platesText(diagram)}を付けると、合計${DIAGRAM_TOTAL}kg。重いプレートが内側。`}
+                label={`バーベルの片側の図。バー${BAR_KG}kgの片側に${platesText(diagram)}を付けると、合計${DIAGRAM_TOTAL}kg。重いプレートが内側。`}
                 caption="バーの片側だけを描いています。反対側にも同じプレートを付けます。重いプレートほど内側（バーの中央寄り）に付けます。"
               >
                 <PlateLoadDiagram plates={diagram} barKg={BAR_KG} totalKg={DIAGRAM_TOTAL} />
@@ -72,10 +72,10 @@ export default function PlateMathPage() {
               </h2>
               <p className="font-bold text-gray-800">片側のプレート＝（合計の重さ − バー{BAR_KG}kg）÷ 2</p>
               <p className="mt-2">
-                たとえば100kgなら、（100 − {BAR_KG}）÷ 2 ＝ {perSide(100)}kgを片側に付けます。プレートの組み合わせは、重いプレートから順に選ぶと枚数が少なく済みます（{platesText(platesPerSide(100))}）。
+                たとえば100kgなら、（100 − {BAR_KG}）÷ 2 ＝ {perSide(100)}kgを片側に付けます。プレートの組み合わせは、重いプレートから順に選ぶと、枚数が少なくて済みます（100kgなら{platesText(platesPerSide(100))}）。
               </p>
               <p className="mt-2">
-                この記事では、{PLATE_SIZES.map((p) => `${p}kg`).join("・")}のプレートがそろっている前提で計算し、カラー（プレートを留める留め具）の重さは数えていません。
+                この記事では、{PLATE_SIZES.map((p) => `${p}kg`).join("・")}のプレートがそろっている前提で計算し、カラー（プレートを固定する留め具）の重さは含めていません。
               </p>
             </section>
 
@@ -104,10 +104,10 @@ export default function PlateMathPage() {
                 </table>
               </div>
               <p className="mt-2 text-xs text-gray-500">
-                ※ ベンチプレス・スクワット・デッドリフトのどれでも同じ表が使えます。ジムによって置いているプレートが違うので、ないプレートは軽いプレートの組み合わせに置き換えてください。片側の合計が同じなら、組み合わせは自由です。
+                ※ ベンチプレス・スクワット・デッドリフトのどれでも同じ表が使えます。ジムによって置いているプレートが違うので、置いていないプレートは、軽いプレートの組み合わせに置き換えてください。片側の合計が同じなら、組み合わせは自由です。
               </p>
               <p className="mt-2 text-xs text-gray-500">
-                ※ 表の重さ＋{WEIGHT_STEP_KG}kgなら片側に{platesText(platesPerSide(BAR_KG + WEIGHT_STEP_KG))}、＋{WEIGHT_STEP_KG * 2}kgなら{platesText(platesPerSide(BAR_KG + WEIGHT_STEP_KG * 2))}、＋{WEIGHT_STEP_KG * 3}kgなら{platesText(platesPerSide(BAR_KG + WEIGHT_STEP_KG * 3))}を、表の組み合わせの外側に足します。
+                ※ 表の重さより重くしたいときは、表の組み合わせの外側に足します。片側に足す重さは、＋{WEIGHT_STEP_KG}kgなら{platesText(platesPerSide(BAR_KG + WEIGHT_STEP_KG))}、＋{WEIGHT_STEP_KG * 2}kgなら{platesText(platesPerSide(BAR_KG + WEIGHT_STEP_KG * 2))}、＋{WEIGHT_STEP_KG * 3}kgなら{platesText(platesPerSide(BAR_KG + WEIGHT_STEP_KG * 3))}です。
               </p>
             </section>
 
@@ -116,11 +116,11 @@ export default function PlateMathPage() {
                 付いているプレートから合計を出す（逆算）
               </h2>
               <p>
-                前の人が付けたままのバーや、動画で見た重さを知りたいときは逆に計算します。
+                前の人が付けたままのバーや、動画に映っているバーの重さを知りたいときは、逆に計算します。
               </p>
               <p className="mt-2 font-bold text-gray-800">合計＝バー{BAR_KG}kg＋（片側のプレートの合計）× 2</p>
               <p className="mt-2">
-                たとえば片側に{P20}kgと{P10}kgが1枚ずつなら、{BAR_KG} ＋ {P20 + P10} × 2 ＝ {BAR_KG + (P20 + P10) * 2}kgです。片側だけを数えて2倍にするのを忘れないでください。よくある勘違いは、バーの重さを足し忘れることです。片側に{perSide(SAMPLE_TOTAL)}kgを付けたバーは、{perSide(SAMPLE_TOTAL) * 2}kgではなく、バーを足して{SAMPLE_TOTAL}kgです。
+                たとえば片側に{P20}kgと{P10}kgが1枚ずつなら、{BAR_KG} ＋ {P20 + P10} × 2 ＝ {BAR_KG + (P20 + P10) * 2}kgです。片側の合計を2倍にするのを忘れないでください。もう一つよくある勘違いは、バーの重さを足し忘れることです。片側に{perSide(SAMPLE_TOTAL)}kgを付けたバーは、{perSide(SAMPLE_TOTAL) * 2}kgではなく、バーを足して{SAMPLE_TOTAL}kgです。
               </p>
             </section>
 
@@ -129,11 +129,11 @@ export default function PlateMathPage() {
                 {WEIGHT_STEP_KG}kgずつ上げるときの付け方
               </h2>
               <p>
-                全セットで決めた回数ができたら、次は{WEIGHT_STEP_KG}kg上げるのがサクトレの決め方です（「
+                サクトレでは、全セットで決めた回数ができたら、次は{WEIGHT_STEP_KG}kg上げます（詳しくは「
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
-                」）。{WEIGHT_STEP_KG}kg上げるには、<span className="font-bold">片側に{PER_STEP}kgずつ</span>足します。
+                」）。{WEIGHT_STEP_KG}kg上げるには、<span className="font-bold">左右に{PER_STEP}kgずつ</span>足します。
               </p>
               <p className="mt-2">
                 たとえば{SAMPLE_TOTAL}kgの次は{SAMPLE_TOTAL + WEIGHT_STEP_KG}kgで、片側は{platesText(step)}です。{PER_STEP}kgのプレートが見当たらないときは、ジムのスタッフに聞いてみてください。置いていないときは、重さを変えずに回数を1回ずつ増やし、決めた回数より{SET_RESERVE_REPS}回多くできるようになってから重さを上げてください。
@@ -142,12 +142,12 @@ export default function PlateMathPage() {
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
-                付けるときの注意
+                付け外しの注意
               </h2>
               <ul className="space-y-2">
                 <li>▸ <span className="font-bold">1枚ずつ左右交互に付ける</span>：片側に2枚続けて付けると、反対側が跳ね上がってバーがフックから落ちることがあります</li>
-                <li>▸ <span className="font-bold">重いプレートを内側に</span>：大きいプレートを先に付け、小さいプレートを外側にします</li>
-                <li>▸ <span className="font-bold">カラーで留める</span>：動いているうちにプレートが外側へずれるのを防ぎます</li>
+                <li>▸ <span className="font-bold">重いプレートを内側に</span>：重いプレートを先に付け、軽いプレートを外側にします</li>
+                <li>▸ <span className="font-bold">カラーで留める</span>：持ち上げている間に、プレートが外側へずれるのを防ぎます</li>
                 <li>▸ <span className="font-bold">外すときも左右交互に</span>：片側だけ全部外すと、残った側の重さでバーが落ちることがあります</li>
               </ul>
               <p className="mt-3">
@@ -164,18 +164,18 @@ export default function PlateMathPage() {
                 筆者（筋トレ歴15年・フィジーク大会入賞）の場合
               </p>
               <p className="text-xs leading-relaxed">
-                私が始めた頃は、ベンチプレスも{AUTHOR_LIFTS.start}kg前後でした。この記事の例と同じ、片側に{platesText(authorStart)}のプレートを1枚ずつ付けたあたりの重さです。今の自己ベストは{AUTHOR_LIFTS.bench}kgで、片側は{perSide(AUTHOR_LIFTS.bench)}kg（{platesText(authorBench)}）になります。
+                私が始めた頃は、ベンチプレスは{AUTHOR_LIFTS.start}kg前後でした。左右に{platesText(authorStart)}のプレートを1枚ずつ付けたくらいの重さです。今の自己ベストは{AUTHOR_LIFTS.bench}kgで、片側は{perSide(AUTHOR_LIFTS.bench)}kg（{platesText(authorBench)}）になります。
                 <br />
                 <br />
-                重さを上げていくと、片側に付けるプレートは増えていきます。毎回の計算で迷わないように、自分がよく使う重さの組み合わせは覚えてしまうのがおすすめです。
+                重さを上げるほど、片側に付けるプレートは増えていきます。毎回計算しなくて済むように、よく使う重さの組み合わせは覚えてしまうのがおすすめです。
               </p>
             </section>
 
             <section>
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
-              <h3 className="font-bold text-gray-800 mt-5 mb-2">カラーの重さは数えますか？</h3>
+              <h3 className="font-bold text-gray-800 mt-5 mb-2">カラーの重さは含めますか？</h3>
               <p>
-                この記事では数えていません。カラーには軽いクリップ式から重いものまであり、重さが違います。気になるときは、使っているカラーの重さをジムで確かめて足してください。
+                この記事では含めていません。カラーには軽いクリップ式から重いものまであり、種類によって重さが違います。気になるときは、使っているカラーの重さをジムで確かめて足してください。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">バーが{BAR_KG}kgではないことはありますか？</h3>
               <p>
@@ -183,11 +183,11 @@ export default function PlateMathPage() {
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">スミスマシンでも同じ計算でいいですか？</h3>
               <p>
-                スミスマシンのバーの重さは機種によって違います。本体の表示を見るかスタッフに確かめ、計算式の「{BAR_KG}kg」をその重さに置き換えてください。
+                計算のしかたは同じですが、スミスマシンのバーの重さは機種によって違います。本体の表示を見るかスタッフに確かめ、計算式の「{BAR_KG}kg」をその重さに置き換えてください。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">ダンベルの重さはどう数えますか？</h3>
               <p>
-                サクトレでは、ダンベルの重さは片手1個の重さで書いています。「ダンベルプレス20kg」なら、片手20kgのダンベルを2個使います。動画やSNSでは2個の合計で言う人もいるので、片手か合計かを確かめてください。種目ごとの重さの目安は「
+                サクトレでは、ダンベルの重さは片手1個分で書いています。「ダンベルプレス20kg」なら、片手20kgのダンベルを2個使います。動画やSNSでは2個の合計で言う人もいるので、片手か合計かを確かめてください。種目ごとの重さの目安は「
                 <Link href="/column/dumbbell-weight" className="text-orange-600 font-bold underline">
                   ダンベルは何kgを買えばいい？
                 </Link>
@@ -205,7 +205,7 @@ export default function PlateMathPage() {
                 </li>
                 <li>▸ 片側＝（合計 − {BAR_KG}kg）÷ 2。重いプレートから順に選ぶ</li>
                 <li>▸ 逆算は、片側の合計を2倍してバーを足す</li>
-                <li>▸ {WEIGHT_STEP_KG}kg上げるときは、片側に{PER_STEP}kgずつ</li>
+                <li>▸ {WEIGHT_STEP_KG}kg上げるときは、左右に{PER_STEP}kgずつ</li>
               </ul>
             </section>
           </div>

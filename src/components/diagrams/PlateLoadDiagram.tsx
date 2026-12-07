@@ -7,7 +7,7 @@ const ORANGE_500 = "#f97316";
 const ORANGE_300 = "#fdba74";
 
 const W = 360;
-const H = 200;
+const H = 222;
 const CY = 92;
 const SLEEVE_X = 210; // where the right sleeve (plate side) starts
 const PLATE_W = 14;
@@ -60,15 +60,15 @@ export default function PlateLoadDiagram({ plates, barKg, totalKg }: Props) {
           </g>
         );
       })}
-      <text x={16} y={CY + 40} fontSize={13} fill={GRAY_700}>
-        片側：{plates.length > 1 ? `${plates.join("＋")}＝${perSide}kg` : `${perSide}kg`}
+      <text x={16} y={H - 30} fontSize={13} fill={GRAY_700}>
+        片側：{plates.length > 1 ? `${plates.map((p) => `${p}kg`).join("＋")}＝${perSide}kg` : `${perSide}kg`}
       </text>
       <text x={16} y={H - 8} fontSize={13} fontWeight={700} fill={GRAY_700}>
         {barKg}kg ＋ {perSide}kg × 2 ＝ {totalKg}kg
       </text>
       {new Set(plates).size > 1 && (
         <text x={SLEEVE_X + 4} y={18} fontSize={12} fill={GRAY_500}>
-          ↓ 内側に重いプレート
+          ↓ 重いプレートが内側
         </text>
       )}
     </svg>
