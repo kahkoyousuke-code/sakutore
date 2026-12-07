@@ -107,7 +107,7 @@ export default function PullupProgressionPage() {
                 </table>
               </div>
               <p className="mt-3">
-                この中で一番効くのは<span className="font-bold">3のネガティブ</span>です。上げる力がなくても、<span className="font-bold">下ろす動きは上げる動きより強い力を出せます。</span>ジャンプで上まで行って、5秒かけてゆっくり下ろす。これを繰り返すだけで、引くための筋肉に体重{exampleWeight}kg分の刺激が入ります。
+                この中で一番効くのは<span className="font-bold">3のネガティブ</span>です。上げる力がなくても、<span className="font-bold">下ろす動きは上げる動きより強い力を出せます。</span>台に乗るか軽くジャンプして、あごがバーを越えた位置まで体を持ち上げ、そこから5秒かけてゆっくり下ろす。これを繰り返すだけで、引くための筋肉に体重{exampleWeight}kg分の刺激が入ります。
               </p>
               <p className="mt-2">
                 逆に<span className="font-bold">やっても伸びないのが「1回もできない懸垂を毎日試すこと」</span>です。ぶら下がって力むだけでは負荷が足りず、握力だけが疲れて終わります。
