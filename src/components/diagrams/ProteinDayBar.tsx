@@ -58,16 +58,16 @@ export default function ProteinDayBar({ meals, targetGrams, skippedTiming }: Pro
               return (
                 <g key={m.timing}>
                   <rect x={segX} y={y} width={w(m.grams)} height={BAR_H} fill={SEGMENT_COLORS[colorIdx % SEGMENT_COLORS.length]} stroke="#fff" />
-                  <text x={segX + w(m.grams) / 2} y={y + 15} fontSize={12} fontWeight="bold" textAnchor="middle" fill={GRAY_700}>
+                  <text x={segX + w(m.grams) / 2} y={y + 15} fontSize={13} fontWeight="bold" textAnchor="middle" fill={GRAY_700}>
                     {m.timing}
                   </text>
-                  <text x={segX + w(m.grams) / 2} y={y + 29} fontSize={12} textAnchor="middle" fill={GRAY_700}>
+                  <text x={segX + w(m.grams) / 2} y={y + 29} fontSize={13} textAnchor="middle" fill={GRAY_700}>
                     {m.grams}g
                   </text>
                 </g>
               );
             })}
-            <text x={BAR_X} y={y + BAR_H + 16} fontSize={12} fill={GRAY_500}>
+            <text x={BAR_X} y={y + BAR_H + 16} fontSize={13} fill={GRAY_500}>
               合計 約{sum}g
               {ri > 0 && sum < targetGrams ? `（目標まであと${targetGrams - sum}g）` : ""}
             </text>
@@ -76,7 +76,7 @@ export default function ProteinDayBar({ meals, targetGrams, skippedTiming }: Pro
       })}
 
       <line x1={targetX} y1={18} x2={targetX} y2={166} stroke={GRAY_700} strokeWidth={2} strokeDasharray="5 3" />
-      <text x={targetX} y={13} fontSize={12} fontWeight="bold" textAnchor="middle" fill={GRAY_700}>
+      <text x={targetX} y={13} fontSize={13} fontWeight="bold" textAnchor="middle" fill={GRAY_700}>
         目標{targetGrams}g
       </text>
     </svg>

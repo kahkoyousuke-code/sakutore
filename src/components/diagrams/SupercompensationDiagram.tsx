@@ -40,16 +40,16 @@ export default function SupercompensationDiagram() {
         strokeWidth="1.2"
         strokeDasharray="4 3"
       />
-      <text x="348" y={BASE_Y + 18} textAnchor="end" fontSize="12" fill="#6b7280">
+      <text x="348" y={BASE_Y + 18} textAnchor="end" fontSize="13" fill="#6b7280">
         元のレベル
       </text>
 
       {/* too early: training again during the dip */}
       <line x1="130" y1="78" x2="130" y2="166" stroke="#374151" strokeWidth="1.2" strokeDasharray="2 3" />
-      <text x="124" y="54" textAnchor="end" fontSize="12" fill="#374151">
+      <text x="124" y="54" textAnchor="end" fontSize="13" fill="#374151">
         ここで鍛えると
       </text>
-      <text x="124" y="70" textAnchor="end" fontSize="12" fontWeight="bold" fill="#374151">
+      <text x="124" y="70" textAnchor="end" fontSize="13" fontWeight="bold" fill="#374151">
         修復が追いつかない
       </text>
 
@@ -58,12 +58,12 @@ export default function SupercompensationDiagram() {
 
       {/* training point */}
       <circle cx="40" cy={BASE_Y} r="5" fill="#374151" />
-      <text x="20" y={BASE_Y - 12} fontSize="12" fontWeight="bold" fill="#374151">
+      <text x="20" y={BASE_Y - 12} fontSize="13" fontWeight="bold" fill="#374151">
         トレーニング
       </text>
 
       {/* dip label */}
-      <text x="100" y="192" textAnchor="middle" fontSize="12" fill="#374151">
+      <text x="100" y="192" textAnchor="middle" fontSize="13" fill="#374151">
         微細な損傷→修復
       </text>
 
@@ -75,7 +75,7 @@ export default function SupercompensationDiagram() {
 
       {/* timing bracket */}
       <path d="M40 204 V210 H245 V204" fill="none" stroke="#6b7280" strokeWidth="1.2" />
-      <text x="142" y="228" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#374151">
+      <text x="142" y="228" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#374151">
         超回復まで {hours}
       </text>
     </svg>

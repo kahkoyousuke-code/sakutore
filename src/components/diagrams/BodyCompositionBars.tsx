@@ -45,11 +45,11 @@ export default function BodyCompositionBars({ weightKg, currentPercent, rows }: 
     >
       {/* Legend */}
       <rect x={10} y={8} width={14} height={14} rx={2} fill={GRAY_300} />
-      <text x={28} y={20} fontSize={12} fill={GRAY_700}>
+      <text x={28} y={20} fontSize={13} fill={GRAY_700}>
         脂肪以外 {fmt(lean)}kg（変わらない）
       </text>
       <rect x={220} y={8} width={14} height={14} rx={2} fill={ORANGE_500} />
-      <text x={238} y={20} fontSize={12} fill={GRAY_700}>
+      <text x={238} y={20} fontSize={13} fill={GRAY_700}>
         脂肪
       </text>
 
@@ -74,10 +74,10 @@ export default function BodyCompositionBars({ weightKg, currentPercent, rows }: 
             </text>
             <rect x={BAR_X} y={y} width={lean * scale} height={BAR_H} rx={3} fill={GRAY_300} />
             <rect x={leanEnd} y={y} width={fat * scale} height={BAR_H} fill={ORANGE_500} />
-            <text x={leanEnd + fat * scale + 6} y={y + 11} fontSize={12} fontWeight="bold" fill={GRAY_700}>
+            <text x={leanEnd + fat * scale + 6} y={y + 11} fontSize={13} fontWeight="bold" fill={GRAY_700}>
               {fmt(lean + fat)}kg{isNow ? "（今）" : ""}
             </text>
-            <text x={leanEnd + fat * scale + 6} y={y + 25} fontSize={12} fill={isNow ? GRAY_500 : "#ea580c"}>
+            <text x={leanEnd + fat * scale + 6} y={y + 25} fontSize={13} fill={isNow ? GRAY_500 : "#ea580c"}>
               {isNow ? `脂肪${fmt(fat)}kg` : `脂肪−${fmt(r.lossKg)}kg`}
             </text>
           </g>

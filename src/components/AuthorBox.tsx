@@ -20,7 +20,7 @@ export default function AuthorBox() {
             {AUTHOR.credentials.map((c) => (
               <span
                 key={c}
-                className="inline-block rounded-full bg-orange-50 text-orange-600 text-[11px] font-bold px-2.5 py-1"
+                className="inline-block rounded-full bg-orange-50 text-orange-600 text-xs font-bold px-2.5 py-1"
               >
                 {c}
               </span>

@@ -107,7 +107,7 @@ export default function WomenBig3Page() {
                               className="border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap"
                             >
                               {lift.label}
-                              <span className="block text-[10px] font-normal text-gray-400">
+                              <span className="block text-xs font-normal text-gray-400">
                                 体重×{formatRatio(ratioAt(lift.women, level))}
                               </span>
                             </th>

@@ -73,7 +73,7 @@ export default function ReboundLoopDiagram() {
                 y={y + 36}
                 textAnchor="middle"
                 dominantBaseline="central"
-                fontSize={12}
+                fontSize={13}
                 fill={n.emphasis ? "#ffffff" : GRAY_500}
               >
                 {n.sub}
@@ -115,7 +115,7 @@ export default function ReboundLoopDiagram() {
         y={(loopTop + loopBottom) / 2}
         textAnchor="middle"
         dominantBaseline="central"
-        fontSize={12}
+        fontSize={13}
         fontWeight={700}
         fill={GRAY_700}
       >

@@ -74,11 +74,11 @@ function Legend() {
   return (
     <g>
       <Bar cx={22} cy={262} />
-      <text x={32} y={267} fontSize={12} fill={GRAY_500} style={FONT}>
+      <text x={32} y={267} fontSize={13} fill={GRAY_500} style={FONT}>
         バー
       </text>
       <Bar cx={76} cy={262} dashed />
-      <text x={86} y={267} fontSize={12} fill={GRAY_500} style={FONT}>
+      <text x={86} y={267} fontSize={13} fill={GRAY_500} style={FONT}>
         いちばん低い位置のバー
       </text>
     </g>
@@ -167,10 +167,10 @@ export function PowerRackBench() {
 export default function PowerRackHeights() {
   return (
     <div className="grid gap-3 md:grid-cols-2">
-      <div className="rounded-lg bg-white p-1">
+      <div className="rounded-lg bg-white md:p-1">
         <PowerRackSquat />
       </div>
-      <div className="rounded-lg bg-white p-1">
+      <div className="rounded-lg bg-white md:p-1">
         <PowerRackBench />
       </div>
     </div>

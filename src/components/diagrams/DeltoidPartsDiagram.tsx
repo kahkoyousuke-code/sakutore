@@ -88,7 +88,7 @@ export default function DeltoidPartsDiagram({ parts }: Props) {
               y={PAD + HEAD_H + ROLE_H / 2}
               textAnchor="middle"
               dominantBaseline="central"
-              fontSize={12}
+              fontSize={13}
               fontWeight={700}
               fill={p.main ? ORANGE_500 : GRAY_500}
             >
@@ -101,8 +101,10 @@ export default function DeltoidPartsDiagram({ parts }: Props) {
                 y={PAD + HEAD_H + ROLE_H + j * LINE_H + LINE_H / 2}
                 textAnchor="middle"
                 dominantBaseline="central"
-                fontSize={12}
+                fontSize={13}
                 fill={GRAY_700}
+                // Long names (ショルダープレス) would touch the box edges at 13px; squeeze them to fit.
+                {...(ex.length * 13 > colW - 10 ? { textLength: colW - 10, lengthAdjust: "spacingAndGlyphs" as const } : {})}
               >
                 {ex}
               </text>
