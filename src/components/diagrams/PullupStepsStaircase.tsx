@@ -32,10 +32,10 @@ export default function PullupStepsStaircase({ steps, highlightStep, highlightLa
       aria-hidden="true"
     >
       {/* Direction hint in the empty top-left corner */}
-      <text x={PAD} y={PAD + 16} fontSize={12} fill="#6b7280">
+      <text x={PAD} y={PAD + 16} fontSize={13} fill="#6b7280">
         ↑ 負荷が上がる
       </text>
-      <text x={PAD} y={PAD + 32} fontSize={12} fill="#6b7280">
+      <text x={PAD} y={PAD + 32} fontSize={13} fill="#6b7280">
         条件を満たしたら次へ
       </text>
 
@@ -81,7 +81,7 @@ export default function PullupStepsStaircase({ steps, highlightStep, highlightLa
                 <text
                   x={x + 10 + nameLabel.length * 13 + 11}
                   y={y + 23}
-                  fontSize={12}
+                  fontSize={13}
                   fontWeight="bold"
                   fill="#374151"
                 >

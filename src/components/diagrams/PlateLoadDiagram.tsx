@@ -54,7 +54,7 @@ export default function PlateLoadDiagram({ plates, barKg, totalKg }: Props) {
               rx={3}
               fill={i === 0 ? ORANGE_500 : ORANGE_300}
             />
-            <text x={x + PLATE_W / 2} y={CY + h / 2 + 14} textAnchor="middle" fontSize={12} fill={GRAY_700}>
+            <text x={x + PLATE_W / 2} y={CY + h / 2 + 14} textAnchor="middle" fontSize={13} fill={GRAY_700}>
               {kg}
             </text>
           </g>
@@ -67,7 +67,7 @@ export default function PlateLoadDiagram({ plates, barKg, totalKg }: Props) {
         {barKg}kg ＋ {perSide}kg × 2 ＝ {totalKg}kg
       </text>
       {new Set(plates).size > 1 && (
-        <text x={SLEEVE_X + 4} y={18} fontSize={12} fill={GRAY_500}>
+        <text x={SLEEVE_X + 4} y={18} fontSize={13} fill={GRAY_500}>
           ↓ 重いプレートが内側
         </text>
       )}

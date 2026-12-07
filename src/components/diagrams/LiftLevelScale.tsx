@@ -19,8 +19,8 @@ const GRAY_200 = "#e5e7eb";
 const LEVEL_COLORS = ["#fed7aa", "#fdba74", "#fb923c", "#f97316", "#c2410c"];
 
 const VIEW_W = 360;
-const BAR_X = 84;
-const BAR_W = 262;
+const BAR_X = 92;
+const BAR_W = 256;
 const BAR_H = 22;
 const ROW_H = 58;
 const TOP = 44;
@@ -51,11 +51,11 @@ export default function LiftLevelScale({ lifts, markerKg }: Props) {
     >
       {/* Legend */}
       {levelNames.map((name, i) => {
-        const x = 10 + i * 70;
+        const x = 10 + i * 68;
         return (
           <g key={name}>
             <rect x={x} y={6} width={14} height={14} rx={2} fill={LEVEL_COLORS[i]} />
-            <text x={x + 18} y={18} fontSize={12} fill={GRAY_700}>
+            <text x={x + 18} y={18} fontSize={13} fill={GRAY_700}>
               {name}
             </text>
           </g>
@@ -66,7 +66,7 @@ export default function LiftLevelScale({ lifts, markerKg }: Props) {
         const y = TOP + li * ROW_H;
         return (
           <g key={lift.name}>
-            <text x={10} y={y + 16} fontSize={12} fontWeight="bold" fill={GRAY_700}>
+            <text x={10} y={y + 16} fontSize={13} fontWeight="bold" fill={GRAY_700}>
               {lift.name}
             </text>
             <rect x={BAR_X} y={y} width={xFor(barEnd(lift)) - BAR_X} height={BAR_H} rx={3} fill={GRAY_200} />
@@ -86,7 +86,7 @@ export default function LiftLevelScale({ lifts, markerKg }: Props) {
             <text
               x={markerX + 6}
               y={y + BAR_H + 16}
-              fontSize={12}
+              fontSize={13}
               fontWeight="bold"
               fill={GRAY_700}
             >
@@ -108,10 +108,10 @@ export default function LiftLevelScale({ lifts, markerKg }: Props) {
       <text x={markerX} y={viewH - 6} fontSize={13} fontWeight="bold" textAnchor="middle" fill={GRAY_700}>
         {markerKg}kg
       </text>
-      <text x={BAR_X} y={viewH - 6} fontSize={12} textAnchor="middle" fill={GRAY_500}>
+      <text x={BAR_X} y={viewH - 6} fontSize={13} textAnchor="middle" fill={GRAY_500}>
         0
       </text>
-      <text x={BAR_X + BAR_W} y={viewH - 6} fontSize={12} textAnchor="end" fill={GRAY_500}>
+      <text x={BAR_X + BAR_W} y={viewH - 6} fontSize={13} textAnchor="end" fill={GRAY_500}>
         {maxKg}kg
       </text>
     </svg>

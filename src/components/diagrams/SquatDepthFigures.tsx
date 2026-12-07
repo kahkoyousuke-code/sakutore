@@ -115,7 +115,7 @@ export default function SquatDepthFigures({ depths }: Props) {
               比較 {d.compare}
             </text>
             {d.standard && (
-              <text x={left + PANEL_W / 2} y={24} fontSize={12} fontWeight="bold" textAnchor="middle" fill={ORANGE_600}>
+              <text x={left + PANEL_W / 2} y={24} fontSize={13} fontWeight="bold" textAnchor="middle" fill={ORANGE_600}>
                 表の基準
               </text>
             )}

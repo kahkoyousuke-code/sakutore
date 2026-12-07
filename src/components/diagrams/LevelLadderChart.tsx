@@ -37,7 +37,8 @@ export default function LevelLadderChart({ levels, series, focusLevel }: Props) 
   const yFor = (r: number) => PLOT_BOTTOM - (r / maxRatio) * (PLOT_BOTTOM - PLOT_TOP);
   const focusIdx = levels.findIndex((l) => l.level === focusLevel);
   const ticks = Array.from({ length: maxRatio + 1 }, (_, i) => i);
-  const viewH = PLOT_BOTTOM + 44;
+  const twoLine = levels.some((l) => l.experience.length > 5 && l.experience.includes("〜"));
+  const viewH = PLOT_BOTTOM + (twoLine ? 60 : 44);
 
   return (
     <svg
@@ -60,7 +61,7 @@ export default function LevelLadderChart({ levels, series, focusLevel }: Props) 
               strokeWidth={3}
               strokeDasharray={s.dashed ? "5 3" : undefined}
             />
-            <text x={x + 28} y={18} fontSize={12} fill={GRAY_700}>
+            <text x={x + 28} y={18} fontSize={13} fill={GRAY_700}>
               {s.name}
             </text>
           </g>
@@ -83,7 +84,7 @@ export default function LevelLadderChart({ levels, series, focusLevel }: Props) 
       {ticks.map((t) => (
         <g key={t}>
           <line x1={PLOT_LEFT} y1={yFor(t)} x2={VIEW_W - 6} y2={yFor(t)} stroke={GRAY_200} />
-          <text x={PLOT_LEFT - 6} y={yFor(t) + 4} fontSize={12} textAnchor="end" fill={GRAY_500}>
+          <text x={PLOT_LEFT - 6} y={yFor(t) + 4} fontSize={13} textAnchor="end" fill={GRAY_500}>
             ×{t}
           </text>
         </g>
@@ -106,7 +107,7 @@ export default function LevelLadderChart({ levels, series, focusLevel }: Props) 
             <text
               x={xFor(focusIdx) + 7}
               y={yFor(s.ratios[focusIdx]) + 4}
-              fontSize={12}
+              fontSize={13}
               fontWeight="bold"
               fill={GRAY_700}
               stroke="#fff"
@@ -125,16 +126,26 @@ export default function LevelLadderChart({ levels, series, focusLevel }: Props) 
           <text
             x={xFor(i)}
             y={PLOT_BOTTOM + 18}
-            fontSize={12}
+            fontSize={13}
             fontWeight="bold"
             textAnchor="middle"
             fill={i === focusIdx ? "#ea580c" : GRAY_700}
           >
             {l.level}
           </text>
-          <text x={xFor(i)} y={PLOT_BOTTOM + 34} fontSize={12} textAnchor="middle" fill={GRAY_500}>
-            {l.experience}
-          </text>
+          {/* Long labels ("1年半〜3年") collide with their neighbours, so they break after "〜". */}
+          {l.experience.length > 5 && l.experience.includes("〜") ? (
+            <text x={xFor(i)} y={PLOT_BOTTOM + 34} fontSize={13} textAnchor="middle" fill={GRAY_500}>
+              <tspan x={xFor(i)}>{l.experience.split("〜")[0]}〜</tspan>
+              <tspan x={xFor(i)} dy={15}>
+                {l.experience.split("〜")[1]}
+              </tspan>
+            </text>
+          ) : (
+            <text x={xFor(i)} y={PLOT_BOTTOM + 34} fontSize={13} textAnchor="middle" fill={GRAY_500}>
+              {l.experience}
+            </text>
+          )}
         </g>
       ))}
     </svg>

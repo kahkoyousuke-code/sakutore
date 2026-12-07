@@ -43,7 +43,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
             x={COL_X[i] + COL_W / 2}
             y={14 + j * 15}
             textAnchor="middle"
-            fontSize="12"
+            fontSize="13"
             fontWeight="bold"
             fill="#374151"
           >
@@ -62,7 +62,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
       />
 
       {/* lane 1: inside the body */}
-      <text x="12" y="60" fontSize="12" fill="#6b7280">
+      <text x="12" y="60" fontSize="13" fill="#6b7280">
         体の中で起きていること
       </text>
       <rect x={COL_X[0]} y="68" width={COL_W} height="30" rx="6" fill="#fdba74" />
@@ -70,7 +70,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
         x={COL_X[0] + COL_W / 2}
         y="88"
         textAnchor="middle"
-        fontSize="12"
+        fontSize="13"
         fontWeight="bold"
         fill="#374151"
       >
@@ -89,7 +89,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
         x={(COL_X[1] + COL_X[3] + COL_W) / 2}
         y="88"
         textAnchor="middle"
-        fontSize="12"
+        fontSize="13"
         fontWeight="bold"
         fill="#374151"
       >
@@ -97,7 +97,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
       </text>
 
       {/* lane 2: what you can see */}
-      <text x="12" y="122" fontSize="12" fill="#6b7280">
+      <text x="12" y="122" fontSize="13" fill="#6b7280">
         自分で確認できること
       </text>
       {STEPS.map((label, i) => {
@@ -128,7 +128,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
               x={COL_X[i] + COL_W / 2}
               y="172"
               textAnchor="middle"
-              fontSize="12"
+              fontSize="13"
               fontWeight="bold"
               fill="#374151"
             >
@@ -151,7 +151,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
 
       {/* brackets */}
       <path d="M14 194 V200 H174 V194" fill="none" stroke="#6b7280" strokeWidth="1.2" />
-      <text x="94" y="218" textAnchor="middle" fontSize="12" fill="#6b7280">
+      <text x="94" y="218" textAnchor="middle" fontSize="13" fill="#6b7280">
         見た目は変わらない
       </text>
       <path d="M186 194 V200 H346 V194" fill="none" stroke="#f97316" strokeWidth="1.5" />
@@ -159,7 +159,7 @@ export default function EffectTimelineDiagram({ periods }: Props) {
         x="266"
         y="218"
         textAnchor="middle"
-        fontSize="12"
+        fontSize="13"
         fontWeight="bold"
         fill="#f97316"
       >

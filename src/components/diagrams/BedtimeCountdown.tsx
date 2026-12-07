@@ -40,7 +40,7 @@ export default function BedtimeCountdown({ items }: Props) {
       {ticks.map((h) => (
         <g key={h}>
           <line x1={xFor(h)} y1={TOP - 6} x2={xFor(h)} y2={viewH - 4} stroke={h === 0 ? GRAY_700 : GRAY_200} strokeWidth={h === 0 ? 2 : 1} />
-          <text x={xFor(h)} y={TOP - 12} fontSize={12} textAnchor="middle" fill={h === 0 ? GRAY_700 : GRAY_500} fontWeight={h === 0 ? "bold" : undefined}>
+          <text x={xFor(h)} y={TOP - 12} fontSize={13} textAnchor="middle" fill={h === 0 ? GRAY_700 : GRAY_500} fontWeight={h === 0 ? "bold" : undefined}>
             {h === 0 ? "就寝" : `${h}h前`}
           </text>
         </g>
@@ -53,7 +53,7 @@ export default function BedtimeCountdown({ items }: Props) {
         const end = xFor(0);
         return (
           <g key={it.item}>
-            <text x={10} y={y + 13} fontSize={12} fontWeight="bold" fill={GRAY_700}>
+            <text x={10} y={y + 13} fontSize={13} fontWeight="bold" fill={GRAY_700}>
               {it.item}
             </text>
             {/* Range of "somewhere in here" */}

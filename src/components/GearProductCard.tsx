@@ -6,8 +6,8 @@ export function GearTag({ label }: { label: string }) {
     <span
       className={
         isFavorite
-          ? "inline-block rounded-full bg-orange-500 text-white text-[11px] font-bold px-2.5 py-1"
-          : "inline-block rounded-full bg-orange-100 text-orange-600 text-[11px] font-bold px-2.5 py-1"
+          ? "inline-block rounded-full bg-orange-500 text-white text-xs font-bold px-2.5 py-1"
+          : "inline-block rounded-full bg-orange-100 text-orange-600 text-xs font-bold px-2.5 py-1"
       }
     >
       {label}

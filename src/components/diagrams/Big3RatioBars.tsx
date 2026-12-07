@@ -57,7 +57,7 @@ export default function Big3RatioBars({ groups }: Props) {
             stroke={t === 1 ? GRAY_500 : GRAY_200}
             strokeDasharray={t === 1 ? "4 3" : undefined}
           />
-          <text x={xFor(t)} y={chartBottom + 18} fontSize={12} textAnchor="middle" fill={GRAY_500}>
+          <text x={xFor(t)} y={chartBottom + 18} fontSize={13} textAnchor="middle" fill={GRAY_500}>
             {t === 1 ? "1（ベンチ）" : t}
           </text>
         </g>
@@ -81,7 +81,7 @@ export default function Big3RatioBars({ groups }: Props) {
               const end = xFor(r.value);
               return (
                 <g key={r.name}>
-                  <text x={10} y={y + 15} fontSize={12} fill={GRAY_700}>
+                  <text x={10} y={y + 15} fontSize={13} fill={GRAY_700}>
                     {r.name}
                   </text>
                   <rect

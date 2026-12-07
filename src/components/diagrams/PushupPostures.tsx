@@ -71,7 +71,7 @@ export default function PushupPostures({ postures }: Props) {
             <text x={ox + PANEL_W - 10} y={oy + 20} fontSize={14} fontWeight="bold" textAnchor="end" fill={ORANGE_600}>
               {p.load}
             </text>
-            <text x={ox + 10} y={oy + 36} fontSize={12} fill={GRAY_500}>
+            <text x={ox + 10} y={oy + 36} fontSize={13} fill={GRAY_500}>
               {p.loadKg}
             </text>
 

@@ -87,10 +87,10 @@ export default function ProgressionStairs({ startReps, goalReps, sets, stepKg }:
         );
       })}
 
-      <text x={LEFT} y={BASE_Y + 22} fontSize={12} fill={GRAY_700}>
+      <text x={LEFT} y={BASE_Y + 22} fontSize={13} fill={GRAY_700}>
         ↗ 全セットで回数がそろったら、次回は1段上がる
       </text>
-      <text x={LEFT} y={BASE_Y + 42} fontSize={12} fill={GRAY_500}>
+      <text x={LEFT} y={BASE_Y + 42} fontSize={13} fill={GRAY_500}>
         1セットでも届かなければ、次回も同じ段のまま
       </text>
     </svg>

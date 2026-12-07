@@ -84,7 +84,7 @@ export default function SorenessCurveDiagram() {
         x={xOf(peakMid)}
         y={Y_TOP - 12}
         textAnchor="middle"
-        fontSize="12"
+        fontSize="13"
         fontWeight="bold"
         fill="#f97316"
       >
@@ -92,7 +92,7 @@ export default function SorenessCurveDiagram() {
       </text>
 
       {/* axes */}
-      <text x={X0} y={Y_TOP - 12} fontSize="12" fill="#6b7280">
+      <text x={X0} y={Y_TOP - 12} fontSize="13" fill="#6b7280">
         痛み
       </text>
       <line x1={X0} y1={Y_TOP - 4} x2={X0} y2={Y_BASE} stroke="#6b7280" strokeWidth="1.2" />
@@ -108,14 +108,17 @@ export default function SorenessCurveDiagram() {
         strokeWidth="1.2"
         strokeDasharray="4 3"
       />
-      <text x={longX + 6} y={Y_TOP + 10} fontSize="12" fontWeight="bold" fill="#374151">
+      <text x={longX + 6} y={Y_TOP + 10} fontSize="13" fontWeight="bold" fill="#374151">
         {SORENESS_LONG_HOURS}時間以降
       </text>
-      <text x={longX + 6} y={Y_TOP + 28} fontSize="12" fill="#374151">
+      <text x={longX + 6} y={Y_TOP + 28} fontSize="13" fill="#374151">
         ほぼ消える
       </text>
-      <text x={longX + 6} y={Y_TOP + 46} fontSize="12" fill="#6b7280">
-        残れば量が多すぎ
+      <text x={longX + 6} y={Y_TOP + 46} fontSize="13" fill="#6b7280">
+        残れば
+      </text>
+      <text x={longX + 6} y={Y_TOP + 64} fontSize="13" fill="#6b7280">
+        量が多すぎ
       </text>
 
       {/* curve */}
@@ -129,7 +132,7 @@ export default function SorenessCurveDiagram() {
             x={xOf(h)}
             y={Y_BASE + 18}
             textAnchor="middle"
-            fontSize="12"
+            fontSize="13"
             fill="#374151"
           >
             {h === 0 ? "直後" : h}
@@ -140,7 +143,7 @@ export default function SorenessCurveDiagram() {
         x={(X0 + X1) / 2}
         y={Y_BASE + 40}
         textAnchor="middle"
-        fontSize="12"
+        fontSize="13"
         fill="#6b7280"
       >
         トレーニング後の経過（時間）

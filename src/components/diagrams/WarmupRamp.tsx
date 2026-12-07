@@ -67,7 +67,7 @@ export default function WarmupRamp({ sets }: { sets: RampSet[] }) {
           </g>
         );
       })}
-      <text x={W / 2} y={BASE_Y + 44} textAnchor="middle" fontSize={12} fill={GRAY_500}>
+      <text x={W / 2} y={BASE_Y + 44} textAnchor="middle" fontSize={13} fill={GRAY_500}>
         左から順に行う（棒の高さは重さ）
       </text>
     </svg>
