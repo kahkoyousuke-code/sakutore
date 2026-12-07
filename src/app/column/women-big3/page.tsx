@@ -58,15 +58,15 @@ export default function WomenBig3Page() {
   const deadM = ratioAt(deadliftRows, COMPARE_LEVEL);
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             女性のBIG3平均は何kg？体重別（45〜65kg）の目安早見表
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 女性のベンチプレス・スクワット・デッドリフト（BIG3）に、<span className="font-bold">公的な「平均」の統計はありません</span>。ネットで見かける「女性の平均は◯kg」は、筋トレ未経験の人を少人数だけ測った数字であることが多く、続けている人の目安にはなりません。よく見る「女性のベンチプレス平均は約20kg」も、筋トレ未経験の学生を数十人測った数字がもとになっていると紹介されています。下の表で言えば、初心者の入口にあたる数字です。
@@ -77,7 +77,7 @@ export default function WomenBig3Page() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性のベンチプレス・スクワット・デッドリフト 体重別早見表
               </h2>
               <p>
@@ -149,7 +149,7 @@ export default function WomenBig3Page() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性と男性の差はベンチプレスで最も大きく、スクワットでは小さい
               </h2>
               <p>
@@ -180,7 +180,7 @@ export default function WomenBig3Page() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 始めたばかりの人が知っておきたいこと
               </h2>
               <ul className="space-y-2">
@@ -227,7 +227,7 @@ export default function WomenBig3Page() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -267,7 +267,7 @@ export default function WomenBig3Page() {
             <RelatedLinks slug="women-big3" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

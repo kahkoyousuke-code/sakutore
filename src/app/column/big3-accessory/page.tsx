@@ -89,15 +89,15 @@ const liftLabel = (id: LiftId) => LIFTS.find((l) => l.id === id)?.label ?? id;
 
 export default function Big3AccessoryPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             BIG3の補助種目の選び方｜ベンチプレス・スクワット・デッドリフトが止まる場所別
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 BIG3の補助種目に「これをやれば全員伸びる」という正解はありません。<span className="font-bold">選び方の基準は、その種目でバーがどこで止まるか</span>です。止まる場所が分かれば、足りない筋肉が分かり、足す種目が決まります。
@@ -108,7 +108,7 @@ export default function Big3AccessoryPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まだ補助種目が要らない人
               </h2>
               <p>
@@ -131,7 +131,7 @@ export default function Big3AccessoryPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 止まる場所の見つけ方
               </h2>
               <p>
@@ -146,7 +146,7 @@ export default function Big3AccessoryPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 止まる場所別の補助種目
               </h2>
               <div className="space-y-5">
@@ -221,7 +221,7 @@ export default function Big3AccessoryPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 何種目・何セット足すか
               </h2>
               <ul className="space-y-2">
@@ -276,7 +276,7 @@ export default function Big3AccessoryPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -308,7 +308,7 @@ export default function Big3AccessoryPage() {
             <RelatedLinks slug="big3-accessory" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

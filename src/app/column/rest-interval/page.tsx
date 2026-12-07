@@ -23,15 +23,15 @@ export default function RestIntervalPage() {
   const endurance = GOAL_ZONES[2];
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレのインターバルは何分？セット間の休憩時間の目安｜目的別・5×5・3×10の早見表
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 結論から書くと、セット間の休憩（インターバル）は、<span className="font-bold">重いセットほど長く</span>とります。重さを伸ばしたい（筋力を上げる）なら{strength.rest}、体を大きくしたい（筋肉を大きくする）なら{size.rest}、引き締め・持久力が目的なら{endurance.rest}が目安です。
@@ -46,7 +46,7 @@ export default function RestIntervalPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 目的別の休憩時間
               </h2>
               <div className="overflow-x-auto -mx-2 px-2">
@@ -87,7 +87,7 @@ export default function RestIntervalPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 5×5・3×8・3×10の休憩時間
               </h2>
               <p>
@@ -130,7 +130,7 @@ export default function RestIntervalPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 休憩を短くしすぎたときのサイン
               </h2>
               <ul className="space-y-2">
@@ -150,7 +150,7 @@ export default function RestIntervalPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 時間がない日の詰め方
               </h2>
               <p>
@@ -185,7 +185,7 @@ export default function RestIntervalPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
+              <h2 className="font-bold text-orange-500 text-lg mb-3">よくある質問</h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">ベンチプレスのインターバルは何分ですか？</h3>
               <p>
                 5回前後の重い日（{fiveByFive.label}）なら{fiveByFive.rest}、10回前後の日（{threeByTen.label}）なら{threeByTen.rest}が目安です。スクワットやデッドリフトのように大きな筋肉を使う種目は、同じ回数でも目安の長いほうに寄せてください。アップセット（本番前の軽いセット）のあいだの休憩は短くてかまいません。
@@ -211,7 +211,7 @@ export default function RestIntervalPage() {
             <RelatedLinks slug="rest-interval" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
+              <h2 className="font-bold text-orange-500 text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>
                   ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力アップ{strength.rest}／筋肉を大きくする{size.rest}（長めでも可）／引き締め・持久力{endurance.rest}</span>

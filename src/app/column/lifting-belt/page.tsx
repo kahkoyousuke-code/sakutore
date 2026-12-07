@@ -62,15 +62,15 @@ export default function LiftingBeltPage() {
   const womenDeadLevel = levelForRatio(womenDeadliftRows, BELT_START_RATIO);
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             トレーニングベルトはいつから必要？何kgから使うかを体重別に
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 結論から書きます。トレーニングベルト（リフティングベルト・パワーベルト）は、<span className="font-bold">スクワットとデッドリフトで体重×{ratio}を超えたあたりから</span>検討すれば十分です。体重70kgの人なら{targetWeight(70, BELT_START_RATIO)}kg。それより軽いうちは、急いで買う必要はありません。
@@ -81,7 +81,7 @@ export default function LiftingBeltPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体重別・ベルトを検討し始める重量
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -131,7 +131,7 @@ export default function LiftingBeltPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 そもそもベルトは何をする道具か
               </h2>
               <p>
@@ -146,7 +146,7 @@ export default function LiftingBeltPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 種目ごとに、先にそろえる道具は違う
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -207,7 +207,7 @@ export default function LiftingBeltPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ナイロンか、革か
               </h2>
               <p>
@@ -224,7 +224,7 @@ export default function LiftingBeltPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 締める位置と強さ
               </h2>
               <ul className="space-y-2">
@@ -259,7 +259,7 @@ export default function LiftingBeltPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -299,7 +299,7 @@ export default function LiftingBeltPage() {
             <RelatedLinks slug="lifting-belt" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

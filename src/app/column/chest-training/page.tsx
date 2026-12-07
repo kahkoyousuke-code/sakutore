@@ -76,15 +76,15 @@ export default function ChestTrainingPage() {
   const incline = findExerciseDetail("インクラインダンベルプレス");
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             胸トレのジムメニューと順番｜胸の日の組み方と、インクラインダンベルプレスの重さ
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 ジムで胸を鍛えるなら、中心はベンチプレスです。ベンチプレスでも胸の上部は使われますが、上部は斜め上へ押す種目のほうが狙いやすくなります。ダンベルやマシンの種目と組み合わせると、胸全体をまんべんなく鍛えられます。
@@ -99,7 +99,7 @@ export default function ChestTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 胸の3つの部分と鍛える種目
               </h2>
               <DiagramFigure
@@ -120,7 +120,7 @@ export default function ChestTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 胸の日のメニューと順番
               </h2>
               <p className="font-bold text-gray-800">{chestDay.order}</p>
@@ -163,7 +163,7 @@ export default function ChestTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ベンチプレスで組む重さ
               </h2>
               <p>
@@ -195,7 +195,7 @@ export default function ChestTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ダンベルプレスで組む重さ
               </h2>
               <p>
@@ -267,7 +267,7 @@ export default function ChestTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 マシンを使うとき
               </h2>
               <p>
@@ -280,7 +280,7 @@ export default function ChestTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 週に何回やるか
               </h2>
               <p>
@@ -309,7 +309,7 @@ export default function ChestTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -335,7 +335,7 @@ export default function ChestTrainingPage() {
             <RelatedLinks slug="chest-training" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
+              <h2 className="font-bold text-orange-500 text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>
                   ▸ 胸は「上部」「中部」「下部」の3つ。ベンチプレスに加えて、<span className="font-bold">上部はインクライン系</span>で足す

@@ -206,15 +206,15 @@ function BodyWeightTable({ weight }: { weight: number }) {
 
 export default function StrengthStandardsPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             BIG3の平均・重量目安一覧｜ベンチプレス・スクワット・デッドリフトは体重の何倍が普通？
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 「ベンチプレス60kgって、上のほうなのか下のほうなのか」。ジムでバーベルを触りはじめると、必ずこの疑問にぶつかります。周りの人の重量は目に入るのに、自分がどのあたりにいるのかだけがわからない。
@@ -225,7 +225,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 BIG3の平均は何kg？【結論】{AVG_LEVEL}ラインで比べる
               </h2>
               <p>
@@ -353,7 +353,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 1RM換算表：今の重量×回数から最大重量を出す
               </h2>
               <p>
@@ -418,7 +418,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ベンチプレスの重量目安（男性）
               </h2>
               <p>
@@ -439,7 +439,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 スクワットの重量目安（男性）
               </h2>
               <p>
@@ -460,7 +460,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 デッドリフトの重量目安（男性）
               </h2>
               <p>
@@ -481,7 +481,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 BIG3合計（トータル）の目安
               </h2>
               <p>
@@ -505,7 +505,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体重別に見るBIG3の目安（50〜100kg）
               </h2>
               <p>
@@ -549,7 +549,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性の重量目安
               </h2>
               <p>
@@ -591,7 +591,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筆者の実データ：15年でこう動いた
               </h2>
               <p>
@@ -708,7 +708,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 この表を鵜呑みにしてはいけない3つの理由
               </h2>
               <div className="space-y-2">
@@ -737,7 +737,7 @@ export default function StrengthStandardsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 1つ上のレベルに行くための考え方
               </h2>
               <p>
@@ -770,7 +770,7 @@ export default function StrengthStandardsPage() {
             <RelatedLinks slug="strength-standards" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

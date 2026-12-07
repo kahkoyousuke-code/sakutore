@@ -50,15 +50,15 @@ export default function PlateauPage() {
     targetWeight(SAMPLE_BW, ratioAt("上級者")) - targetWeight(SAMPLE_BW, ratioAt("中級者"));
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレの停滞期の抜け方｜ベンチプレス・BIG3が伸びないときに確かめる6つの順番
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 ベンチプレスやスクワットの重量が、しばらく伸びなくなる。筋トレを続けていれば、誰にでも来る時期です。ただし、<span className="font-bold">メニューや種目を変えるのは、いちばん最後</span>にしてください。
@@ -69,7 +69,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 確かめる順番
               </h2>
               <DiagramFigure
@@ -82,7 +82,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 1. 本当に止まっているか
               </h2>
               <p>
@@ -170,7 +170,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 2. 睡眠・食事・頻度
               </h2>
               <p>
@@ -204,7 +204,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 3. フォームと止まる場所
               </h2>
               <p>
@@ -216,7 +216,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 4. 限界まで追い込める環境
               </h2>
               <p>
@@ -239,7 +239,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 5. 重さを下げてやり直す
               </h2>
               <p>
@@ -255,7 +255,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 6. 補助種目を足す
               </h2>
               <p>
@@ -294,7 +294,7 @@ export default function PlateauPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -320,7 +320,7 @@ export default function PlateauPage() {
             <RelatedLinks slug="plateau" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

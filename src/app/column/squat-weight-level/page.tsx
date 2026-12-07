@@ -48,15 +48,15 @@ export default function SquatWeightLevelPage() {
   const authorRatio = AUTHOR_SQUAT / AUTHOR_BODY_WEIGHT;
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             スクワット◯kgはすごい？体重別のレベル早見表（60〜200kg）
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 「スクワット{FOCUS_WEIGHT}kg」がすごいのかどうかは、<span className="font-bold">その数字だけでは決まりません。</span>体重
@@ -76,7 +76,7 @@ export default function SquatWeightLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 スクワットの重量×体重別レベル早見表
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -124,7 +124,7 @@ export default function SquatWeightLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 スクワット{FOCUS_WEIGHT}kgは、どのくらいなのか
               </h2>
               <p>
@@ -152,7 +152,7 @@ export default function SquatWeightLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 「60kg・80kgで十分ですか」への答え
               </h2>
               <p>
@@ -210,7 +210,7 @@ export default function SquatWeightLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ベンチプレスとの比率で、偏りが分かる
               </h2>
               <p>
@@ -244,7 +244,7 @@ export default function SquatWeightLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -294,7 +294,7 @@ export default function SquatWeightLevelPage() {
             <RelatedLinks slug="squat-weight-level" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

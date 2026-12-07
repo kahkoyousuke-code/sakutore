@@ -13,15 +13,15 @@ export const metadata = pageMetadata({
 
 export default function StretchPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレ前後のストレッチの効果とやり方
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 筋トレの効果を高め、怪我を予防するために欠かせないのがストレッチです。しかし、「筋トレ前と後でどんなストレッチをすればいいの？」「そもそもストレッチって本当に必要？」と疑問に思う方も多いのではないでしょうか。この記事では、筋トレ前後のストレッチの効果と具体的なやり方を解説します。
@@ -29,7 +29,7 @@ export default function StretchPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 2種類のストレッチを使い分ける
               </h2>
               <p>
@@ -89,7 +89,7 @@ export default function StretchPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレ前：動的ストレッチ
               </h2>
               <p>
@@ -158,7 +158,7 @@ export default function StretchPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレ後：静的ストレッチ
               </h2>
               <p>
@@ -235,7 +235,7 @@ export default function StretchPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある3つの誤解
               </h2>
               <p>
@@ -290,7 +290,7 @@ export default function StretchPage() {
             <RelatedLinks slug="stretch" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

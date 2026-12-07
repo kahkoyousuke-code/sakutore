@@ -43,15 +43,15 @@ export default function WarmupSetsPage() {
   ];
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             アップセットの重量と回数｜ベンチプレス・スクワット・デッドリフトのウォームアップは何kgから？早見表つき
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 ベンチプレスやスクワットで、いきなり本番のセット（その日に決めた重さで行うセット）の重さを持つと、力が出にくいうえに、けがもしやすくなります。本番の前に軽い重さから少しずつ上げていくセットを、<span className="font-bold">アップセット</span>（ウォームアップのセット。略してアップ）と呼びます。
@@ -62,7 +62,7 @@ export default function WarmupSetsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 決め方：本番の重さから3段で上げる
               </h2>
               <ol className="space-y-1">
@@ -93,7 +93,7 @@ export default function WarmupSetsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 本番の重さ別・アップセットの早見表
               </h2>
               <p>
@@ -152,7 +152,7 @@ export default function WarmupSetsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 種目ごとの注意
               </h2>
               <h3 className="font-bold text-gray-800 mt-4 mb-2">ベンチプレス・スクワット</h3>
@@ -178,7 +178,7 @@ export default function WarmupSetsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 アップセットで疲れないためのコツ
               </h2>
               <ul className="space-y-2">
@@ -218,7 +218,7 @@ export default function WarmupSetsPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -258,7 +258,7 @@ export default function WarmupSetsPage() {
             <RelatedLinks slug="warmup-sets" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

@@ -80,15 +80,15 @@ export default function HomeBackPage() {
   ];
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             自宅で背中を鍛える筋トレ｜ワンハンドロウは何kg？体重別の重さと器具なしの種目・回数
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 背中は、自宅では特に鍛えにくい部位です。胸は床を押す腕立て伏せで鍛えられますが、背中を鍛えるには<span className="font-bold">何かを「引く」動き</span>が必要で、家の中には引く相手がなかなかないからです。
@@ -103,7 +103,7 @@ export default function HomeBackPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 道具ごとにできる種目と回数
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -140,7 +140,7 @@ export default function HomeBackPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 家の中：床で行う背筋
               </h2>
               <p>
@@ -165,7 +165,7 @@ export default function HomeBackPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 公園の鉄棒：斜め懸垂
               </h2>
               <p>
@@ -185,7 +185,7 @@ export default function HomeBackPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ダンベル：ワンハンドロウは何kg？
               </h2>
               <p>
@@ -269,7 +269,7 @@ export default function HomeBackPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 懸垂バー：1回もできなくても使える
               </h2>
               <p>
@@ -288,7 +288,7 @@ export default function HomeBackPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 週に何回やるか
               </h2>
               <p>
@@ -317,7 +317,7 @@ export default function HomeBackPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -347,7 +347,7 @@ export default function HomeBackPage() {
             <RelatedLinks slug="home-back" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

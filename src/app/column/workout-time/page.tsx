@@ -48,15 +48,15 @@ export default function WorkoutTimePage() {
   const thirtyWithFive = WARM_MINUTES + fiveByFive.min + (blockMinutes(fullPlan.blocks[fullPlan.blocks.length - 1]).min);
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレ1回は何分やればいい？30分・45分・60分の組み方と、時間がない日に削る順番
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 筋トレ1回の目安は、ストレッチからメイン種目・補助種目まで一通りやって<span className="font-bold">約{about}分</span>です。30分しかない日でも、種目と休憩の長さを選べば組めます。
@@ -67,7 +67,7 @@ export default function WorkoutTimePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 時間の出し方：セット数×（1セットの時間＋休憩）
               </h2>
               <p>
@@ -111,7 +111,7 @@ export default function WorkoutTimePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 一通りやるなら約{about}分
               </h2>
               <p>
@@ -131,7 +131,7 @@ export default function WorkoutTimePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 30分・45分・60分の組み方
               </h2>
               <p>
@@ -174,7 +174,7 @@ export default function WorkoutTimePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 時間がない日に削る順番
               </h2>
               <ol className="space-y-2">
@@ -221,7 +221,7 @@ export default function WorkoutTimePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -257,7 +257,7 @@ export default function WorkoutTimePage() {
             <RelatedLinks slug="workout-time" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

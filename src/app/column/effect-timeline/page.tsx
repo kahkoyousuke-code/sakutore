@@ -90,15 +90,15 @@ const checkRows = [
 
 export default function EffectTimelinePage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレの効果はいつから出る？1ヶ月・3ヶ月・6ヶ月の変化の目安
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 筋トレを始めて最初にぶつかる壁は、重さでもきつさでもなく「やっているのに変わらない」という時間です。SNSでは「1ヶ月でこれだけ変わりました」という写真が流れてきます。自分の鏡には、何も起きていない。
@@ -109,7 +109,7 @@ export default function EffectTimelinePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 効果が出る順番の早見表
               </h2>
               <p>
@@ -168,7 +168,7 @@ export default function EffectTimelinePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 なぜ1ヶ月では見た目が変わらないのか（計算してみる）
               </h2>
               <p>
@@ -221,7 +221,7 @@ export default function EffectTimelinePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 最初の1ヶ月で伸びているのは筋肉ではなく「神経」
               </h2>
               <p>
@@ -247,7 +247,7 @@ export default function EffectTimelinePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 見た目だけを急ぐなら、増やすより減らすほうが速い
               </h2>
               <p>
@@ -286,7 +286,7 @@ export default function EffectTimelinePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 効果が出るのが遅い人がやりがちなこと
               </h2>
               <p>
@@ -324,7 +324,7 @@ export default function EffectTimelinePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 変化を見逃さないための記録の取り方
               </h2>
               <p>
@@ -358,7 +358,7 @@ export default function EffectTimelinePage() {
             <RelatedLinks slug="effect-timeline" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <p>

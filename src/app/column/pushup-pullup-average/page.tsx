@@ -104,15 +104,15 @@ function RepTable({ rows, unit }: { rows: RepRow[]; unit: string }) {
 
 export default function PushupPullupAveragePage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             腕立て伏せ・懸垂は何回できれば普通？レベル別の回数目安一覧
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 「腕立て伏せは何回できれば普通なのか」「懸垂10回はすごいのか」。器具を使わないトレーニングは重量という物差しがないぶん、自分の位置が分かりにくくなります。
@@ -145,7 +145,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 腕立て伏せの回数目安（男性）
               </h2>
               <p>
@@ -158,7 +158,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 腕立て伏せの回数目安（女性）
               </h2>
               <p>
@@ -178,7 +178,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 懸垂の回数目安（男女）
               </h2>
               <p>
@@ -196,7 +196,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 その1回で、実は何kgを挙げているのか
               </h2>
               <p>
@@ -274,7 +274,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 回数を増やしても、負荷は1gも増えない
               </h2>
               <p>
@@ -349,7 +349,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体重が変わると、懸垂の回数も変わる
               </h2>
               <p>
@@ -364,7 +364,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 高回数は「1RM換算」しないでください
               </h2>
               <p>
@@ -380,7 +380,7 @@ export default function PushupPullupAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -426,7 +426,7 @@ export default function PushupPullupAveragePage() {
             <RelatedLinks slug="pushup-pullup-average" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

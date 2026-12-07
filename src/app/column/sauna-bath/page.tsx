@@ -52,15 +52,15 @@ const TIMING_ROWS = [
 
 export default function SaunaBathPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 結論から書くと、<span className="font-bold">サウナもお風呂も、入るなら筋トレの後</span>です。筋トレの前にサウナに入ると、汗で水分が抜けて体も疲れ、高重量を扱うのに向きません。
@@ -71,7 +71,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレの日の順番
               </h2>
               <DiagramFigure
@@ -91,7 +91,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレの前と後、どちらに向いているか
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -145,7 +145,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレ前のサウナをすすめない理由
               </h2>
               <ul className="space-y-2">
@@ -162,7 +162,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋肉を大きくしたい時期の水風呂・アイスバスは控えめに
               </h2>
               <p>
@@ -177,7 +177,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレ後にサウナに入るときの注意
               </h2>
               <ul className="space-y-2">
@@ -209,7 +209,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 夜に筋トレする人は、お風呂の時間にも気をつける
               </h2>
               <p>
@@ -238,7 +238,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -276,7 +276,7 @@ export default function SaunaBathPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 参考にした資料
               </h2>
               <ul className="space-y-1 text-xs text-gray-500">
@@ -289,7 +289,7 @@ export default function SaunaBathPage() {
             <RelatedLinks slug="sauna-bath" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

@@ -13,11 +13,11 @@ type Props = {
 // Shared frame for all article diagrams so they look the same across columns.
 export default function DiagramFigure({ title, label, caption, children }: Props) {
   return (
-    // On phones the figure spans the full width of the article card (-mx-6 cancels the card's p-6)
+    // On phones the figure spans the full width of the article card (-mx-5 cancels the card's px-5)
     // and the drawing itself drops the side padding, so a 360-wide viewBox is shown at close to
     // 1:1 and 12px text stays readable. From md up it is a normal inset box.
     <figure
-      className="my-4 -mx-6 border-y border-orange-100 bg-orange-50/40 p-3 md:mx-0 md:rounded-xl md:border md:p-4"
+      className="my-4 -mx-5 border-y border-orange-100 bg-orange-50/40 p-3 md:mx-0 md:rounded-xl md:border md:p-4"
       role="img"
       aria-label={label}
     >

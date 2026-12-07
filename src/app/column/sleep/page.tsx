@@ -28,15 +28,15 @@ const BEDTIME_STEPS = [
 
 export default function SleepPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレと睡眠の関係
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 「筋トレはしているのに、なかなか筋肉がつかない」「疲れが抜けない」という悩みを抱えている方の中には、睡眠の質や量が不足していることが原因のケースが少なくありません。筋肉はトレーニング中ではなく、睡眠中に成長します。この記事では、睡眠が筋肉に与える影響、理想の睡眠時間、そして睡眠の質を高めるための実践的な方法を解説します。
@@ -44,7 +44,7 @@ export default function SleepPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 睡眠が筋肉に与える影響
               </h2>
 
@@ -93,7 +93,7 @@ export default function SleepPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレをしている人の理想の睡眠時間
               </h2>
               <p>
@@ -142,7 +142,7 @@ export default function SleepPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 就寝までの逆算スケジュール
               </h2>
               <p>
@@ -199,7 +199,7 @@ export default function SleepPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 睡眠の質を上げるコツ
               </h2>
 
@@ -265,7 +265,7 @@ export default function SleepPage() {
             <RelatedLinks slug="sleep" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

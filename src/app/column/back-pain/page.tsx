@@ -72,15 +72,15 @@ export default function BackPainPage() {
   const shoulderPress = findExerciseDetail("ダンベルショルダープレス");
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレで腰が痛いときは休む？続けていいかの判断と、デッドリフト・スクワットで腰を痛めないフォームの直し方
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 デッドリフトやスクワットのあとに腰が痛くなり、次のトレーニングを休むべきか、続けていいか迷う人は多いと思います。
@@ -98,7 +98,7 @@ export default function BackPainPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まず確かめる：病院へ行くべきサイン
               </h2>
               <div className="bg-red-50 border border-red-100 rounded-xl p-4">
@@ -126,7 +126,7 @@ export default function BackPainPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 受診のサインがないなら：痛む種目だけ外す
               </h2>
               <p>
@@ -183,7 +183,7 @@ export default function BackPainPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 痛みが引いたら：軽い重さで戻す
               </h2>
               <p>
@@ -199,7 +199,7 @@ export default function BackPainPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 デッドリフト・スクワットで腰を痛めやすい3つの原因と直し方
               </h2>
               <p>
@@ -258,7 +258,7 @@ export default function BackPainPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -292,7 +292,7 @@ export default function BackPainPage() {
             <RelatedLinks slug="back-pain" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">
@@ -311,7 +311,7 @@ export default function BackPainPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 参考にした資料
               </h2>
               <ul className="space-y-1 text-xs text-gray-500">

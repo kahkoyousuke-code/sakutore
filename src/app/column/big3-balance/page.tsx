@@ -66,15 +66,15 @@ export default function Big3BalancePage() {
   ];
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             BIG3のバランス診断｜ベンチ1に対しスクワット1.5・デッド2.0
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 BIG3を長く続けていると、3種目が同じペースで伸びないことに気づきます。<span className="font-bold">どれかが必ず遅れます。</span>
@@ -97,7 +97,7 @@ export default function Big3BalancePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 目安の比率（ベンチを1としたとき）
               </h2>
               <DiagramFigure
@@ -166,7 +166,7 @@ export default function Big3BalancePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ベンチが◯kgなら、あと2種目はいくらか
               </h2>
               <p>
@@ -224,7 +224,7 @@ export default function Big3BalancePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 診断の手順（体重{SAMPLE_WEIGHT}kgの例）
               </h2>
               <p>
@@ -297,7 +297,7 @@ export default function Big3BalancePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 合計を伸ばすなら、凹んでいる種目から
               </h2>
               <p>
@@ -315,7 +315,7 @@ export default function Big3BalancePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 なぜその種目が凹むのか
               </h2>
               <ul className="space-y-2">
@@ -351,7 +351,7 @@ export default function Big3BalancePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性は比率が違う
               </h2>
               <p>
@@ -396,7 +396,7 @@ export default function Big3BalancePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -432,7 +432,7 @@ export default function Big3BalancePage() {
             <RelatedLinks slug="big3-balance" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

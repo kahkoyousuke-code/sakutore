@@ -74,15 +74,15 @@ export default function Big3ProgressPage() {
   const heavyRatio = Math.round((BENCH_GOAL / heavyBw) * 100) / 100;
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレ1年でベンチプレスは何kg？BIG3が伸びるペースと、レベルごとに届くまでの期間
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 結論から書くと、筋トレを始めて1年の目安は、ベンチプレスが体重の{formatRatio(ratioOf(benchRows, ONE_YEAR))}倍（体重{SAMPLE_BW}kgなら{targetWeight(SAMPLE_BW, ratioOf(benchRows, ONE_YEAR))}kg）です。BIG3（ベンチプレス・スクワット・デッドリフト）が伸びるペースは、人と比べにくいぶん気になるところなので、この記事で目安をまとめます。
@@ -97,7 +97,7 @@ export default function Big3ProgressPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 始めてから何年で、どのレベルに届くか
               </h2>
               <p>
@@ -170,7 +170,7 @@ export default function Big3ProgressPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体重別：1年・3年続けたら届く重さの目安（男性）
               </h2>
               <p>
@@ -235,7 +235,7 @@ export default function Big3ProgressPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 今のペースが普通か確かめる
               </h2>
               <ul className="space-y-2">
@@ -283,7 +283,7 @@ export default function Big3ProgressPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
+              <h2 className="font-bold text-orange-500 text-lg mb-3">よくある質問</h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">半年でスクワット・ベンチはどれくらい伸びますか？</h3>
               <p>
                 早い人は、始めて半年ほどで{ONE_YEAR}のライン（体重{SAMPLE_BW}kgならスクワット{targetWeight(SAMPLE_BW, ratioOf(squatRows, ONE_YEAR))}kg・ベンチプレス{targetWeight(SAMPLE_BW, ratioOf(benchRows, ONE_YEAR))}kg・デッドリフト{targetWeight(SAMPLE_BW, ratioOf(deadliftRows, ONE_YEAR))}kg）に届きます。届くまでの目安は{arrivalLabel(ONE_YEAR)}なので、半年で届いていなくても遅くはありません。始めたばかりのころは、筋肉が太くなる前に、力の出し方を体が覚えるだけでも重さが伸びます（「
@@ -309,7 +309,7 @@ export default function Big3ProgressPage() {
             <RelatedLinks slug="big3-progress" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
+              <h2 className="font-bold text-orange-500 text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>
                   ▸ 始めて{arrivalLabel(ONE_YEAR)}で初心者のラインに届く（ベンチプレス×{formatRatio(ratioOf(benchRows, ONE_YEAR))}・スクワット×{formatRatio(ratioOf(squatRows, ONE_YEAR))}・デッドリフト×{formatRatio(ratioOf(deadliftRows, ONE_YEAR))}）
