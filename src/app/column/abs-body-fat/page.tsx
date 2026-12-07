@@ -51,15 +51,15 @@ const TARGETS = [18, 15, 12, 10];
 
 export default function AbsBodyFatPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             腹筋が割れる体脂肪率は何%？男女別の見え方と必要な減量の計算
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 先に、いちばん大事なことを書きます。<span className="font-bold">腹筋は、腹筋運動では割れません。</span>
@@ -73,7 +73,7 @@ export default function AbsBodyFatPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体脂肪率ごとの見え方（男性）
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -114,7 +114,7 @@ export default function AbsBodyFatPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体脂肪率ごとの見え方（女性）
               </h2>
               <p>
@@ -161,7 +161,7 @@ export default function AbsBodyFatPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 そこまで何kg落とせばいいのか（計算）
               </h2>
               <p>
@@ -255,7 +255,7 @@ export default function AbsBodyFatPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 腹筋運動を1000回しても割れない理由
               </h2>
               <p>
@@ -278,7 +278,7 @@ export default function AbsBodyFatPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 では腹筋のトレーニングは不要なのか
               </h2>
               <p>
@@ -318,7 +318,7 @@ export default function AbsBodyFatPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体組成計の数字は、絶対値を信じない
               </h2>
               <p>
@@ -333,7 +333,7 @@ export default function AbsBodyFatPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -369,7 +369,7 @@ export default function AbsBodyFatPage() {
             <RelatedLinks slug="abs-body-fat" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

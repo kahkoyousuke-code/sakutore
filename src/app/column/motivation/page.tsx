@@ -13,15 +13,15 @@ export const metadata = pageMetadata({
 
 export default function MotivationPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレのモチベーション維持法
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p className="text-gray-500 italic border-l-2 border-orange-300 pl-3 mb-3">
                 筋トレ15年続けてきた私でも、モチベーションが落ちた時期は何度もあります。そこで実際に効果があった方法だけを厳選して紹介します。
@@ -32,7 +32,7 @@ export default function MotivationPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 続けるためのコツ
               </h2>
 
@@ -78,7 +78,7 @@ export default function MotivationPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 目標設定の方法
               </h2>
               <p>
@@ -120,7 +120,7 @@ export default function MotivationPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 続かない理由は、意志では解決できない
               </h2>
               <p>
@@ -186,7 +186,7 @@ export default function MotivationPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 やる気が落ちるのは、実際に伸びが小さくなっているから
               </h2>
               <p>
@@ -241,7 +241,7 @@ export default function MotivationPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 停滞期の乗り越え方
               </h2>
               <p>
@@ -303,7 +303,7 @@ export default function MotivationPage() {
             <RelatedLinks slug="motivation" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

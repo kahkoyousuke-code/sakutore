@@ -14,15 +14,15 @@ export const metadata = pageMetadata({
 
 export default function Women40sTrainingPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             40代女性が筋トレで痩せにくい理由と対策
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p className="text-gray-500 italic border-l-2 border-orange-300 pl-3 mb-3">
                 先に断っておくと、私は男性です。40代で週5回トレーニングを続けている当事者ではありますが、エストロゲンの変化を体感として語ることはできません。この記事で書けるのは、数字の部分と、年齢が上がったときにトレーニングをどう組み直すかの部分です。体調そのものの変化については医師や専門家に相談してください。
@@ -33,7 +33,7 @@ export default function Women40sTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 40代女性の体に起きていること
               </h2>
 
@@ -114,7 +114,7 @@ export default function Women40sTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 40代女性に効果的なトレーニング法
               </h2>
 
@@ -222,7 +222,7 @@ export default function Women40sTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 40代女性に最適な食事法
               </h2>
 
@@ -257,7 +257,7 @@ export default function Women40sTrainingPage() {
             <RelatedLinks slug="women-40s-training" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

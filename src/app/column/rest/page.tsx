@@ -16,15 +16,15 @@ export const metadata = pageMetadata({
 
 export default function RestPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋肉を育てる休息の重要性
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 「筋肉はトレーニング中ではなく、休んでいる間に成長する」ということをご存知でしょうか。筋トレに熱心になるあまり、毎日ハードなトレーニングを続けてしまう方がいますが、実は休息こそが筋肉の成長に欠かせない要素なのです。この記事では、休息が筋肉にとってなぜ重要なのかを詳しく解説します。ここで扱うのはトレーニングの日と日のあいだの休みです。セットとセットのあいだの休憩時間は「
@@ -36,7 +36,7 @@ export default function RestPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 超回復のメカニズム
               </h2>
               <p>
@@ -55,7 +55,7 @@ export default function RestPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 オーバートレーニングのリスク
               </h2>
               <p>
@@ -81,7 +81,7 @@ export default function RestPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 休めているかを判断する5つの数字
               </h2>
               <p>
@@ -154,7 +154,7 @@ export default function RestPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 効果的な休息の取り方
               </h2>
 
@@ -221,7 +221,7 @@ export default function RestPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 休息日の栄養管理
               </h2>
               <p>
@@ -243,7 +243,7 @@ export default function RestPage() {
             <RelatedLinks slug="rest" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

@@ -13,15 +13,15 @@ export const metadata = pageMetadata({
 
 export default function WomenTrainingTimingPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             女性が筋トレで痩せやすい時間帯と頻度
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p className="text-gray-500 italic border-l-2 border-orange-300 pl-3 mb-3">
                 私は男性なので、女性ホルモンの周期に合わせた調整について体感で語ることはできません。ただ仕事をしながら40代でいまも週5回続けている立場から、時間帯と頻度をどう決めれば潰れにくいかは書けます。そこに絞って紹介します。
@@ -32,7 +32,7 @@ export default function WomenTrainingTimingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 脂肪燃焼に効果的な時間帯
               </h2>
 
@@ -116,7 +116,7 @@ export default function WomenTrainingTimingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 最も大切なのは「続けられる時間帯」
               </h2>
               <p>
@@ -128,7 +128,7 @@ export default function WomenTrainingTimingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性に最適なトレーニング頻度
               </h2>
 
@@ -164,7 +164,7 @@ export default function WomenTrainingTimingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 忙しい女性でも続けやすいスケジュール術
               </h2>
 
@@ -199,7 +199,7 @@ export default function WomenTrainingTimingPage() {
             <RelatedLinks slug="women-training-timing" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

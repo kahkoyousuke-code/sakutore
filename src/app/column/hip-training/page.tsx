@@ -100,15 +100,15 @@ export default function HipTrainingPage() {
   };
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             お尻を鍛える筋トレ｜スクワットだけでヒップアップしない理由
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 「お尻を上げたいからスクワットをしている」。よく聞く話ですが、<span className="font-bold">スクワットをしても前ももばかり太くなった</span>という人も同じくらい多いはずです。
@@ -122,7 +122,7 @@ export default function HipTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 お尻に効く種目の一覧
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -173,7 +173,7 @@ export default function HipTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 スクワットでお尻に効かないときの直し方
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -218,7 +218,7 @@ export default function HipTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 丸みを作るのは「横」の筋肉
               </h2>
               <p>
@@ -233,7 +233,7 @@ export default function HipTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 どのくらいの重さでやるか（女性の目安）
               </h2>
               <p>
@@ -284,7 +284,7 @@ export default function HipTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 頻度と、見た目が変わるまで
               </h2>
               <p>
@@ -323,7 +323,7 @@ export default function HipTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -367,7 +367,7 @@ export default function HipTrainingPage() {
             <RelatedLinks slug="hip-training" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

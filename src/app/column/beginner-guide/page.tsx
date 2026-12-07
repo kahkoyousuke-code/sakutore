@@ -14,15 +14,15 @@ export const metadata = pageMetadata({
 
 export default function BeginnerGuidePage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレ初心者が最初にやるべき5つのこと
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p className="text-gray-500 italic border-l-2 border-orange-300 pl-3 mb-3">
                 私も最初は何から始めればいいかまったくわからず、むやみにトレーニングして結果が出ない時期がありました。その経験をもとに、本当に最初にやるべきことをまとめました。
@@ -33,7 +33,7 @@ export default function BeginnerGuidePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 1. 目標を明確にする
               </h2>
               <p>
@@ -45,7 +45,7 @@ export default function BeginnerGuidePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 2. 正しいフォームを覚える
               </h2>
               <p>
@@ -57,7 +57,7 @@ export default function BeginnerGuidePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 3. 大きな筋肉から鍛える
               </h2>
               <p>
@@ -124,7 +124,7 @@ export default function BeginnerGuidePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 4. 適切な負荷と回数を設定する
               </h2>
               <p>
@@ -211,7 +211,7 @@ export default function BeginnerGuidePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 5. 継続できる仕組みを作る
               </h2>
               <p>
@@ -228,7 +228,7 @@ export default function BeginnerGuidePage() {
             <RelatedLinks slug="beginner-guide" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

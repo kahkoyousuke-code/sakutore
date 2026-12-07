@@ -14,15 +14,15 @@ export const metadata = pageMetadata({
 
 export default function GymBeginnerPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             ジム初心者が最初にやるべきマシン5選
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 ジムに初めて入ったとき、ずらりと並んだマシンを前に「どれから使えばいいの？」と戸惑う方は多いものです。マシンは正しく使えば初心者でも安全かつ効果的に鍛えられますが、間違った使い方は怪我の原因になります。この記事では、ジム初心者が最初に取り組むべき5つのマシンと、効果的な使い方・NG行動を解説します。
@@ -30,7 +30,7 @@ export default function GymBeginnerPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 初心者におすすめのマシン5選
               </h2>
 
@@ -180,7 +180,7 @@ export default function GymBeginnerPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ジム初心者が避けるべきNG行動
               </h2>
 
@@ -242,7 +242,7 @@ export default function GymBeginnerPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 15年通ってわかった、ジム選びで唯一効いたこと
               </h2>
               <p>
@@ -263,7 +263,7 @@ export default function GymBeginnerPage() {
             <RelatedLinks slug="gym-beginner" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

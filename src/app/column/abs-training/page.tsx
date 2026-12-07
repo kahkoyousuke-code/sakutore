@@ -24,15 +24,15 @@ export default function AbsTrainingPage() {
   const plank = findExerciseDetail("プランク");
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             腹筋を割る筋トレメニュー｜種目の順番と回数、クランチからハンギングレッグレイズまで5段階
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 先に大事なことを書くと、<span className="font-bold">腹筋が割れて見えるかどうかは、体脂肪率で決まります</span>。腹筋運動でお腹の脂肪だけを落とすことはできません。何%で見えてくるか、そこまで何kg落とせばいいかは
@@ -47,7 +47,7 @@ export default function AbsTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 回数を増やすより、種目を重くする
               </h2>
               <p>
@@ -63,7 +63,7 @@ export default function AbsTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 腹筋の5段階
               </h2>
               <p>
@@ -107,7 +107,7 @@ export default function AbsTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 プランクは何のためにやるか
               </h2>
               <p>
@@ -121,7 +121,7 @@ export default function AbsTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 いつ・週に何回やるか
               </h2>
               <p>
@@ -157,7 +157,7 @@ export default function AbsTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -183,7 +183,7 @@ export default function AbsTrainingPage() {
             <RelatedLinks slug="abs-training" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

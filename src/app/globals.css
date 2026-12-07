@@ -40,3 +40,20 @@
     opacity: 1;
   }
 }
+
+/* Column article body: roomier lines and paragraph gaps so long Japanese text is easy to read on phones. */
+.column-body {
+  line-height: 1.85;
+}
+
+.column-body p + p {
+  margin-top: 1em;
+}
+
+/* Notes and captions inside articles (tables keep their own size so they don't get wider). */
+.column-body p.text-xs,
+.column-body ul.text-xs,
+.column-body ol.text-xs {
+  font-size: 0.875rem;
+  line-height: 1.7;
+}

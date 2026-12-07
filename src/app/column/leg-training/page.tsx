@@ -75,15 +75,15 @@ export default function LegTrainingPage() {
   const bulgarian = findExerciseDetail("ブルガリアンスクワット");
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             脚トレメニューと順番｜スクワットで組む重さと、ゴブレットスクワットは何kg？
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 脚は体の中でいちばん大きな筋肉が集まっている部位です。そのぶん1回の疲れも大きく、何をどの順番でやるかで、その日にできる量が変わります。
@@ -94,7 +94,7 @@ export default function LegTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 脚の3つの部分と鍛える種目
               </h2>
               <DiagramFigure
@@ -114,7 +114,7 @@ export default function LegTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ジムでの脚トレメニューと順番
               </h2>
               <p className="font-bold text-gray-800">{legDay.order}</p>
@@ -156,7 +156,7 @@ export default function LegTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 スクワットで組む重さの出し方
               </h2>
               <p>
@@ -194,7 +194,7 @@ export default function LegTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 自宅でやるなら：ゴブレットスクワットは何kg？
               </h2>
               <p>
@@ -266,7 +266,7 @@ export default function LegTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 週に何回やるか
               </h2>
               <p>
@@ -306,7 +306,7 @@ export default function LegTrainingPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -340,7 +340,7 @@ export default function LegTrainingPage() {
             <RelatedLinks slug="leg-training" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

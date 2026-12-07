@@ -13,15 +13,15 @@ export const metadata = pageMetadata({
 
 export default function MuscleVsCardioWomenPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             脂肪燃焼に筋トレが有酸素運動より効果的な理由
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p className="text-gray-500 italic border-l-2 border-orange-300 pl-3 mb-3">
                 私（男性・筋トレ歴15年）は20代の頃、体重90kg超の状態から走るだけのダイエットをして、まったく結果が出ませんでした。筋トレを軸に変えてから12kg落とせた理由を、数字で説明します。
@@ -32,7 +32,7 @@ export default function MuscleVsCardioWomenPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 有酸素運動だけでは痩せにくい理由
               </h2>
               <p>
@@ -62,7 +62,7 @@ export default function MuscleVsCardioWomenPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筋トレが脂肪燃焼に優れている2つの理由
               </h2>
 
@@ -102,7 +102,7 @@ export default function MuscleVsCardioWomenPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 最も効果的なのは「筋トレ＋有酸素運動」の組み合わせ
               </h2>
               <p>
@@ -179,7 +179,7 @@ export default function MuscleVsCardioWomenPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性が筋トレで結果を出すためのポイント
               </h2>
 
@@ -208,7 +208,7 @@ export default function MuscleVsCardioWomenPage() {
             <RelatedLinks slug="muscle-vs-cardio-women" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

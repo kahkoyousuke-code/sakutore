@@ -28,15 +28,15 @@ const DAILY_TARGET_GRAMS = Math.round(EXAMPLE_WEIGHT * 1.6);
 
 export default function ProteinPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレに必要なタンパク質の量と摂り方
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 筋トレの効果を最大限に引き出すためには、トレーニングだけでなく栄養管理も欠かせません。中でも筋肉の材料となるタンパク質は、筋トレをする人にとって最も重要な栄養素です。この記事では、必要なタンパク質の量や効果的な摂り方について詳しく解説します。
@@ -44,7 +44,7 @@ export default function ProteinPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 なぜタンパク質が重要なのか
               </h2>
               <p>
@@ -56,7 +56,7 @@ export default function ProteinPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 1日に必要なタンパク質の量
               </h2>
               <p>
@@ -84,7 +84,7 @@ export default function ProteinPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 タンパク質を多く含む食材
               </h2>
               <p>
@@ -141,7 +141,7 @@ export default function ProteinPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 1日112gを実際に組むとこうなる
               </h2>
               <p>
@@ -200,7 +200,7 @@ export default function ProteinPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 効果的な摂取タイミング
               </h2>
               <p>
@@ -231,7 +231,7 @@ export default function ProteinPage() {
             <RelatedLinks slug="protein" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-1">

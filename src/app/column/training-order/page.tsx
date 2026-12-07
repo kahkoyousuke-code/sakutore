@@ -53,15 +53,15 @@ const CARDIO_ROWS = [
 
 export default function TrainingOrderPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレの順番｜種目の順番と、有酸素はどっちが先か
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 順番のルールは3つしかありません。
@@ -80,7 +80,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 1回のトレーニングの流れ
               </h2>
               <DiagramFigure
@@ -139,7 +139,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 なぜ大きい種目が先なのか
               </h2>
               <p>
@@ -157,7 +157,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 部位別・種目の並べ方の例
               </h2>
               <div className="space-y-3 mt-3">
@@ -211,7 +211,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 腹筋は最後にやる
               </h2>
               <p>
@@ -227,7 +227,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 有酸素運動は筋トレの前？後？
               </h2>
               <p>
@@ -282,7 +282,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 最初の1種目は、いきなり本番の重量から入らない
               </h2>
               <p>
@@ -313,7 +313,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 原則を破っていい場合
               </h2>
               <p>
@@ -344,7 +344,7 @@ export default function TrainingOrderPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -384,7 +384,7 @@ export default function TrainingOrderPage() {
             <RelatedLinks slug="training-order" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

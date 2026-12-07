@@ -177,15 +177,15 @@ function LevelLegend({ rows }: { rows: Row[] }) {
 
 export default function DeadliftAveragePage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             デッドリフトの平均は何kg？体重別・トレ歴別の目安一覧
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 デッドリフトはBIG3の中で<span className="font-bold">一番大きな数字が出る種目</span>です。ジムで「100kg引けた」と聞くと、ベンチプレスの100kgと同じ感覚で受け取ってしまいますが、この2つはまったく別の水準の話です。
@@ -210,7 +210,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 その数字、どのデッドリフトですか？
               </h2>
               <p>
@@ -287,7 +287,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体重別・デッドリフトの目安一覧（男性）
               </h2>
               <p>
@@ -304,7 +304,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 同じ「中級者」でも、種目で数字はこれだけ違う
               </h2>
               <p>
@@ -380,7 +380,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 トレーニング歴別に見た場合の目安
               </h2>
               <p>
@@ -433,7 +433,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性のデッドリフトの目安
               </h2>
               <p>
@@ -458,7 +458,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 今の重量から1RMを出す換算表
               </h2>
               <p>
@@ -509,7 +509,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 筆者の場合：BIG3で唯一、目安どおりだったのがデッドリフト
               </h2>
               <p>
@@ -531,7 +531,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 デッドリフトを伸ばす前に、腰を壊さないための優先順位
               </h2>
               <p>
@@ -591,7 +591,7 @@ export default function DeadliftAveragePage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -641,7 +641,7 @@ export default function DeadliftAveragePage() {
             <RelatedLinks slug="deadlift-average" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

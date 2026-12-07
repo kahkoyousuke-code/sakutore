@@ -43,15 +43,15 @@ const levelClass = (level: Level | null) => {
 
 export default function DumbbellPressLevelPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             ダンベルプレス◯kgはどのレベル？体重別の早見表（10〜50kg）
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 ダンベルプレスは「片手◯kg」で語られるので、ベンチプレスと違って<span className="font-bold">自分の位置が分かりにくい</span>種目です。片手20kgが立派なのか物足りないのか、判断する材料がありません。
@@ -65,7 +65,7 @@ export default function DumbbellPressLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ダンベルプレスの重量×体重別レベル早見表（男性）
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -113,7 +113,7 @@ export default function DumbbellPressLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よく検索される2つの重量
               </h2>
               {FOCUS.map((weight) => (
@@ -143,7 +143,7 @@ export default function DumbbellPressLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 ベンチプレスへの換算
               </h2>
               <p>
@@ -202,7 +202,7 @@ export default function DumbbellPressLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 女性の場合
               </h2>
               <div className="overflow-x-auto -mx-2 px-2 mt-3">
@@ -250,7 +250,7 @@ export default function DumbbellPressLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 この数字が止まったときにやること
               </h2>
               <p>
@@ -291,7 +291,7 @@ export default function DumbbellPressLevelPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 よくある質問
               </h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
@@ -329,7 +329,7 @@ export default function DumbbellPressLevelPage() {
             <RelatedLinks slug="dumbbell-press-level" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 まとめ
               </h2>
               <ul className="space-y-2">

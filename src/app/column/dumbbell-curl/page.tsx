@@ -73,15 +73,15 @@ export default function DumbbellCurlPage() {
   const tableReps = threeByEight.reps + SET_RESERVE_REPS;
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-8">
+    <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
-        <div className="bg-white rounded-2xl shadow-lg p-6 mb-6">
+        <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             ダンベルカールは何kg？体重別・男女別の重さの目安｜ハンマーカール・インクラインも
           </h1>
 
-          <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
+          <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
                 結論から書くと、ダンベルカールは<span className="font-bold">反動なしでちょうど{tableReps}回できる（{tableReps}回で限界が来る）重さ</span>が目安です。体重{SAMPLE_BW}kgの男性なら、初心者で片手{formatDumbbell(sampleBeginner)}、中級者で片手{formatDumbbell(sampleMid)}くらいです。体重{SAMPLE_FEMALE_BW}kgの女性なら、初心者で片手{formatDumbbell(femaleBeginner)}、中級者で片手{formatDumbbell(femaleMid)}くらいです。
@@ -92,7 +92,7 @@ export default function DumbbellCurlPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 体重別・男女別の重さの目安（片手）
               </h2>
               {GENDERS.map((g) => (
@@ -142,7 +142,7 @@ export default function DumbbellCurlPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 セットを組むときの重さ
               </h2>
               <p>
@@ -158,7 +158,7 @@ export default function DumbbellCurlPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 カールの種類と重さの違い
               </h2>
               <div className="overflow-x-auto -mx-2 px-2">
@@ -191,7 +191,7 @@ export default function DumbbellCurlPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">
+              <h2 className="font-bold text-orange-500 text-lg mb-3">
                 重すぎるときのサイン
               </h2>
               <ul className="space-y-2">
@@ -224,7 +224,7 @@ export default function DumbbellCurlPage() {
             </section>
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">よくある質問</h2>
+              <h2 className="font-bold text-orange-500 text-lg mb-3">よくある質問</h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">片手ずつ交互と両手同時、どちらがいいですか？</h3>
               <p>
                 どちらでもかまいません。片手ずつ交互に行うと、反対の手を休めながら進められるので、1回ずつ丁寧に動かしやすいと感じる人が多いです。両手同時なら、短い時間で済みます。交互に行うときも、回数は片手ごとに数えます（片手{tableReps}回ずつ）。
@@ -246,7 +246,7 @@ export default function DumbbellCurlPage() {
             <RelatedLinks slug="dumbbell-curl" />
 
             <section>
-              <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
+              <h2 className="font-bold text-orange-500 text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>▸ ダンベルカールは、反動なしでちょうど{tableReps}回できる重さが目安。体重別の表で確かめる</li>
                 <li>
