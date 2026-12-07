@@ -31,7 +31,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/abs-training": "2026-11-09",
   "/column/alcohol": "2026-09-18",
   "/column/arm-training": "2026-12-04",
-  "/column/back-benefits": "2026-11-19",
+  "/column/back-benefits": "2026-12-07",
   "/column/back-pain": "2026-11-19",
   "/column/beginner-guide": "2026-12-07",
   "/column/bench-press-average": "2026-11-30",
