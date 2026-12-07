@@ -14,7 +14,7 @@
  */
 export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/": "2026-08-11",
-  "/column": "2026-12-04",
+  "/column": "2026-12-07",
   "/questions": "2026-08-01",
   "/rm-calculator": "2026-11-08",
   "/weight-checker": "2026-11-08",
@@ -60,7 +60,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/over40": "2026-08-02",
   "/column/personal-gym-cost": "2026-07-18",
   "/column/plateau": "2026-11-30",
-  "/column/power-rack": "2026-11-07",
+  "/column/power-rack": "2026-12-07",
   "/column/protein": "2026-11-08",
   "/column/protein-guide": "2026-11-08",
   "/column/pullup-progression": "2026-11-05",
@@ -80,12 +80,13 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/women-big3": "2026-11-02",
   "/column/women-muscle-slim": "2026-09-22",
   "/column/women-training-timing": "2026-08-02",
-  "/column/warmup-sets": "2026-11-23",
+  "/column/warmup-sets": "2026-12-07",
   "/column/workout-time": "2026-12-02",
   "/column/chest-training": "2026-11-27",
   "/column/big3-progress": "2026-11-30",
   "/column/rest-interval": "2026-12-02",
   "/column/dumbbell-curl": "2026-12-04",
+  "/column/plate-math": "2026-12-07",
 };
 
 /**
