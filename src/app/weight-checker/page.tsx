@@ -39,7 +39,8 @@ type CheckResult = {
   exercises: ExerciseResult[];
   levelLabel: Level;
   stepPeriod: string | null;
-  total: number;
+  /** 男性だけ。女性のBIG3合計の基準はサイトに置いていない（/column/women-big3 の方針）。 */
+  total: number | null;
 };
 
 function calcWeights(bodyWeight: number, gender: Gender, level: Level): CheckResult {
@@ -76,7 +77,8 @@ function calcWeights(bodyWeight: number, gender: Gender, level: Level): CheckRes
       diff: Math.round((next - current) * 10) / 10,
     };
   });
-  const total = Math.round(exercises.reduce((sum, ex) => sum + ex.current, 0) * 10) / 10;
+  const total =
+    gender === "male" ? Math.round(exercises.reduce((sum, ex) => sum + ex.current, 0) * 10) / 10 : null;
   // 女性は上級者が最上位なので、そこで「次のレベルまでの期間」を出さない。
   const isTopLevel = idx === levels.length - 1;
   return {
@@ -265,6 +267,7 @@ export default function WeightCheckerPage() {
                 ))}
               </div>
 
+              {result.total !== null && (
               <div className="mt-4 rounded-xl border border-gray-100 bg-gray-50 p-4">
                 <div className="flex items-baseline gap-2">
                   <span className="font-bold text-gray-800 text-sm">BIG3合計</span>
@@ -283,6 +286,7 @@ export default function WeightCheckerPage() {
                   をどうぞ。
                 </p>
               </div>
+              )}
 
               {result.stepPeriod && (
                 <p className="text-xs text-gray-400 mt-3">
