@@ -1,4 +1,4 @@
-export type DeltoidPart = {
+export type BodyPart = {
   /** Short name, e.g. "前" / "横" / "後ろ". */
   name: string;
   /** What it does for the look, one short phrase. */
@@ -10,7 +10,7 @@ export type DeltoidPart = {
 };
 
 type Props = {
-  parts: DeltoidPart[];
+  parts: BodyPart[];
 };
 
 const ORANGE_500 = "#f97316";
@@ -27,9 +27,9 @@ const ROLE_H = 40;
 const LINE_H = 20;
 const BOTTOM_PAD = 10;
 
-// Three columns, one per part of the shoulder (deltoid): which look it shapes
+// One column per part of a muscle group (shoulder, leg, chest...): which look it shapes
 // and which exercises train it. The prioritized part is filled orange.
-export default function DeltoidPartsDiagram({ parts }: Props) {
+export default function PartsColumnsDiagram({ parts }: Props) {
   const colW = (W - PAD * 2 - COL_GAP * (parts.length - 1)) / parts.length;
   const maxLines = Math.max(...parts.map((p) => p.exercises.length));
   const colH = HEAD_H + ROLE_H + maxLines * LINE_H + BOTTOM_PAD;
