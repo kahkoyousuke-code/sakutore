@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import Anthropic from "@anthropic-ai/sdk";
+import { GOAL_ZONES } from "@/lib/strengthStandards";
 
 const client = new Anthropic({ timeout: 20 * 1000, maxRetries: 0 });
 
@@ -9,11 +10,21 @@ interface RecoveryInfo {
   status?: string;
 }
 
+// 種目数は /column/workout-time の時間の数え方（1種目＝セット数×(1セット約1分＋休憩)、
+// ストレッチとアップセットで約10分）に合わせる。選択肢は src/lib/questions.ts の時間の質問と同じ文字列。
+const EXERCISE_COUNT_BY_TIME: Record<string, string> = {
+  "30分以内": "2〜3",
+  "30〜60分": "3〜4",
+  "60〜90分": "5〜6",
+  "90分以上": "6〜7",
+};
+
 function exerciseCount(time: string): string {
-  if (time.includes("30分")) return "4";
-  if (time.includes("60分")) return "5〜6";
-  return "6〜7";
+  return EXERCISE_COUNT_BY_TIME[time] ?? "3〜4";
 }
+
+// 休憩の決まりは目的別の表（GOAL_ZONES。/column/beginner-guide・/column/rest-interval と同じ値）から作る。
+const REST_RULE = GOAL_ZONES.map((z) => `${z.reps}の種目は${z.rest}`).join("、");
 
 function recoveryLine(recovery?: RecoveryInfo[]): string {
   if (!Array.isArray(recovery) || recovery.length === 0) return "";
@@ -34,7 +45,7 @@ function buildPrompt(answers: string[], recovery?: RecoveryInfo[]): string {
     : "回復状況をふまえて鍛える部位を選ぶ";
 
   const repRange = answers[0].includes("筋肥大")
-    ? "6〜12rep"
+    ? `${GOAL_ZONES[1].repsMin}〜${GOAL_ZONES[1].repsMax}rep`
     : answers[0].includes("ダイエット")
     ? "12〜20rep"
     : answers[0].includes("健康")
@@ -61,6 +72,7 @@ function buildPrompt(answers: string[], recovery?: RecoveryInfo[]): string {
 - ${count}種目(コンパウンド中心+アイソレーション)
 - 種目の並び順は大きい種目(コンパウンド)から小さい種目(アイソレーション)へ。腹筋は最後に置く
 - レップ数:${repRange}
+- 休憩(rest):${REST_RULE}を目安にする
 - 種目選択:${experienceNote}
 - ${answers[4]}の器具のみ使用${recoveryRule}
 
