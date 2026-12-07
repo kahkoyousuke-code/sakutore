@@ -21,10 +21,20 @@ export const AUTHOR = {
 /**
  * 筆者のBIG3の記録（kg）。start は始めた頃の重さ（3種目とも60kg前後）、ほかは自己ベスト。
  * 何年目に何kgだったかの年表は残っていない（/column/10years）。年表を作る文章に使わないこと。
- * 既存の記事（big3-total・big3-balance・squat-weight-level など）はまだページ内に直書きしているので、
- * 値を変えるときはそれらも合わせて直す。
+ * 記事の本文（筆者欄・ガイド）にも同じ数字が文章で書かれている箇所があるので、値を変えるときは
+ * `grep -rn "120kg\|160kg\|60kg前後" src` で探して合わせて直す。
  */
 export const AUTHOR_LIFTS = { start: 60, bench: 120, squat: 120, deadlift: 160 } as const;
+
+/** 始めた頃、ベンチプレスで start の重さを何回挙げられたか（「60kgを2〜3回がやっと」の少ないほう）。 */
+export const AUTHOR_START_BENCH_REPS = 2;
+
+/**
+ * 自己ベストを体重比に直すときの体重（kg）。記録は体重80kg台の頃で正確な体重は残っていないため、
+ * 計算上は85kgとし、低めに見積もるときは80kgを使う。
+ */
+export const AUTHOR_BEST_BODY_WEIGHT = 85;
+export const AUTHOR_BEST_BODY_WEIGHT_LOW = 80;
 
 /** JSON-LD の sameAs に渡す、同一人物であることを裏づける外部プロフィール。 */
 export const AUTHOR_SAME_AS: string[] = [

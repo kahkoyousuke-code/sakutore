@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import GearPick from "@/components/GearPick";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS, AUTHOR_BEST_BODY_WEIGHT } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import {
   BELT_START_RATIO,
@@ -28,7 +29,7 @@ export const metadata = pageMetadata({
 
 // 筆者の実数字（他記事と揃えてある）。160kg・120kgは体重80kg台の頃の記録で、
 // 正確な体重は残っていないので85kgとして計算する。
-const AUTHOR = { squat: 120, deadlift: 160, bodyWeight: 85 };
+const AUTHOR = { squat: AUTHOR_LIFTS.squat, deadlift: AUTHOR_LIFTS.deadlift, bodyWeight: AUTHOR_BEST_BODY_WEIGHT };
 
 // 種目ごとに「何で止まるか」と「先にそろえる道具」。数字は使わず、止まり方で分ける。
 const BY_LIFT = [

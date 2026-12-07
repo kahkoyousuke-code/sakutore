@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS, AUTHOR_START_BENCH_REPS } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import ProgressionStairs from "@/components/diagrams/ProgressionStairs";
@@ -31,9 +32,9 @@ const ONE_RM_ROWS = [40, 60, 80, 100, 120, 140];
 // 3×10で重さを上げた直後に戻す回数。本文と図の両方がこれを読む。
 const RESTART_REPS = 8;
 // 筆者が始めた頃のベンチ（/column/beginner-guide「60kgを2〜3回がやっと」の少ないほう）。
-const AUTHOR_START = { weight: 60, reps: 2 };
+const AUTHOR_START = { weight: AUTHOR_LIFTS.start, reps: AUTHOR_START_BENCH_REPS };
 // 筆者のベンチの自己ベスト（beginner-guide / big3-balance と同じ）。
-const AUTHOR_BEST_BENCH = 120;
+const AUTHOR_BEST_BENCH = AUTHOR_LIFTS.bench;
 
 
 export default function SetsAndRepsPage() {

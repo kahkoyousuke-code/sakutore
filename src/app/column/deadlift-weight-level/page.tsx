@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import GearPick from "@/components/GearPick";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS, AUTHOR_BEST_BODY_WEIGHT, AUTHOR_BEST_BODY_WEIGHT_LOW } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import {
   BELT_START_RATIO,
@@ -40,7 +41,11 @@ const EXAMPLE = { weight: 90, reps: 5 };
 
 // 筆者の実数字（他記事と揃えてある）。160kgは体重80kg台の頃の記録で、
 // 正確な体重は残っていないので、ここでは85kgとして計算し本文でもそう断る。
-const AUTHOR = { deadlift: 160, bodyWeight: 85, bodyWeightLow: 80 };
+const AUTHOR = {
+  deadlift: AUTHOR_LIFTS.deadlift,
+  bodyWeight: AUTHOR_BEST_BODY_WEIGHT,
+  bodyWeightLow: AUTHOR_BEST_BODY_WEIGHT_LOW,
+};
 
 const levelClass = (level: Level | null) => {
   if (level === null) return "text-gray-400";
