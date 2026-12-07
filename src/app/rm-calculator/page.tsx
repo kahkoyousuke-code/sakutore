@@ -6,6 +6,7 @@ import ShareButtons from "@/components/ShareButtons";
 import RmCalculatorGuide from "@/components/guides/RmCalculatorGuide";
 import RmConversionTables from "@/components/RmConversionTables";
 import SisterArticleCard from "@/components/SisterArticleCard";
+import { GOAL_ZONES, goalZoneForReps } from "@/lib/strengthStandards";
 
 type CalcResult = {
   oneRM: number;
@@ -27,11 +28,16 @@ function calcEpley(weight: number, reps: number): CalcResult {
   return { oneRM: Math.round(oneRM * 10) / 10, table };
 }
 
+// 目的の帯は GOAL_ZONES（/column/beginner-guide の表と同じ区切り）から読む。色だけここで決める。
+const ZONE_STYLES = [
+  { rowClass: "bg-red-50 text-red-700", color: "bg-red-50 border-red-100", text: "text-red-700", desc: "重い重さを少ない回数で扱う。重さを伸ばしたい人向け。重いセットは補助者かセーフティバーを用意する。" },
+  { rowClass: "bg-yellow-50 text-yellow-700", color: "bg-yellow-50 border-yellow-100", text: "text-yellow-700", desc: "筋肉を大きくしたい人の定番の回数。初心者から上級者まで使える。" },
+  { rowClass: "bg-green-50 text-green-700", color: "bg-green-50 border-green-100", text: "text-green-700", desc: "軽い重さで多めの回数。筋持久力を高めたいときや、フォームを覚えるときに。" },
+];
+
 function getZone(rm: number): { label: string; rowClass: string } {
-  if (rm <= 3) return { label: "最大筋力向上", rowClass: "bg-red-50 text-red-700" };
-  if (rm <= 6) return { label: "筋力・筋肥大", rowClass: "bg-orange-50 text-orange-700" };
-  if (rm <= 12) return { label: "筋肥大メイン", rowClass: "bg-yellow-50 text-yellow-700" };
-  return { label: "筋持久力", rowClass: "bg-green-50 text-green-700" };
+  const zone = goalZoneForReps(rm);
+  return { label: zone.goal, rowClass: ZONE_STYLES[GOAL_ZONES.indexOf(zone)].rowClass };
 }
 
 export default function RMCalculatorPage() {
@@ -195,36 +201,11 @@ export default function RMCalculatorPage() {
         <div className="bg-white rounded-2xl shadow-lg p-6">
           <h2 className="font-bold text-orange-500 mb-4">換算表の使い方（強度の目安）</h2>
           <div className="space-y-3 text-sm">
-            {([
-              {
-                range: "1〜3RM",
-                goal: "最大筋力向上",
-                color: "bg-red-50 border-red-100",
-                text: "text-red-700",
-                desc: "ほぼ最大重量を扱う神経系トレーニング。パワーリフターや競技者向け。",
-              },
-              {
-                range: "4〜6RM",
-                goal: "筋力・筋肥大",
-                color: "bg-orange-50 border-orange-100",
-                text: "text-orange-700",
-                desc: "筋力と筋肥大を同時に狙えるゾーン。中〜上級者に人気のレンジ。",
-              },
-              {
-                range: "8〜12RM",
-                goal: "筋肥大メイン",
-                color: "bg-yellow-50 border-yellow-100",
-                text: "text-yellow-700",
-                desc: "筋肥大に最も効果的とされる定番レンジ。初〜中級者にもおすすめ。",
-              },
-              {
-                range: "15RM以上",
-                goal: "筋持久力",
-                color: "bg-green-50 border-green-100",
-                text: "text-green-700",
-                desc: "軽重量で多回数。筋持久力の向上や初心者のフォーム習得に向いています。",
-              },
-            ] as const).map(({ range, goal, color, text, desc }) => (
+            {GOAL_ZONES.map((z, idx) => ({
+              range: z.repsMax === null ? `${z.repsMin}RM以上` : `${z.repsMin}〜${z.repsMax}RM`,
+              goal: `${z.goal}（1RMの${z.load}）`,
+              ...ZONE_STYLES[idx],
+            })).map(({ range, goal, color, text, desc }) => (
               <div key={range} className={`rounded-xl p-4 border ${color}`}>
                 <div className="flex items-center gap-2 mb-1">
                   <span className={`font-bold ${text}`}>{range}</span>

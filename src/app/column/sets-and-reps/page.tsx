@@ -12,6 +12,8 @@ import {
   schemeWeight,
   toPlate,
   estimate1RM,
+  GOAL_ZONES,
+  loadPercentForReps,
 } from "@/lib/strengthStandards";
 
 // description の「＋2回」「2.5kg」は SET_RESERVE_REPS / WEIGHT_STEP_KG の値を直書きしている
@@ -116,7 +118,7 @@ export default function SetsAndRepsPage() {
                 」にあります。
               </p>
               <p className="mt-2">
-                ただし、5×5の重さは初心者記事の表の「筋力を上げる」行（1RMの85%以上）より軽くなります。1RMの85%前後は、<span className="font-bold">5回がほぼ限界になる重さ</span>です。この重さで5回を5セットそろえるのは難しいので、5×5ではもう少し軽くします。
+                ただし、5×5の重さは初心者記事の表の「筋力を上げる」行（1RMの{GOAL_ZONES[0].load}）より軽くなります。1RMの{loadPercentForReps(fiveByFive.reps)}%前後は、<span className="font-bold">5回がほぼ限界になる重さ</span>です。この重さで5回を5セットそろえるのは難しいので、5×5ではもう少し軽くします。
               </p>
             </section>
 

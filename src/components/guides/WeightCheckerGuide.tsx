@@ -6,6 +6,7 @@ import {
   GuideNote,
   GuideSubheading,
 } from "@/components/GuideCard";
+import { GOAL_ZONES } from "@/lib/strengthStandards";
 
 export default function WeightCheckerGuide() {
   return (
@@ -42,7 +43,7 @@ export default function WeightCheckerGuide() {
         <GuideList
           items={[
             <>
-              筋肥大が目的なら、診断結果の<strong>70〜80%</strong>あたり（8〜12回が限界になる重量）から始めます。
+              筋肥大が目的なら、診断結果の<strong>{GOAL_ZONES[1].load}</strong>あたり（{GOAL_ZONES[1].reps}が限界になる重量）から始めます。
             </>,
             <>
               フォームがまだ固まっていない時期は<strong>60%前後</strong>で回数を多めに。

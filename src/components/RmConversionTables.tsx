@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { GuideCard, GuideNote } from "@/components/GuideCard";
+import { GOAL_ZONES, goalZoneForReps } from "@/lib/strengthStandards";
 
 /**
  * /rm-calculator に静的に出力する換算表。
@@ -30,12 +31,9 @@ const BASE_1RM = [40, 60, 80, 100, 120, 140];
 const COMPARE_REPS = [1, 3, 5, 8, 10, 12, 15];
 const COMPARE_WEIGHT = 80;
 
-function zoneOf(reps: number) {
-  if (reps <= 3) return "最大筋力";
-  if (reps <= 6) return "筋力・筋肥大";
-  if (reps <= 12) return "筋肥大";
-  return "筋持久力";
-}
+// 目的の帯は GOAL_ZONES（/column/beginner-guide・/rm-calculator と同じ区切り）から読む。
+const zoneOf = (reps: number) => goalZoneForReps(reps).goal;
+const SIZE_ZONE = GOAL_ZONES[1];
 
 const th =
   "border border-gray-200 px-2 py-2 text-left font-bold text-gray-700 whitespace-nowrap";
@@ -79,7 +77,7 @@ export default function RmConversionTables() {
         </div>
         <p className="text-xs text-gray-500">
           読み方：1RMが100kgなら、10RM（10回が限界）の重量は 100 × 0.750 ＝ <span className="font-bold">75kg</span>。
-          「筋肥大は8〜12回」と言われますが、重量に直すと1RMの71〜79%というかなり狭い幅です。
+          「筋肉を大きくするなら{SIZE_ZONE.reps}」と言われますが、重量に直すと1RMの{SIZE_ZONE.load}という意外に狭い幅です。
         </p>
       </GuideCard>
 

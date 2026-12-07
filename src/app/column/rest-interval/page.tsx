@@ -8,7 +8,7 @@ import { GOAL_ZONES, SET_RESERVE_REPS, SET_SCHEMES } from "@/lib/strengthStandar
 export const metadata = pageMetadata({
   title: "筋トレのインターバルは何分？セット間の休憩時間の目安｜目的別・5×5・3×10の早見表 - サクトレ",
   description:
-    "セット間の休憩は、重さを伸ばすなら3〜5分、体を大きくするなら1〜2分、引き締め・持久力なら30〜60秒が目安です。目的別・セットの型別の休憩時間の表と、休憩を短くしすぎたときのサイン、時間がない日の詰め方をまとめました。",
+    "セット間の休憩は、重さを伸ばすなら3〜5分、体を大きくするなら1〜2分、筋持久力なら30〜60秒が目安です。目的別・セットの型別の休憩時間の表と、休憩を短くしすぎたときのサイン、時間がない日の詰め方をまとめました。",
   path: "/column/rest-interval",
 });
 // description の休憩時間は GOAL_ZONES と同じ値（seo.config.mjs が文字列のまま読むので直書き）。
@@ -34,7 +34,7 @@ export default function RestIntervalPage() {
           <div className="space-y-6 text-sm md:text-base text-gray-700 leading-relaxed">
             <section>
               <p>
-                結論から書くと、セット間の休憩（インターバル）は、<span className="font-bold">重いセットほど長く</span>とります。重さを伸ばしたい（筋力を上げる）なら{strength.rest}、体を大きくしたい（筋肉を大きくする）なら{size.rest}、引き締め・持久力が目的なら{endurance.rest}が目安です。
+                結論から書くと、セット間の休憩（インターバル）は、<span className="font-bold">重いセットほど長く</span>とります。重さを伸ばしたい（筋力を上げる）なら{strength.rest}、体を大きくしたい（筋肉を大きくする）なら{size.rest}、筋持久力が目的なら{endurance.rest}が目安です。
               </p>
               <p className="mt-2">
                 この記事では、目的別とセットの型別の休憩時間、休憩を短くしすぎたときのサイン、時間がない日の詰め方を説明します。トレーニングの日と日のあいだに何日休むかは「
@@ -204,7 +204,7 @@ export default function RestIntervalPage() {
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">自重トレーニングでも休憩は必要ですか？</h3>
               <p>
-                必要です。腕立て伏せや懸垂でも、限界近くまでやるなら、1セット15回以上できる場合でも{size.rest}休んで、次のセットで回数がそろうか確かめてください。
+                必要です。腕立て伏せや懸垂でも、限界近くまでやるなら、1セット{endurance.repsMin}回以上できる場合でも{size.rest}休んで、次のセットで回数がそろうか確かめてください。
               </p>
             </section>
 
@@ -214,7 +214,7 @@ export default function RestIntervalPage() {
               <h2 className="font-bold text-orange-500 text-base md:text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>
-                  ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力アップ{strength.rest}／筋肉を大きくする{size.rest}（長めでも可）／引き締め・持久力{endurance.rest}</span>
+                  ▸ 休憩は重いセットほど長く。<span className="font-bold">筋力アップ{strength.rest}／筋肉を大きくする{size.rest}（長めでも可）／筋持久力{endurance.rest}</span>
                 </li>
                 <li>▸ 2セット目以降で回数が落ちるなら、休憩を長いほうに寄せる</li>
                 <li>▸ 長く休んでも回数がそろうなら問題ない</li>
