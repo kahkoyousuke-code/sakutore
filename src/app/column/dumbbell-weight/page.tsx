@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
+import { SET_RESERVE_REPS } from "@/lib/strengthStandards";
 import GearPick from "@/components/GearPick";
 import {
   DUMBBELL_LEVELS,
@@ -313,7 +314,7 @@ export default function DumbbellWeightPage() {
                 まったくの初心者は何kgから始めればいいですか？
               </h3>
               <p>
-                上の表の「初心者」の列が目安です。ただし最初の1回は<span className="font-bold">表より軽い重さでフォームを覚えてください</span>。重さを決めるのは、10回やって2〜3回余裕が残るかどうかです（
+                上の表の「初心者」の列が目安です。ただし表は「10回で限界が来る重さ」なので、最初は<span className="font-bold">表より軽い重さでフォームを覚えてください</span>。そのあとは、10回やって{SET_RESERVE_REPS}回ほど余裕が残る重さから始めます（
                 <Link href="/column/beginner-guide" className="text-orange-600 font-bold underline">
                   初心者が最初にやるべき5つのこと
                 </Link>
@@ -329,7 +330,7 @@ export default function DumbbellWeightPage() {
                 重さを上げるタイミングは？
               </h3>
               <p>
-                <span className="font-bold">決めた回数を全セットで達成できた次の回</span>です。10回3セットが目標なら、3セット目まで10回できた日の次から重くします。可変式なら2.5kg刻み、軽い種目なら1kg刻みで十分です。
+                <span className="font-bold">決めた回数を全セットで達成できた次の回</span>です。10回3セットが目標なら、3セット目まで10回できた日の次から重くします。表の重さは10回で限界が来る重さなので、10回3セットで組むときは表より一段軽いダンベルから始めてください。可変式なら2.5kg刻み、軽い種目なら1kg刻みで十分です。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
                 マンションでも大丈夫ですか？

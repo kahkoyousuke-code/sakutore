@@ -44,7 +44,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/deadlift-weight-level": "2026-11-19",
   "/column/diet-rebound-muscle": "2026-10-25",
   "/column/dumbbell-press-level": "2026-10-01",
-  "/column/dumbbell-weight": "2026-12-04",
+  "/column/dumbbell-weight": "2026-12-07",
   "/column/effect-timeline": "2026-10-25",
   "/column/everyday-training": "2026-10-26",
   "/column/frequency": "2026-09-22",
