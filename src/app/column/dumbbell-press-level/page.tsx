@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import GearPick from "@/components/GearPick";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import {
   MEN_WEIGHTS,
@@ -32,7 +33,7 @@ const PER_HAND = [10, 12.5, 15, 17.5, 20, 25, 30, 35, 40, 50];
 const FOCUS = [20, 30];
 
 // 筆者の実数字（他記事と揃えてある）。
-const AUTHOR_BENCH = 120;
+const AUTHOR_BENCH = AUTHOR_LIFTS.bench;
 
 const levelClass = (level: Level | null) => {
   if (level === null) return "text-gray-400";

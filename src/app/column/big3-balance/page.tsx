@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS, AUTHOR_BEST_BODY_WEIGHT } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import Big3RatioBars from "@/components/diagrams/Big3RatioBars";
@@ -36,7 +37,7 @@ const SAMPLE_WEIGHT = 70;
 const SAMPLE_LIFTS = { bench: 90, squat: 100, deadlift: 140 };
 
 // 筆者の実数字（他記事と揃えてある）。
-const AUTHOR = { bench: 120, squat: 120, deadlift: 160, bodyWeight: 85 };
+const AUTHOR = { ...AUTHOR_LIFTS, bodyWeight: AUTHOR_BEST_BODY_WEIGHT };
 
 const ratioAt = (rows: Row[], level: Level) =>
   rows.find((r) => r.level === level)?.ratio ?? 0;

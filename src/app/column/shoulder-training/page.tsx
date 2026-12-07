@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
-import DeltoidPartsDiagram from "@/components/diagrams/DeltoidPartsDiagram";
+import PartsColumnsDiagram from "@/components/diagrams/PartsColumnsDiagram";
 import {
   DUMBBELL_LEVELS,
   dumbbellWeight,
@@ -101,7 +101,7 @@ export default function ShoulderTrainingPage() {
                 label={`肩の筋肉の3つの部分。${PARTS.map((p) => `${p.name}は${p.role}、主な種目は${p.exercises.join("と")}`).join("。")}。優先するのは横。`}
                 caption="ショルダープレスは前と横の両方に効きます。後ろは背中の日のロウ（引く種目）でも使われますが、肩の種目として狙うならリアレイズやフェイスプルを足しましょう。"
               >
-                <DeltoidPartsDiagram parts={PARTS} />
+                <PartsColumnsDiagram parts={PARTS} />
               </DiagramFigure>
               <p className="mt-3">
                 横は、正面から見た肩の張り出しをつくり、<span className="font-bold">肩幅を広く見せる</span>部分です（骨格の幅そのものは筋トレでは変わりません）。後ろは3つのうちいちばん忘れられやすい部分です。前ばかりが育つと、横から見た肩の丸みが前に偏って見えやすくなります。

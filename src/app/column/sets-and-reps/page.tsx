@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS, AUTHOR_START_BENCH_REPS } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import ProgressionStairs from "@/components/diagrams/ProgressionStairs";
@@ -12,6 +13,8 @@ import {
   schemeWeight,
   toPlate,
   estimate1RM,
+  GOAL_ZONES,
+  loadPercentForReps,
 } from "@/lib/strengthStandards";
 
 // description の「＋2回」「2.5kg」は SET_RESERVE_REPS / WEIGHT_STEP_KG の値を直書きしている
@@ -29,9 +32,9 @@ const ONE_RM_ROWS = [40, 60, 80, 100, 120, 140];
 // 3×10で重さを上げた直後に戻す回数。本文と図の両方がこれを読む。
 const RESTART_REPS = 8;
 // 筆者が始めた頃のベンチ（/column/beginner-guide「60kgを2〜3回がやっと」の少ないほう）。
-const AUTHOR_START = { weight: 60, reps: 2 };
+const AUTHOR_START = { weight: AUTHOR_LIFTS.start, reps: AUTHOR_START_BENCH_REPS };
 // 筆者のベンチの自己ベスト（beginner-guide / big3-balance と同じ）。
-const AUTHOR_BEST_BENCH = 120;
+const AUTHOR_BEST_BENCH = AUTHOR_LIFTS.bench;
 
 
 export default function SetsAndRepsPage() {
@@ -116,7 +119,7 @@ export default function SetsAndRepsPage() {
                 」にあります。
               </p>
               <p className="mt-2">
-                ただし、5×5の重さは初心者記事の表の「筋力を上げる」行（1RMの85%以上）より軽くなります。1RMの85%前後は、<span className="font-bold">5回がほぼ限界になる重さ</span>です。この重さで5回を5セットそろえるのは難しいので、5×5ではもう少し軽くします。
+                ただし、5×5の重さは初心者記事の表の「筋力を上げる」行（1RMの{GOAL_ZONES[0].load}）より軽くなります。1RMの{loadPercentForReps(fiveByFive.reps)}%前後は、<span className="font-bold">5回がほぼ限界になる重さ</span>です。この重さで5回を5セットそろえるのは難しいので、5×5ではもう少し軽くします。
               </p>
             </section>
 

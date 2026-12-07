@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
-import DeltoidPartsDiagram from "@/components/diagrams/DeltoidPartsDiagram";
+import PartsColumnsDiagram from "@/components/diagrams/PartsColumnsDiagram";
 import { dayOrderFor } from "@/lib/dayOrder";
 import { DUMBBELL_LEVELS, dumbbellWeight, formatDumbbell } from "@/lib/dumbbellStandards";
 import {
@@ -29,7 +29,7 @@ export const metadata = pageMetadata({
   path: "/column/chest-training",
 });
 
-// 胸の3つの部分。図は DeltoidPartsDiagram（部分ごとの列の図）を使い回す。
+// 胸の3つの部分。図は PartsColumnsDiagram（部分ごとの列の図）を使い回す。
 // 図の箱に収まるよう、インクラインベンチプレス・インクラインダンベルプレスは「インクライン系」とまとめる。
 const PARTS = [
   { name: "胸の上部", role: "斜め上へ押す", exercises: ["インクライン系"] },
@@ -107,7 +107,7 @@ export default function ChestTrainingPage() {
                 label={`胸の3つの部分。${PARTS.map((p) => `${p.name}は${p.role}動き、主な種目は${p.exercises.join("・")}`).join("。")}。インクライン系はインクラインベンチプレスとインクラインダンベルプレス。`}
                 caption="インクライン系＝ベンチの背もたれを斜めに起こして行うインクラインベンチプレス・インクラインダンベルプレス。フライ系＝ダンベルフライ・ケーブルクロスオーバー・ペックフライ。"
               >
-                <DeltoidPartsDiagram parts={PARTS} />
+                <PartsColumnsDiagram parts={PARTS} />
               </DiagramFigure>
               <p className="mt-3">
                 ベンチプレスは胸の中部を中心に胸全体に効きますが、胸の上部（鎖骨の下あたり）は、ベンチの背もたれを斜めに起こして<span className="font-bold">斜め上へ押す種目</span>のほうが狙いやすくなります。胸の下部には、体を少し前に倒して行うディップスが向いています。下部はベンチプレスやフライでも使われるので、まずは上部の種目を足すのを優先してください。

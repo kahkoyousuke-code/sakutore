@@ -4,7 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
-import DeltoidPartsDiagram from "@/components/diagrams/DeltoidPartsDiagram";
+import PartsColumnsDiagram from "@/components/diagrams/PartsColumnsDiagram";
 import { dayOrderFor } from "@/lib/dayOrder";
 import {
   DUMBBELL_LEVELS,
@@ -33,7 +33,7 @@ export const metadata = pageMetadata({
   path: "/column/leg-training",
 });
 
-// 脚の3つの部分。図は DeltoidPartsDiagram（部分ごとの列の図）を使い回す。
+// 脚の3つの部分。図は PartsColumnsDiagram（部分ごとの列の図）を使い回す。
 // role は「どの関節を伸ばすか」でそろえる（/column/hip-training の「動きの種類で分ける」に合わせる）。
 // RDL＝ルーマニアンデッドリフト（exercises.ts の別名）。図の箱に収まる表記にしている。
 const PARTS = [
@@ -102,7 +102,7 @@ export default function LegTrainingPage() {
                 label={`脚の3つの部分。${PARTS.map((p) => `${p.name}は${p.role}働き、主な種目は${p.exercises.join("・")}`).join("。")}。RDLはルーマニアンデッドリフト。`}
                 caption="太ももが床と平行になるまでしゃがむスクワットは、太もも前とお尻に効きます。太もも裏はスクワットだけでは十分に鍛えられないので、別の種目で補います。RDL＝ルーマニアンデッドリフト。"
               >
-                <DeltoidPartsDiagram parts={PARTS} />
+                <PartsColumnsDiagram parts={PARTS} />
               </DiagramFigure>
               <p className="mt-3">
                 見落とされやすいのが<span className="font-bold">太もも裏</span>です。スクワットやレッグプレスは太もも前が中心になりやすいので、太もも裏はルーマニアンデッドリフトやレッグカールで別に鍛えます。お尻を中心に鍛えたいときの種目の選び方は
@@ -298,7 +298,7 @@ export default function LegTrainingPage() {
                 <Link href="/column/power-rack" className="text-orange-600 font-bold underline">
                   パワーラックの使い方
                 </Link>
-                にも書いたとおり、スクワットはセーフティバーの高さを自分で合わせておかないと、限界まで追い込めない種目です。私のスクワットが止まっている理由も、そこにあると思っています。
+                にも書いたとおり、スクワットはセーフティバーの高さを自分で合わせておかないと、限界まで追い込めない種目です。私のスクワットが止まっている理由の一つも、そこにあると思っています。
                 <br />
                 <br />
                 だからこそ、これから脚トレを始める人には、<span className="font-bold">最初にセーフティバーの高さを決めてしまう</span>ことをおすすめします。準備が済んでいれば、脚の日は思ったより気楽に始められます。

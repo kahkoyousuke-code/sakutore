@@ -220,7 +220,7 @@ export const weightForReps = (oneRM: number, reps: number) =>
 
 /**
  * セットの型（/column/sets-and-reps）。回数と休憩は /column/beginner-guide の目的別の表
- * （筋力 1〜5回・休憩3〜5分／筋肉を大きくする 6〜12回・休憩1〜2分）に合わせてある。
+ * （筋力 1〜5回・休憩3〜5分／筋肉を大きくする 6〜12回・休憩1〜2分）に合わせてある（GOAL_ZONES が単一ソース）。
  * beginner-guide の表を変えたらここも直すこと。
  */
 const restLabel = (min: number, max: number) => `${min}〜${max}分`;
@@ -231,25 +231,45 @@ export const SET_SCHEMES = [
   { label: "3×10", sets: 3, reps: 10, restMin: 1, restMax: 2, rest: restLabel(1, 2), purpose: "体を大きくする（筋肥大寄り）" },
 ] as const;
 
+/** その回数で限界が来る重さが、1RMの何%か（Epley式・整数%）。 */
+export const loadPercentForReps = (reps: number) =>
+  reps <= 1 ? 100 : Math.round(100 / (1 + reps / 30));
+
+type GoalZoneDef = {
+  goal: string;
+  /** 回数の範囲。repsMax が null は「以上」。 */
+  repsMin: number;
+  repsMax: number | null;
+  rest: string;
+};
+
+const GOAL_ZONE_DEFS: GoalZoneDef[] = [
+  { goal: "筋力を上げる", repsMin: 1, repsMax: 5, rest: SET_SCHEMES.find((s) => s.label === "5×5")!.rest },
+  { goal: "筋肉を大きくする", repsMin: 6, repsMax: 12, rest: SET_SCHEMES.find((s) => s.label === "3×10")!.rest },
+  { goal: "筋持久力", repsMin: 13, repsMax: null, rest: "30〜60秒" },
+];
+
 /**
- * 目的別の重さ・回数・休憩（/column/beginner-guide の表、/column/rest-interval）。
+ * 目的別の重さ・回数・休憩の単一ソース（/column/beginner-guide の表、/rm-calculator の色分け、
+ * /column/rest-interval など）。回数の区切りは切れ目なくつなぎ（1〜5／6〜12／13〜）、
+ * 重さの%は回数から Epley 式で出す（例：5回が限界＝約86%）。
  * 筋力と筋肥大の休憩は SET_SCHEMES と同じ値を読む。持久力の行は SET_SCHEMES に型が無いのでここに置く。
  */
-export const GOAL_ZONES = [
-  {
-    goal: "筋力を上げる",
-    load: "85%以上",
-    reps: "1〜5回",
-    rest: SET_SCHEMES.find((s) => s.label === "5×5")!.rest,
-  },
-  {
-    goal: "筋肉を大きくする",
-    load: "67〜85%",
-    reps: "6〜12回",
-    rest: SET_SCHEMES.find((s) => s.label === "3×10")!.rest,
-  },
-  { goal: "引き締め・持久力", load: "67%以下", reps: "15回以上", rest: "30〜60秒" },
-] as const;
+export const GOAL_ZONES = GOAL_ZONE_DEFS.map((z) => ({
+  ...z,
+  reps: z.repsMax === null ? `${z.repsMin}回以上` : `${z.repsMin}〜${z.repsMax}回`,
+  load:
+    z.repsMin === 1
+      ? `${loadPercentForReps(z.repsMax!)}%以上`
+      : z.repsMax === null
+        ? `${loadPercentForReps(z.repsMin)}%以下`
+        : `${loadPercentForReps(z.repsMax)}〜${loadPercentForReps(z.repsMin)}%`,
+}));
+
+/** 回数（その重さで限界が来る回数）から、どの目的の帯かを返す。 */
+export const goalZoneForReps = (reps: number) =>
+  GOAL_ZONES.find((z) => reps >= z.repsMin && (z.repsMax === null || reps <= z.repsMax)) ??
+  GOAL_ZONES[GOAL_ZONES.length - 1];
 
 /**
  * 1セット目の最後に残す余裕の回数。全セット同じ重さでやり切るために、

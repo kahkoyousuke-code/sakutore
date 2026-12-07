@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS, AUTHOR_BEST_BODY_WEIGHT } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import {
   LEVEL_STEP_PERIOD,
@@ -31,10 +32,9 @@ const EXAMPLE_TOTAL = 450;
 const EXAMPLE_WEIGHT = 100;
 
 // 筆者の実数字（他記事と揃えてある）。
-const AUTHOR_LIFTS = { bench: 120, squat: 120, deadlift: 160 };
 const AUTHOR_TOTAL =
   AUTHOR_LIFTS.bench + AUTHOR_LIFTS.squat + AUTHOR_LIFTS.deadlift;
-const AUTHOR_WEIGHT = 85;
+const AUTHOR_WEIGHT = AUTHOR_BEST_BODY_WEIGHT;
 
 // レベルごとの色分け。中級者から上を強調して、現在地が目で追えるようにする。
 const levelClass = (level: Level | null) => {

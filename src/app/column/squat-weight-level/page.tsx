@@ -2,6 +2,7 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
+import { AUTHOR_LIFTS, AUTHOR_BEST_BODY_WEIGHT } from "@/lib/author";
 import RelatedLinks from "@/components/RelatedLinks";
 import {
   LEVEL_STEP_PERIOD,
@@ -28,9 +29,9 @@ const WEIGHTS = [60, 80, 100, 120, 140, 160, 180, 200];
 const FOCUS_WEIGHT = 140;
 
 // 筆者の実数字（他記事と揃えてある）。
-const AUTHOR_SQUAT = 120;
-const AUTHOR_BENCH = 120;
-const AUTHOR_BODY_WEIGHT = 85;
+const AUTHOR_SQUAT = AUTHOR_LIFTS.squat;
+const AUTHOR_BENCH = AUTHOR_LIFTS.bench;
+const AUTHOR_BODY_WEIGHT = AUTHOR_BEST_BODY_WEIGHT;
 
 const levelClass = (level: Level | null) => {
   if (level === null) return "text-gray-400";

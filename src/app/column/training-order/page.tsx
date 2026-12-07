@@ -2,7 +2,8 @@ import Link from "next/link";
 import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import { DAY_ORDER } from "@/lib/dayOrder";
-import { BAR_KG, warmupSets } from "@/lib/strengthStandards";
+import { BAR_KG, benchRows, formatRatio, squatRows, warmupSets } from "@/lib/strengthStandards";
+import { AUTHOR_LIFTS } from "@/lib/author";
 import { SESSION_FLOW, SESSION_FLOW_TOTAL, aboutMinutes, flowTime } from "@/lib/sessionPlan";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
@@ -15,6 +16,10 @@ export const metadata = pageMetadata({
     "順番のルールは3つだけ。大きい種目から、高重量から、有酸素は筋トレの後。1回のトレーニングの流れを表にして、胸・背中・脚・肩腕それぞれの種目の並べ方と、腹筋をいつやるかまで解説します。筋トレ歴15年の筆者が実際に使っている順番つき。",
   path: "/column/training-order",
 });
+
+// 中級者の目安で、スクワットはベンチの何倍か（/column/big3-balance と同じ物差し）。
+const SQUAT_VS_BENCH =
+  squatRows.find((r) => r.level === "中級者")!.ratio / benchRows.find((r) => r.level === "中級者")!.ratio;
 
 // アップセットの例に使う本番の重さ（kg）。/column/warmup-sets の図と同じ。
 const WARMUP_EXAMPLE_KG = 80;
@@ -327,7 +332,7 @@ export default function TrainingOrderPage() {
                 筆者（筋トレ歴15年・フィジーク大会入賞）の場合
               </p>
               <p className="text-xs leading-relaxed">
-                私はフィジーク志向なので、この「弱点を先頭に置く」例外をずっと使ってきました。結果として上半身に偏り、<span className="font-bold">ベンチ120kg・スクワット120kg・デッドリフト160kg</span>という、スクワットが明らかに軽いBIG3になっています（通常はスクワットがベンチの1.5倍前後）。
+                私はフィジーク志向なので、この「弱点を先頭に置く」例外をずっと使ってきました。結果として上半身に偏り、<span className="font-bold">ベンチ{AUTHOR_LIFTS.bench}kg・スクワット{AUTHOR_LIFTS.squat}kg・デッドリフト{AUTHOR_LIFTS.deadlift}kg</span>という、スクワットが明らかに軽いBIG3になっています（中級者の目安では、スクワットはベンチの{formatRatio(SQUAT_VS_BENCH)}倍）。
                 <br />
                 <br />
                 これは失敗ではなく、順番で優先度を表現した結果です。<span className="font-bold">限られた体力をどこに先に使うかは、そのまま体つきに出ます。</span>逆に言えば「全部を均等に伸ばす順番」は存在しません。何を先にやるかを決めることが、何を諦めるかを決めることでもあります（
