@@ -1,3 +1,5 @@
+import { PLATE_SIZES } from "@/lib/strengthStandards";
+
 const GRAY_700 = "#374151";
 const GRAY_500 = "#6b7280";
 const GRAY_300 = "#d1d5db";
@@ -22,7 +24,7 @@ type Props = {
 // right sleeve from heavy (inner) to light (outer). Plate height follows its weight.
 export default function PlateLoadDiagram({ plates, barKg, totalKg }: Props) {
   const maxH = 130;
-  const heightFor = (kg: number) => Math.max(36, (maxH * Math.sqrt(kg)) / Math.sqrt(20));
+  const heightFor = (kg: number) => Math.max(36, (maxH * Math.sqrt(kg)) / Math.sqrt(Math.max(...PLATE_SIZES)));
   const perSide = plates.reduce((a, b) => a + b, 0);
 
   return (
@@ -52,6 +54,9 @@ export default function PlateLoadDiagram({ plates, barKg, totalKg }: Props) {
               rx={3}
               fill={i === 0 ? ORANGE_500 : ORANGE_300}
             />
+            <text x={x + PLATE_W / 2} y={CY + h / 2 + 14} textAnchor="middle" fontSize={11} fill={GRAY_700}>
+              {kg}
+            </text>
           </g>
         );
       })}
@@ -61,9 +66,11 @@ export default function PlateLoadDiagram({ plates, barKg, totalKg }: Props) {
       <text x={16} y={H - 8} fontSize={13} fontWeight={700} fill={GRAY_700}>
         {barKg}kg ＋ {perSide}kg × 2 ＝ {totalKg}kg
       </text>
-      <text x={W - 12} y={24} textAnchor="end" fontSize={12} fill={GRAY_500}>
-        内側に重いプレート
-      </text>
+      {new Set(plates).size > 1 && (
+        <text x={SLEEVE_X + 4} y={18} fontSize={12} fill={GRAY_500}>
+          ↓ 内側に重いプレート
+        </text>
+      )}
     </svg>
   );
 }

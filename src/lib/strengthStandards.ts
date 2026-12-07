@@ -274,8 +274,8 @@ export const schemeWeight = (oneRM: number, reps: number) =>
 export const BAR_KG = 20;
 
 /**
- * 一般的なジムにあるプレートの重さ（kg）。重い順。いちばん軽い1.25kgを左右に付けると
- * WEIGHT_STEP_KG（2.5kg）になる。25kgのプレートを置いているジムもあるが、ここでは数えない。
+ * 計算で使うプレートの重さ（kg）。重い順。これらがそろっている前提で計算する（ジムによって無いものもある）。
+ * いちばん軽い1.25kgを左右に付けると WEIGHT_STEP_KG（2.5kg）になる。25kgのプレートを置いているジムもあるが、ここでは数えない。
  */
 export const PLATE_SIZES = [20, 15, 10, 5, 2.5, 1.25] as const;
 

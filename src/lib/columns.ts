@@ -249,9 +249,9 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
       },
       {
         href: "/column/plate-math",
-        title: "バーベルに何kgのプレートを付ける？60kg・100kgの付け方と片側の早見表",
+        title: "バーベルに何kgのプレートを付ける？ベンチプレス60kg・100kgは片側何kg｜計算と早見表",
         description:
-          "バー20kg＋片側×2の計算と、40〜150kgの片側に付けるプレートの早見表。付いているプレートから合計を出す逆算、2.5kgずつ上げるときの付け方。",
+          "バー20kg＋片側×2の計算と、20〜150kgの片側に付けるプレートの早見表。付いているプレートから合計を出す逆算、2.5kgずつ上げるときの付け方。",
       },
       {
         href: "/column/sauna-bath",
