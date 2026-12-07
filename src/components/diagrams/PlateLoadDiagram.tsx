@@ -54,7 +54,7 @@ export default function PlateLoadDiagram({ plates, barKg, totalKg }: Props) {
               rx={3}
               fill={i === 0 ? ORANGE_500 : ORANGE_300}
             />
-            <text x={x + PLATE_W / 2} y={CY + h / 2 + 14} textAnchor="middle" fontSize={11} fill={GRAY_700}>
+            <text x={x + PLATE_W / 2} y={CY + h / 2 + 14} textAnchor="middle" fontSize={12} fill={GRAY_700}>
               {kg}
             </text>
           </g>
