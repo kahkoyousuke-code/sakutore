@@ -274,6 +274,29 @@ export const schemeWeight = (oneRM: number, reps: number) =>
 export const BAR_KG = 20;
 
 /**
+ * 一般的なジムにあるプレートの重さ（kg）。重い順。いちばん軽い1.25kgを左右に付けると
+ * WEIGHT_STEP_KG（2.5kg）になる。25kgのプレートを置いているジムもあるが、ここでは数えない。
+ */
+export const PLATE_SIZES = [20, 15, 10, 5, 2.5, 1.25] as const;
+
+/**
+ * その重さにするために片側に付けるプレート（重い順）。カラーの重さは数えない。
+ * バーより軽い、またはプレートで作れない重さ（2.5kg刻みでない）は null。
+ */
+export const platesPerSide = (totalKg: number, barKg: number = BAR_KG): number[] | null => {
+  if (totalKg < barKg) return null;
+  let rest = Math.round(((totalKg - barKg) / 2) * 100) / 100;
+  const plates: number[] = [];
+  for (const p of PLATE_SIZES) {
+    while (rest >= p - 1e-9) {
+      plates.push(p);
+      rest = Math.round((rest - p) * 100) / 100;
+    }
+  }
+  return rest === 0 ? plates : null;
+};
+
+/**
  * アップセット（本番の前に軽い重さから上げていくセット）の、サクトレの基準。
  * pct は本番の重さに対する割合で、0 は「バーだけ」。
  * /column/training-order の例（本番80kg → バーだけ10回 → 40kg×5回 → 60kg×3回）と同じ割合。

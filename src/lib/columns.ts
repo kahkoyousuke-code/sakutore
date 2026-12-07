@@ -248,6 +248,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "スクワットとベンチプレスのセーフティバーの高さの決め方、潰れたときの逃げ方、カラーの付け方とジムのマナー。",
       },
       {
+        href: "/column/plate-math",
+        title: "バーベルに何kgのプレートを付ける？60kg・100kgの付け方と片側の早見表",
+        description:
+          "バー20kg＋片側×2の計算と、40〜150kgの片側に付けるプレートの早見表。付いているプレートから合計を出す逆算、2.5kgずつ上げるときの付け方。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:

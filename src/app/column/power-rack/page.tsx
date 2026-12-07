@@ -210,6 +210,13 @@ export default function PowerRackPage() {
                   ▸ <span className="font-bold">外すときも左右交互に</span>：片側だけ全部外すと、残った側の重さでバーが落ちることがある
                 </li>
               </ul>
+              <p className="mt-3">
+                何kgにするには片側に何kgのプレートを付ければいいかは「
+                <Link href="/column/plate-math" className="text-orange-600 font-bold underline">
+                  バーベルに何kgのプレートを付ける？
+                </Link>
+                」の早見表にあります。
+              </p>
             </section>
 
             <section>
