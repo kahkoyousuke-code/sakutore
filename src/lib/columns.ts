@@ -254,6 +254,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "バー20kg＋片側×2の計算と、合計20〜150kgで片側に付けるプレートの早見表。付いているプレートから合計を出す逆算、2.5kgずつ上げるときの付け方。",
       },
       {
+        href: "/column/big3-10reps",
+        title: "ベンチプレスを10回できる重さは何キロ？スクワット・デッドリフトも体重別・レベル別の早見表",
+        description:
+          "10回で限界が来る重さは1RMの約75%。BIG3を10回できる重さを体重別・レベル別・男女別に。「60kgを10回」がどのレベルかの逆引きつき。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:

@@ -185,7 +185,7 @@ export default function SetsAndRepsPage() {
                 </li>
               </ul>
               <p className="mt-3">
-                1RMをわざわざ測る必要はありません。<span className="font-bold">1回だけの最大挑戦は、ケガをしやすい挙げ方</span>です。「◯kgを◯回」挙げた記録があれば、RM計算機で1RMに換算できます。記録もないなら、軽めの重さで1セットやってみて、あと{SET_RESERVE_REPS}回できる余裕が残ったかどうかで判断してください。
+                1RMをわざわざ測る必要はありません。<span className="font-bold">1回だけの最大挑戦は、ケガをしやすい挙げ方</span>です。「◯kgを◯回」挙げた記録があれば、RM計算機で1RMに換算できます。記録もないなら、軽めの重さで1セットやってみて、あと{SET_RESERVE_REPS}回できる余裕が残ったかどうかで判断してください。体重別・レベル別に「10回で限界が来る重さ」の目安を見たいときは「<Link href="/column/big3-10reps" className="text-orange-600 font-bold underline">ベンチプレスを10回できる重さは何キロ？</Link>」に表があります。
               </p>
             </section>
 

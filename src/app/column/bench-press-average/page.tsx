@@ -320,7 +320,7 @@ export default function BenchPressAveragePage() {
                 ※ 計算式は 1RM ＝ 重量 ×（1 + 回数 ÷ 30）。回数が多いほど誤差が大きくなるので、<span className="font-bold">6回以下</span>で計算するのが正確です。
               </p>
               <p className="mt-3">
-                たとえば<span className="font-bold">60kgを10回</span>挙げられるなら1RMは約80kg。体重70kgの人なら体重比×1.14で、表の「初心者（×0.75）」をとうに超えて「中級者（×1.0）」も超えています。<span className="font-bold">10回挙がる重量だけを見て自分を低く見積もっている人は、本当に多いです。</span>
+                たとえば<span className="font-bold">60kgを10回</span>挙げられるなら1RMは約80kg。体重70kgの人なら体重比×1.14で、表の「初心者（×0.75）」をとうに超えて「中級者（×1.0）」も超えています。<span className="font-bold">10回挙がる重量だけを見て自分を低く見積もっている人は、本当に多いです。</span>体重別・レベル別に「10回できる重さ」を並べた表は「<Link href="/column/big3-10reps" className="text-orange-600 font-bold underline">ベンチプレスを10回できる重さは何キロ？</Link>」にまとめました。
               </p>
             </section>
 
