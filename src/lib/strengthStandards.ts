@@ -286,6 +286,21 @@ export const WEIGHT_STEP_KG = 2.5;
  */
 export const toPlate = (kg: number) => Math.floor(kg / WEIGHT_STEP_KG) * WEIGHT_STEP_KG;
 
+/**
+ * プレートで作れる重さ（WEIGHT_STEP_KG 刻み）のうち、計算値以上でいちばん軽いもの。
+ * 「このレベルに届くには◯kgを10回」のような境目の表示用。切り下げると、表の重さちょうどを
+ * こなしても estimate1RM → levelForRatio（/weight-checker の判定）でそのレベルに届かなくなる。
+ * 1e-9 は 70 ÷ (1 + 10/30) が 52.50000000000001 になるような誤差で一段上がるのを防ぐため。
+ */
+export const toPlateUp = (kg: number) => Math.ceil(kg / WEIGHT_STEP_KG - 1e-9) * WEIGHT_STEP_KG;
+
+/**
+ * 1RMの目安に届くための「N回できる重さ」（WEIGHT_STEP_KG 刻みに切り上げ）。
+ * 実際に組む重さ（schemeWeight → toPlate で切り下げ）とは向きが逆なので混ぜないこと。
+ */
+export const repsWeightToReach = (oneRM: number, reps: number) =>
+  toPlateUp(reps <= 1 ? oneRM : oneRM / (1 + reps / 30));
+
 /** 型の回数で全セットやり切れる重さ。1RM × 1/(1 + (回数＋余裕)/30)。 */
 export const schemeWeight = (oneRM: number, reps: number) =>
   weightForReps(oneRM, reps + SET_RESERVE_REPS);
