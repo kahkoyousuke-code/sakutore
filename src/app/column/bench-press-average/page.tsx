@@ -4,12 +4,14 @@ import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
 import SisterArticleCard from "@/components/SisterArticleCard";
+import { AUTHOR_LIFTS, AUTHOR_START_BENCH_REPS } from "@/lib/author";
 import {
   LEVEL_EXPERIENCE,
   LEVEL_STEP_PERIOD,
   MEN_WEIGHTS,
   WOMEN_WEIGHTS,
   benchRows,
+  estimate1RM,
   formatRatio,
   womenBenchRows,
   type Row,
@@ -22,12 +24,10 @@ export const metadata = pageMetadata({
   path: "/column/bench-press-average",
 });
 
-// Epley: 1RM = weight x (1 + reps / 30). Same formula as /rm-calculator and
-// /column/strength-standards, including the 1-rep special case.
+// 1RM is estimate1RM (Epley, 0.1kg rounding), the same function as /rm-calculator
+// and /column/big3-10reps, so one record never gets two different 1RMs.
 const GYM_WEIGHTS = [40, 50, 60, 70, 80, 90, 100];
 const REP_COUNTS = [1, 3, 5, 8, 10, 12];
-const oneRm = (weight: number, reps: number) =>
-  Math.round(weight * (reps === 1 ? 1 : 1 + reps / 30));
 
 /**
  * Body weight as rows, level as columns.
@@ -308,7 +308,7 @@ export default function BenchPressAveragePage() {
                             key={reps}
                             className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap"
                           >
-                            {oneRm(w, reps)}kg
+                            {estimate1RM(w, reps)}kg
                           </td>
                         ))}
                       </tr>
@@ -329,7 +329,7 @@ export default function BenchPressAveragePage() {
                 筆者の場合：60kg×2回から120kgまで
               </h2>
               <p>
-                参考までに、筆者自身（筋トレ歴15年・フィジーク大会入賞）の数字を出しておきます。始めた頃のベンチプレスは<span className="font-bold">60kgで2〜3回</span>。1RMに換算すると65kg程度です。そこから自己ベストは<span className="font-bold">120kg</span>（体重80kg台なので体重比は約1.4倍）。
+                参考までに、筆者自身（筋トレ歴15年・フィジーク大会入賞）の数字を出しておきます。始めた頃のベンチプレスは<span className="font-bold">60kgで2〜3回</span>。2回として1RMに換算すると約{estimate1RM(AUTHOR_LIFTS.start, AUTHOR_START_BENCH_REPS)}kgです。そこから自己ベストは<span className="font-bold">120kg</span>（体重80kg台なので体重比は約1.4倍）。
               </p>
               <p className="mt-2">
                 この15年で一番効いた要因を正直に書くと、新しいメニューでもサプリでもなく、<span className="font-bold">ジムを変えたこと</span>でした。移った先で補助についてもらえるようになり、フォームも見てもらえた。それだけで数字が動きました。

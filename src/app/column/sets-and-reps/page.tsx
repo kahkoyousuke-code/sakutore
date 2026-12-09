@@ -181,7 +181,7 @@ export default function SetsAndRepsPage() {
                   の換算表でいえば、{fiveByFive.label}は{fiveByFive.reps + SET_RESERVE_REPS}RM（{fiveByFive.reps + SET_RESERVE_REPS}回で限界が来る重さ）、{threeByEight.label}は{threeByEight.reps + SET_RESERVE_REPS}RM、{threeByTen.label}は{threeByTen.reps + SET_RESERVE_REPS}RMの行の重さです。換算表の重さは「その回数で限界が来る重さ」なので、何セットもそろえる型では、回数に{SET_RESERVE_REPS}を足した行を使います。
                 </li>
                 <li>
-                  ※ 表は計算上の目安です。とくに{threeByTen.label}や、スクワット・デッドリフトでは重めに出やすいので、1セット目で余裕が{SET_RESERVE_REPS}回残らなかったら重さを下げてください。実際に組むときは、表の重さを超えない範囲で、プレートで作れるいちばん重い重さにします。
+                  ※ 表は計算上の目安です。回数が多い{threeByTen.label}ほど計算と実際の差が大きくなりやすいので、1セット目で余裕が{SET_RESERVE_REPS}回残らなかったら重さを下げてください。実際に組むときは、表の重さを超えない範囲で、プレートで作れるいちばん重い重さにします。
                 </li>
               </ul>
               <p className="mt-3">

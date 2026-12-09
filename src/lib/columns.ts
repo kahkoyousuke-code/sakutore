@@ -255,7 +255,7 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
       },
       {
         href: "/column/big3-10reps",
-        title: "ベンチプレスを10回できる重さは何キロ？スクワット・デッドリフトも体重別・レベル別の早見表",
+        title: "ベンチプレスを10回できる重さは何キロ？スクワット・デッドリフトの目安も体重別・レベル別に早見表",
         description:
           "10回で限界が来る重さは1RMの約75%。BIG3を10回できる重さを体重別・レベル別・男女別に。「60kgを10回」がどのレベルかの逆引きつき。",
       },
