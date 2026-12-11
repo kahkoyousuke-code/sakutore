@@ -362,6 +362,35 @@ export const warmupSets = (workKg: number): WarmupSet[] => {
   return sets;
 };
 
+/**
+ * 1RMを実際に測るときの、サクトレの基準（/column/max-test）。
+ * 基準は直近の「◯kgを◯回」から出した推定1RM（estimate1RM）。
+ * 流れ：warmupSets(推定1RM) → 推定1RMの MAX_TEST_SINGLE_PCT で1回 → 挑戦を最大 MAX_ATTEMPT_PCTS.length + 1 本。
+ * 1本目は推定が多少ずれていても挙がりやすい重さ（推定1RMは式によって数%ずれるため90%）、2本目で推定1RM、
+ * 3本目は2本目に MAX_ATTEMPT_JUMP_KG を足す。失敗したらその日はそこで終わり（サクトレの安全寄りの基準。
+ * 一般的な手順では重さを下げて再挑戦することもある）、最後に挙がった重さを1RMとする。
+ * 上げ幅はベンチプレスを小さく、スクワット・デッドリフトを大きくする（扱う重さが大きく、2.5kgでは差が小さすぎるため）。
+ */
+export const MAX_TEST_SINGLE_PCT = 0.85;
+export const MAX_ATTEMPT_PCTS = [0.9, 1] as const;
+export const MAX_ATTEMPT_JUMP_KG: Record<LiftId, number> = { bench: 2.5, squat: 5, deadlift: 5 };
+
+export type MaxTestPlan = {
+  warmups: WarmupSet[];
+  /** アップの最後に1回だけ挙げる重さ。 */
+  single: number;
+  /** 1本目・2本目・3本目の重さ。 */
+  attempts: number[];
+};
+
+/** 推定1RM（kg）と種目から、測定の日の重さの並びを出す。重さはプレートで組める重さに切り下げる。 */
+export const maxTestPlan = (estimated1RM: number, lift: LiftId): MaxTestPlan => {
+  const warmups = warmupSets(estimated1RM);
+  const single = toPlate(estimated1RM * MAX_TEST_SINGLE_PCT);
+  const base = MAX_ATTEMPT_PCTS.map((pct) => toPlate(estimated1RM * pct));
+  return { warmups, single, attempts: [...base, base[base.length - 1] + MAX_ATTEMPT_JUMP_KG[lift]] };
+};
+
 /** Target weight for one lift, rounded to 0.1kg as the tool has always done. */
 export const targetWeight = (bodyWeight: number, ratio: number) =>
   Math.round(bodyWeight * ratio * 10) / 10;

@@ -73,7 +73,7 @@
 **食事・栄養・サプリの話は書かない。** 食事は姉妹サイトのサクメシ、サプリはサクサプの領域（2026-11-22 決定。下の「見送り」に移した4件を参照）。サクトレはトレーニングのやり方・重さ・器具に絞る。
 
 - [ ] 筋トレの記録のつけ方（何を残せば伸びが分かるか）— **2026-12-07 後回し：`/column/effect-timeline` の「変化を見逃さないための記録の取り方」がすでに重さ・回数・写真・メジャーを扱っていて重なりが大きい。書くなら「記録を1RMに直して伸びを見る」に角度を絞るか、effect-timeline の節を厚くする。** 狙うクエリ `筋トレ 記録 つけ方`・`筋トレ 記録 何を書く`。Bing で一番人が来ている `/rm-calculator` の隣の話題で、記録した「◯kg×◯回」を1RMに直して伸びを見る使い方を案内できる。`/column/effect-timeline` の「変化を見逃さないための記録の取り方」と `/column/big3-progress`（記録を残す）と食い違わせない。数字は `strengthStandards.ts`（`estimate1RM`・`WEIGHT_STEP_KG`・`SET_RESERVE_REPS`）だけ。アプリ比較はしない（2026-12-04 追加）
-- [ ] 1RM（マックス）の測り方（ベンチ・スクワット・デッドの測定手順）— 狙うクエリ `ベンチプレス マックス 測り方`・`1RM 測定 やり方`。既存に専用ページが無く（women-big3 に1行あるだけ）、Bing で一番人が来ている `/rm-calculator`（回数から推定）の隣の「実際に測る」話。アップは `/column/warmup-sets`（`warmupSets`・`WARMUP_STEPS`）、安全は `/column/power-rack` と食い違わせない。**`/column/sets-and-reps` に「1RMをわざわざ測る必要はない／1回だけの最大挑戦はケガをしやすい」とあるので、測定を勧める記事にはせず「それでも測るなら」の安全手順として書く**。数字は `strengthStandards.ts`（`estimate1RM`・`WEIGHT_STEP_KG`・`LEVEL_STEP_MONTHS`）から。測る頻度や刻み幅でモジュールに無い数字が要るなら、足してから使う（2026-12-09 追加）
+- [ ] ピラミッド法の重さの決め方（12→10→8回のように回数を減らして重さを上げる組み方）— 狙うクエリ `ピラミッド法 重量 設定`・`ピラミッドセット やり方`。サイト内に「ピラミッド」「ドロップセット」を扱うページが無い隙間。各セットの重さは1RMから `weightForReps`（＋`SET_RESERVE_REPS`）と `toPlate` で出す。全セット同じ重さで組む `/column/sets-and-reps`（5×5・3×10）と `/column/big3-10reps`（10回の限界）と食い違わせない。回数の区切りは `GOAL_ZONES`（2026-12-11 追加）
 
 ## 見送り（理由つき）
 
@@ -143,3 +143,4 @@
 - [x] ダンベルカールは何kg？（体重別・レベル別）→ `/column/dumbbell-curl`（2026-12-04公開。重さは `dumbbellStandards.ts` の `curl` からそのまま出し、カールの種類ごとの重さはモジュールに数字が無いので「表と同じくらい／表より軽め」とだけ書いた。title は「ダンベルカール」に絞り、腕を太くする話は arm-training に任せた。筆者の話は arm-training の筆者欄の事実（腕が育ったのはベンチが伸びた時期）の範囲）
 - [x] バーベルに何kgのプレートを付ける？（片側の計算と早見表）→ `/column/plate-math`（2026-12-07公開。ネタ帳の補充で足した候補。一般的なプレートの重さ `PLATE_SIZES` と片側の組み合わせを出す `platesPerSide()` を `strengthStandards.ts` に置き、バーの重さは `BAR_KG`、上げ幅は `WEIGHT_STEP_KG` から読んだ。付け方の手順は power-rack に任せた）
 - [x] BIG3で10回できる重さの目安（体重別・レベル別）→ `/column/big3-10reps`（2026-12-09公開。ネタ帳の指定どおり title は「10回」を軸にして「平均」を入れず、1RMの目安（`rowsFor`）から `weightForReps(…, 10)` を `toPlate` で切り下げて男女×3種目の表にした。「◯kgを10回」→推定1RM→体重70kgのレベルの逆引き表つき。3×10で組む重さ（`schemeWeight`＝12回で限界）との違いを分けて書き、sets-and-reps・bench-press-average から内部リンク）
+- [x] 1RM（マックス）の測り方 → `/column/max-test`（2026-12-11公開。上の「記録のつけ方」は12/07の後回しのまま飛ばした。既存3記事（sets-and-reps・women-big3・power-rack）の「1RMは測る必要はない」に合わせ、「それでも測るなら」の手順として書いた。推定1RM（`estimate1RM`）を本番にした `warmupSets` → 85%×1回 → 3本の挑戦（90% → 推定1RM → ＋2.5kg、スクワット・デッドは＋5kg）を `strengthStandards.ts` の `maxTestPlan` に置いた。失敗したらその日の挑戦は終わりにするのはサクトレの安全寄りの基準）

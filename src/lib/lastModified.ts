@@ -60,14 +60,14 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/over40": "2026-08-02",
   "/column/personal-gym-cost": "2026-07-18",
   "/column/plateau": "2026-11-30",
-  "/column/power-rack": "2026-12-07",
+  "/column/power-rack": "2026-12-11",
   "/column/protein": "2026-11-08",
   "/column/protein-guide": "2026-11-08",
   "/column/pullup-progression": "2026-12-07",
   "/column/pushup-pullup-average": "2026-12-07",
   "/column/rest": "2026-12-02",
   "/column/sauna-bath": "2026-10-26",
-  "/column/sets-and-reps": "2026-12-09",
+  "/column/sets-and-reps": "2026-12-11",
   "/column/shoulder-training": "2026-10-29",
   "/column/sleep": "2026-11-03",
   "/column/split-routine": "2026-10-25",
@@ -77,7 +77,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/stretch": "2026-09-18",
   "/column/training-order": "2026-12-07",
   "/column/women-40s-training": "2026-09-22",
-  "/column/women-big3": "2026-11-02",
+  "/column/women-big3": "2026-12-11",
   "/column/women-muscle-slim": "2026-09-22",
   "/column/women-training-timing": "2026-08-02",
   "/column/warmup-sets": "2026-12-07",
@@ -88,6 +88,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/dumbbell-curl": "2026-12-04",
   "/column/plate-math": "2026-12-07",
   "/column/big3-10reps": "2026-12-09",
+  "/column/max-test": "2026-12-11",
 };
 
 /**

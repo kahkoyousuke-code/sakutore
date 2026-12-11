@@ -260,6 +260,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "10回で限界が来る重さは1RMの約75%。BIG3を10回できる重さを体重別・レベル別・男女別に。「60kgを10回」がどのレベルかの逆引きつき。",
       },
       {
+        href: "/column/max-test",
+        title: "ベンチプレスのMAX（1RM）の測り方｜アップから3本の挑戦まで、何kgで何回やるかの早見表",
+        description:
+          "1RMは「◯kgを5回」から推定できるので必ず測る必要はない。それでも測るときの、推定1RMから決めるアップセット・1回だけのセット・3回の挑戦の重さと安全の注意。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:
