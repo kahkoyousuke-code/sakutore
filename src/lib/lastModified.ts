@@ -60,7 +60,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/over40": "2026-08-02",
   "/column/personal-gym-cost": "2026-07-18",
   "/column/plateau": "2026-11-30",
-  "/column/power-rack": "2026-12-07",
+  "/column/power-rack": "2026-12-11",
   "/column/protein": "2026-11-08",
   "/column/protein-guide": "2026-11-08",
   "/column/pullup-progression": "2026-12-07",

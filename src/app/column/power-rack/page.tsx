@@ -188,7 +188,11 @@ export default function PowerRackPage() {
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量の決め方
                 </Link>
-                にあります。
+                にあります。それでも1RMを測るときの手順は「
+                <Link href="/column/max-test" className="text-orange-600 font-bold underline">
+                  ベンチプレスのMAX（1RM）の測り方
+                </Link>
+                」にまとめました。
               </p>
             </section>
 

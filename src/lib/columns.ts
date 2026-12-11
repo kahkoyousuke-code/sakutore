@@ -261,7 +261,7 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
       },
       {
         href: "/column/max-test",
-        title: "ベンチプレスのMAX（1RM）の測り方｜アップから3回の挑戦まで、何kgで何回やるかの早見表",
+        title: "ベンチプレスのMAX（1RM）の測り方｜アップから3本の挑戦まで、何kgで何回やるかの早見表",
         description:
           "1RMは「◯kgを5回」から推定できるので必ず測る必要はない。それでも測るときの、推定1RMから決めるアップセット・1回だけのセット・3回の挑戦の重さと安全の注意。",
       },
