@@ -191,7 +191,7 @@ export default function WomenBig3Page() {
                   ▸ <span className="font-bold">スクワットは、バーだけでは初心者の目安に届かない</span>：初心者の目安は体重×{formatRatio(ratioAt(womenSquatRows, "初心者"))}。まずは自分の体重で深くしゃがめるようになってから重さを足します。初心者の目安は筋トレ歴{LEVEL_EXPERIENCE["初心者"]}の人の数字なので、最初の数ヶ月は届かなくて普通です
                 </li>
                 <li>
-                  ▸ <span className="font-bold">1RMを測る必要はない</span>：「◯kgを◯回」の記録があれば換算できます。限界の1回に挑戦するとフォームが崩れやすく、けがのリスクが高くなります。換算には10回以内の記録を使ってください
+                  ▸ <span className="font-bold">1RMを測る必要はない</span>：「◯kgを◯回」の記録があれば換算できます。限界の1回に挑戦するとフォームが崩れやすく、けがのリスクが高くなります。換算には10回以内の記録を使ってください。それでも測るなら、「<Link href="/column/max-test" className="text-orange-600 font-bold underline">MAX（1RM）の測り方</Link>」の手順で行ってください
                 </li>
                 <li>
                   ▸ <span className="font-bold">デッドリフトは背中を丸めないことが最優先</span>：重さを足すのは、軽い重さで背中をまっすぐ保てるようになってから。フォームは

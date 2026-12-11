@@ -74,6 +74,7 @@
 
 - [ ] 筋トレの記録のつけ方（何を残せば伸びが分かるか）— **2026-12-07 後回し：`/column/effect-timeline` の「変化を見逃さないための記録の取り方」がすでに重さ・回数・写真・メジャーを扱っていて重なりが大きい。書くなら「記録を1RMに直して伸びを見る」に角度を絞るか、effect-timeline の節を厚くする。** 狙うクエリ `筋トレ 記録 つけ方`・`筋トレ 記録 何を書く`。Bing で一番人が来ている `/rm-calculator` の隣の話題で、記録した「◯kg×◯回」を1RMに直して伸びを見る使い方を案内できる。`/column/effect-timeline` の「変化を見逃さないための記録の取り方」と `/column/big3-progress`（記録を残す）と食い違わせない。数字は `strengthStandards.ts`（`estimate1RM`・`WEIGHT_STEP_KG`・`SET_RESERVE_REPS`）だけ。アプリ比較はしない（2026-12-04 追加）
 - [ ] 1RM（マックス）の測り方（ベンチ・スクワット・デッドの測定手順）— 狙うクエリ `ベンチプレス マックス 測り方`・`1RM 測定 やり方`。既存に専用ページが無く（women-big3 に1行あるだけ）、Bing で一番人が来ている `/rm-calculator`（回数から推定）の隣の「実際に測る」話。アップは `/column/warmup-sets`（`warmupSets`・`WARMUP_STEPS`）、安全は `/column/power-rack` と食い違わせない。**`/column/sets-and-reps` に「1RMをわざわざ測る必要はない／1回だけの最大挑戦はケガをしやすい」とあるので、測定を勧める記事にはせず「それでも測るなら」の安全手順として書く**。数字は `strengthStandards.ts`（`estimate1RM`・`WEIGHT_STEP_KG`・`LEVEL_STEP_MONTHS`）から。測る頻度や刻み幅でモジュールに無い数字が要るなら、足してから使う（2026-12-09 追加）
+- [ ] ピラミッド法の重さの決め方（12→10→8回のように回数を減らして重さを上げる組み方）— 狙うクエリ `ピラミッド法 重量 設定`・`ピラミッドセット やり方`。サイト内に「ピラミッド」「ドロップセット」を扱うページが無い隙間。各セットの重さは1RMから `weightForReps`（＋`SET_RESERVE_REPS`）と `toPlate` で出す。全セット同じ重さで組む `/column/sets-and-reps`（5×5・3×10）と `/column/big3-10reps`（10回の限界）と食い違わせない。回数の区切りは `GOAL_ZONES`（2026-12-11 追加）
 
 ## 見送り（理由つき）
 
