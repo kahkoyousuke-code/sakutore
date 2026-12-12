@@ -138,7 +138,7 @@ Next.js 14 App Router / TypeScript / React 18 / Tailwind CSS 3.4 / Anthropic SDK
 
 ## 収益導線（値はハードコードされている）
 
-- Amazonアソシエイトタグ: `kahko5458-22`
+- Amazonアソシエイトタグ: `sakutore-22`（サクトレ専用のトラッキングID。2026-12-12 に `kahko5458-22` から切り替え。`kahko5458-22` はアカウントの既定IDで他の媒体と共用のため、サクトレの成果を切り分けられなかった。レポートは「トラッキングID別」で `sakutore-22` を見る）
 - RIZAP A8: `https://px.a8.net/svt/ejp?a8mat=2NIA6D+5B45YQ+3D3Q+62MDE`
 - AdSense: `ca-pub-2851344861391489`（`public/ads.txt`）
 - GA4: `G-WC8YJD4GF3`（`NEXT_PUBLIC_GA_ID`）

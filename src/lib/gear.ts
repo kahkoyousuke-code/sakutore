@@ -4,7 +4,7 @@
  * 商品の差し替え・コメントの修正はここだけで行うこと。
  */
 
-export const AFFILIATE_TAG = "kahko5458-22";
+export const AFFILIATE_TAG = "sakutore-22";
 
 export function amazonUrl(asin: string) {
   return `https://www.amazon.co.jp/dp/${asin}/?tag=${AFFILIATE_TAG}`;
