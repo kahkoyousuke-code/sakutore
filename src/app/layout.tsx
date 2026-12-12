@@ -101,12 +101,13 @@ export default function RootLayout({
         />
         <meta name="theme-color" content="#f97316" />
         <meta name="mobile-web-app-capable" content="yes" />
+      </head>
+      <body className={`${notoSansJP.className} antialiased`}>
+        {/* JSON-LD lives in <body>: adsbygoogle.js injects scripts into <head> before hydration, which breaks head hydration matching */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-      </head>
-      <body className={`${notoSansJP.className} antialiased`}>
         <GoogleAnalytics />
         <ServiceWorkerRegistration />
         <header className="py-4 px-4">
