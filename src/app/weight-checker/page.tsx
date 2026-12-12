@@ -6,7 +6,9 @@ import Big3LevelCheck from "@/components/Big3LevelCheck";
 import ShareButtons from "@/components/ShareButtons";
 import WeightCheckerGuide from "@/components/guides/WeightCheckerGuide";
 import WeightCheckerTables from "@/components/WeightCheckerTables";
+import GearPick from "@/components/GearPick";
 import {
+  BELT_START_RATIO,
   LEVEL_EXPERIENCE,
   LEVEL_STEP_PERIOD,
   LIFTS,
@@ -326,6 +328,12 @@ export default function WeightCheckerPage() {
         </div>
 
         <WeightCheckerTables />
+
+        <GearPick
+          placement="weight-checker-belt"
+          lead={`スクワット・デッドリフトが体重の${formatRatio(BELT_START_RATIO)}倍に近づくと、脚より先に腰と体幹が音を上げやすくなります。筆者のベルトはALLOUTで、1本目はナイロン、高重量を扱うようになったら革に替えるのが順番です。`}
+          productIds={["alloutNylonBelt", "alloutLeatherBelt"]}
+        />
 
         <WeightCheckerGuide />
 

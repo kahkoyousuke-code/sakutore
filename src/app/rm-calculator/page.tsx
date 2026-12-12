@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import GearPick from "@/components/GearPick";
 import ShareButtons from "@/components/ShareButtons";
 import RmCalculatorGuide from "@/components/guides/RmCalculatorGuide";
 import RmConversionTables from "@/components/RmConversionTables";
@@ -216,6 +217,12 @@ export default function RMCalculatorPage() {
             ))}
           </div>
         </div>
+
+        <GearPick
+          placement="rm-calculator-gear"
+          lead="1〜5RMの重さを扱う日は、ベンチプレスは手首、スクワット・デッドリフトは腰と体幹が先に音を上げやすくなります。筆者はリストラップとベルトをALLOUTで揃えています。"
+          productIds={["alloutWristWrap", "alloutNylonBelt"]}
+        />
 
         <RmCalculatorGuide />
 
