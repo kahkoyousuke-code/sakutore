@@ -267,7 +267,7 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
       },
       {
         href: "/column/pyramid-sets",
-        title: "ピラミッド法の重さの決め方｜ベンチプレス12→10→8回の重量を1RMから出す早見表",
+        title: "ピラミッド法（ピラミッドセット）の重量設定｜12→10→8回の重さを1RMから出す早見表",
         description:
           "1セットごとに回数を減らして重さを上げるピラミッド法。12→10→8回の重さを1RMから出す早見表と、3×10との違い、逆ピラミッド、重さを上げるタイミング。",
       },
