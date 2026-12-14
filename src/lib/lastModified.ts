@@ -67,7 +67,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/pushup-pullup-average": "2026-12-07",
   "/column/rest": "2026-12-02",
   "/column/sauna-bath": "2026-10-26",
-  "/column/sets-and-reps": "2026-12-11",
+  "/column/sets-and-reps": "2026-12-14",
   "/column/shoulder-training": "2026-10-29",
   "/column/sleep": "2026-11-03",
   "/column/split-routine": "2026-10-25",
@@ -87,8 +87,9 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/rest-interval": "2026-12-07",
   "/column/dumbbell-curl": "2026-12-04",
   "/column/plate-math": "2026-12-07",
-  "/column/big3-10reps": "2026-12-09",
+  "/column/big3-10reps": "2026-12-14",
   "/column/max-test": "2026-12-11",
+  "/column/pyramid-sets": "2026-12-14",
 };
 
 /**
