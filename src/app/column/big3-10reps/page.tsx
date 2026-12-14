@@ -292,7 +292,11 @@ export default function Big3TenRepsPage() {
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量はどう決める？
                 </Link>
-                」にまとめています。
+                」にまとめています。1セットごとに回数を減らして重さを上げる組み方は「
+                <Link href="/column/pyramid-sets" className="text-orange-600 font-bold underline">
+                  ピラミッド法の重さの決め方
+                </Link>
+                」にあります。
               </p>
             </section>
 

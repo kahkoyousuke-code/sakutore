@@ -263,7 +263,13 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
         href: "/column/max-test",
         title: "ベンチプレスのMAX（1RM）の測り方｜アップから3本の挑戦まで、何kgで何回やるかの早見表",
         description:
-          "1RMは「◯kgを5回」から推定できるので必ず測る必要はない。それでも測るときの、推定1RMから決めるアップセット・1回だけのセット・3回の挑戦の重さと安全の注意。",
+          "1RMは「◯kgを5回」から推定できるので必ず測る必要はない。それでも測るときの、推定1RMから決めるアップセット・1回だけのセット・3本の挑戦の重さと安全の注意。",
+      },
+      {
+        href: "/column/pyramid-sets",
+        title: "ピラミッド法（ピラミッドセット）の重量設定｜12→10→8回の重さを1RMから出す早見表",
+        description:
+          "1セットごとに回数を減らして重さを上げるピラミッド法。12→10→8回の重さを1RMから出す早見表と、3×10との違い、逆ピラミッド、重さを上げるタイミング。",
       },
       {
         href: "/column/sauna-bath",

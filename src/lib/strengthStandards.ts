@@ -305,6 +305,20 @@ export const repsWeightToReach = (oneRM: number, reps: number) =>
 export const schemeWeight = (oneRM: number, reps: number) =>
   weightForReps(oneRM, reps + SET_RESERVE_REPS);
 
+/**
+ * ピラミッド法（/column/pyramid-sets）の回数。1セットごとに回数を減らし、そのぶん重さを上げる。
+ * 3つとも GOAL_ZONES の「筋肉を大きくする」帯（6〜12回）に入る。
+ * 4段目（6回など）を足すと、軽い1RMでは2.5kg刻みのため同じ重さが続くので、3段にしてある。
+ */
+export const PYRAMID_REPS = [12, 10, 8] as const;
+
+/**
+ * ピラミッド法の各セットの重さ。重さの決め方は SET_SCHEMES と同じ「回数＋SET_RESERVE_REPS回で限界が来る重さ」
+ * （schemeWeight）を、プレートで組める重さに切り下げる。並びは軽い順（PYRAMID_REPS の順）。
+ */
+export const pyramidWeights = (oneRM: number) =>
+  PYRAMID_REPS.map((reps) => ({ reps, kg: toPlate(schemeWeight(oneRM, reps)) }));
+
 /** オリンピックバー（ジムの長いバーベル）の重さ（kg）。 */
 export const BAR_KG = 20;
 
