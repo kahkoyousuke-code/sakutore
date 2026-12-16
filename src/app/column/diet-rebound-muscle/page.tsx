@@ -226,7 +226,11 @@ export default function DietReboundMusclePage() {
                 <Link href="/column/protein-guide" className="text-orange-500 font-bold hover:text-orange-600 underline">
                   プロテインの選び方ガイド
                 </Link>
-                の早見表を使ってください。
+                の早見表を使ってください。減量中にBIG3の重さが落ちてきたときに、筋肉が落ちたのかを体重比で確かめる方法は「
+                <Link href="/column/diet-big3" className="text-orange-500 font-bold hover:text-orange-600 underline">
+                  減量中にベンチプレスの重量が落ちるのは普通？
+                </Link>
+                」にあります。
               </p>
             </section>
 

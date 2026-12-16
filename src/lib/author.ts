@@ -1,4 +1,10 @@
 /**
+ * 筆者の減量の記録（kg）。90kg超から78kgまで、約1年かけて落とした（diet-rebound-muscle・metabolism・effect-timeline と同じ事実）。
+ * 本文に文章で書かれている箇所もあるので、値を変えるときは `grep -rn "78kg" src` で探して合わせて直す。
+ */
+export const AUTHOR_WEIGHT_LOSS = { from: 90, to: 78 } as const;
+
+/**
  * 運営者（著者）情報の単一ソース。
  * E-E-A-T（経験・専門性・権威性・信頼性）を全ページで一貫して示すため、
  * 著者ボックス・about・gear など複数箇所でここを参照する。
@@ -12,7 +18,11 @@ export const AUTHOR = {
   noteUrl: "https://note.com/kahko",
   height: "173cm",
   // 実体験ベースの実績。具体的な数字ほど信頼性が高い。
-  credentials: ["筋トレ歴15年", "フィジーク大会入賞", "90kg→78kg（−12kg）"],
+  credentials: [
+    "筋トレ歴15年",
+    "フィジーク大会入賞",
+    `${AUTHOR_WEIGHT_LOSS.from}kg→${AUTHOR_WEIGHT_LOSS.to}kg（−${AUTHOR_WEIGHT_LOSS.from - AUTHOR_WEIGHT_LOSS.to}kg）`,
+  ],
   bioShort:
     "20代で体重90kg超の運動不足から一念発起。試行錯誤の末に大会入賞レベルまで体を変えた実体験をもとに発信しています。",
   aboutPath: "/about",
