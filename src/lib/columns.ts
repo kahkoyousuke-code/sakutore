@@ -272,6 +272,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "1セットごとに回数を減らして重さを上げるピラミッド法。12→10→8回の重さを1RMから出す早見表と、3×10との違い、逆ピラミッド、重さを上げるタイミング。",
       },
       {
+        href: "/column/diet-big3",
+        title: "減量中にベンチプレスの重量が落ちるのは普通？体重が減ったときのBIG3を体重比で見る早見表",
+        description:
+          "減量中はBIG3が伸びにくく、少し落ちるのも普通。同じ重さのまま体重が減ると体重比はどれだけ上がるか、同じレベルを保つには何kgあればいいかの早見表。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:

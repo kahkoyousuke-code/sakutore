@@ -144,6 +144,8 @@ const config = {
     { kw: "腕を太く", path: "/column/arm-training" },
     { kw: "二頭", path: "/column/arm-training" },
     { kw: "三頭", path: "/column/arm-training" },
+    { kw: "減量中", path: "/column/diet-big3" },
+    { kw: "減量 筋力", path: "/column/diet-big3" },
     { kw: "ピラミッド", path: "/column/pyramid-sets" },
     { kw: "マックス", path: "/column/max-test" },
     { kw: "MAX測定", path: "/column/max-test" },
