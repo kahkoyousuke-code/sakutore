@@ -278,6 +278,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "減量中はBIG3が伸びにくく、少し落ちるのも普通。同じ重さのまま体重が減ると体重比はどれだけ上がるか、同じレベルを保つには何kgあればいいかの早見表。",
       },
       {
+        href: "/column/big3-frequency",
+        title: "BIG3は週に何回やる？ベンチプレス・スクワット・デッドリフトの頻度と週の組み方",
+        description:
+          "ベンチプレスとスクワットは週2回、デッドリフトは週1回。回復の日数から決める理由と、週2回・3回・4回それぞれでBIG3をどの曜日に入れるかのカレンダー。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:

@@ -99,7 +99,11 @@ export default function FrequencyPage() {
                 <Link href="/column/split-routine" className="text-orange-600 font-bold underline">
                   分割法の早見表
                 </Link>
-                にまとめています。
+                にまとめています。ベンチプレス・スクワット・デッドリフトをそれぞれ週何回、どの曜日に入れるかは「
+                <Link href="/column/big3-frequency" className="text-orange-600 font-bold underline">
+                  BIG3は週に何回やる？
+                </Link>
+                」にあります。
               </p>
 
               <h3 className="font-bold text-gray-800 mt-4 mb-2">

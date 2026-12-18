@@ -7,6 +7,7 @@ import GearPick from "@/components/GearPick";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import LiftLevelScale from "@/components/diagrams/LiftLevelScale";
 import {
+  BIG3_WEEKLY,
   BELT_START_RATIO,
   LEVEL_EXPERIENCE,
   LEVEL_STEP_PERIOD,
@@ -553,7 +554,7 @@ export default function DeadliftAveragePage() {
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">3</span>
                   <p>
-                    <span className="font-bold">頻度は週1回で十分。</span>全身を使うぶん回復に時間がかかります。週2回入れるなら、片方は軽い日にしてください。
+                    <span className="font-bold">頻度は週{BIG3_WEEKLY.deadlift}回で十分。</span>全身を使うぶん回復に時間がかかります。週2回入れるなら、片方は軽い日にしてください。スクワットとの曜日の組み合わせ方は「<Link href="/column/big3-frequency" className="text-orange-600 font-bold underline">BIG3は週に何回やる？</Link>」にまとめました。
                     <Link href="/column/split-routine" className="text-orange-600 font-bold underline">
                       分割法の早見表
                     </Link>

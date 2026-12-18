@@ -159,6 +159,14 @@ export const rowsFor = (gender: Gender, lift: LiftId): Row[] =>
   ROWS[gender][lift];
 
 /**
+ * BIG3を週に何回やるかの、サクトレの基準（/column/big3-frequency）。
+ * 胸・背中・脚は中2〜3日あける（recoveryStandards の large）ので、1種目の上限は週2回。
+ * デッドリフトは背中と脚の両方を使い、スクワットの日・背中の日と重なるので週1回。
+ * bench-press-average・squat-average・deadlift-average の「頻度」の項目もここを読む。
+ */
+export const BIG3_WEEKLY: Record<LiftId, number> = { bench: 2, squat: 2, deadlift: 1 };
+
+/**
  * Levels available for a gender, in order.
  * Bench is the reference lift; all three share the same level set.
  */

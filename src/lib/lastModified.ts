@@ -39,7 +39,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/big3-balance": "2026-11-02",
   "/column/big3-total": "2026-11-02",
   "/column/chest-home": "2026-11-27",
-  "/column/deadlift-average": "2026-11-03",
+  "/column/deadlift-average": "2026-12-18",
   "/column/deadlift-grip": "2026-10-12",
   "/column/deadlift-weight-level": "2026-11-19",
   "/column/diet-rebound-muscle": "2026-12-16",
@@ -47,7 +47,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/dumbbell-weight": "2026-12-07",
   "/column/effect-timeline": "2026-10-25",
   "/column/everyday-training": "2026-10-26",
-  "/column/frequency": "2026-09-22",
+  "/column/frequency": "2026-12-18",
   "/column/gym-beginner": "2026-11-23",
   "/column/hip-training": "2026-11-16",
   "/column/home-back": "2026-11-05",
@@ -91,6 +91,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/max-test": "2026-12-11",
   "/column/pyramid-sets": "2026-12-14",
   "/column/diet-big3": "2026-12-16",
+  "/column/big3-frequency": "2026-12-18",
 };
 
 /**
