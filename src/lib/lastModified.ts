@@ -71,7 +71,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/shoulder-training": "2026-10-29",
   "/column/sleep": "2026-11-03",
   "/column/split-routine": "2026-10-25",
-  "/column/squat-average": "2026-12-07",
+  "/column/squat-average": "2026-12-18",
   "/column/squat-weight-level": "2026-10-22",
   "/column/strength-standards": "2026-11-30",
   "/column/stretch": "2026-09-18",

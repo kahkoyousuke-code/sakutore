@@ -57,12 +57,12 @@ const PLANS: Plan[] = [
   },
   {
     freq: "週4回",
-    split: "上下2分割",
+    split: "上下2分割（背中は下の日）",
     days: [
-      { day: "月", label: "下A", group: "下", lifts: [{ id: "squat" }] },
-      { day: "火", label: "上", group: "上", lifts: [{ id: "bench" }] },
-      { day: "木", label: "下B", group: "下", lifts: [{ id: "deadlift" }, { id: "squat", light: true }] },
-      { day: "金", label: "上", group: "上", lifts: [{ id: "bench" }] },
+      { day: "月", label: "下A", group: "脚・背中", lifts: [{ id: "squat" }] },
+      { day: "火", label: "上", group: "胸・肩・腕", lifts: [{ id: "bench" }] },
+      { day: "木", label: "下B", group: "脚・背中", lifts: [{ id: "deadlift" }, { id: "squat", light: true }] },
+      { day: "金", label: "上", group: "胸・肩・腕", lifts: [{ id: "bench" }] },
     ],
   },
 ];
@@ -97,11 +97,11 @@ export default function Big3FrequencyPage() {
           <div className="column-body space-y-8 text-base text-gray-700">
             <section>
               <p>
-                結論から書くと、サクトレの目安は
+                結論から書くと、サクトレでは
                 <span className="font-bold">
                   {LIFTS.map((l) => `${LIFT_NAME[l.id]}は週${BIG3_WEEKLY[l.id]}回`).join("、")}
                 </span>
-                です。胸・背中・脚のような大きい筋肉は、回復に{large.hours}かかるので、同じ種目は{large.interval}あけます。そうすると1週間に入れられるのは2回まで。デッドリフトは背中と脚の両方を使うので、さらに1回減らします。
+                を目安にしています。胸・背中・脚のような大きい筋肉は、回復に{large.hours}かかるのが目安なので、同じ部位を使う種目は{large.interval}あけます。そうすると、しっかり重さを扱えるのは1種目につき週2回までです。スクワットを週2回やると、脚を休める日で1週間が埋まります。デッドリフトは背中と脚の両方を使うため、別の日に足す余裕はありません。そこで2回目のスクワットの日に入れて、週1回にします。
               </p>
               <p className="mt-2">
                 筋トレ全体の頻度は「
@@ -127,23 +127,23 @@ export default function Big3FrequencyPage() {
                     <tr>
                       <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{LIFT_NAME.bench}</td>
                       <td className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap">週{BIG3_WEEKLY.bench}回</td>
-                      <td className="border border-gray-200 px-2 py-2 text-gray-700">伸びが遅い種目なので、週1回では間があきすぎる。胸の回復（{large.interval}）に合わせて週2回</td>
+                      <td className="border border-gray-200 px-2 py-2 text-gray-700">扱う重さが小さく、伸びもゆっくり。週1回にまとめるより、胸の回復（{large.interval}）に合わせて週2回に分けるのがサクトレの目安</td>
                     </tr>
                     <tr>
                       <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{LIFT_NAME.squat}</td>
                       <td className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap">週{BIG3_WEEKLY.squat}回</td>
-                      <td className="border border-gray-200 px-2 py-2 text-gray-700">脚の回復に合わせて週2回。デッドリフトと同じ日は、スクワットを軽めにする</td>
+                      <td className="border border-gray-200 px-2 py-2 text-gray-700">週2回のうち1回は重い日、もう1回（デッドリフトと同じ日）は軽い日にする</td>
                     </tr>
                     <tr>
                       <td className="border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap">{LIFT_NAME.deadlift}</td>
                       <td className="border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap">週{BIG3_WEEKLY.deadlift}回</td>
-                      <td className="border border-gray-200 px-2 py-2 text-gray-700">背中と脚の両方を使う。スクワットの日とも背中の日とも重なるので、週1回で十分</td>
+                      <td className="border border-gray-200 px-2 py-2 text-gray-700">背中と脚の両方を使う。スクワットとも背中の種目とも使う部位が重なるので、週1回で十分</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
               <p className="mt-3">
-                ポイントは、<span className="font-bold">デッドリフトを別の日に入れない</span>ことです。スクワットを週2回やっている人が、空いている日にデッドリフトを足すと、脚を休める日が足りなくなります。デッドリフトは2回目のスクワットの日に入れて、その日のスクワットは軽めにします。
+                ポイントは、<span className="font-bold">デッドリフトを別の日に入れない</span>ことです。スクワットを週2回やっている人が、空いている日にデッドリフトを足すと、脚を休める日が足りなくなります。デッドリフトは2回目のスクワットの日に一緒に行い、その日のスクワットは軽めにします。
               </p>
               <p className="mt-2 text-xs text-gray-500">
                 ※ 回復の日数は「
@@ -160,13 +160,13 @@ export default function Big3FrequencyPage() {
                 3つの組み方は、どれも{LIFTS.map((l) => `${LIFT_NAME[l.id]}が週${BIG3_WEEKLY[l.id]}回`).join("・")}になるようにしてあります。
               </p>
               <DiagramFigure
-                title="BIG3を入れる曜日の例"
+                title="BIG3を入れる日の並び"
                 label={PLANS.map(
                   (p) => `${p.freq}（${p.split}）：${p.days.map((d) => `${d.day}曜は${dayText(d)}`).join("、")}`,
                 ).join("。")}
-                caption="※ 曜日は例です。同じ部位の間が中2日以上あいていれば、曜日はずらしてかまいません。"
+                caption={`※ 曜日は例です。胸・背中・脚は${large.interval}、肩・腕は${small.interval}あいていれば、曜日はずらしてかまいません。`}
               >
-                <SplitWeekCalendar schedules={PLANS.map(toSchedule)} />
+                <SplitWeekCalendar schedules={PLANS.map(toSchedule)} excludeFromRest={["肩・腕"]} />
               </DiagramFigure>
               {PLANS.map((p) => (
                 <div key={p.freq} className="mt-4">
@@ -186,7 +186,13 @@ export default function Big3FrequencyPage() {
                 </div>
               ))}
               <p className="mt-4">
-                週3回の水曜は肩・腕の日です。肩・腕は小さい筋肉で、次に同じ部位をやるまでの目安は{small.interval}なので、月曜のベンチプレスで使った肩や腕の裏側とも重なりすぎません。
+                週3回の水曜は肩・腕の日です。肩と腕は小さい筋肉なので、次に同じ部位を鍛えるまでの間隔は{small.interval}が目安です。月曜と金曜のベンチプレスでも肩や二の腕の裏側を使いますが、水曜とはどちらも中1日あくので重なりすぎません。金曜のベンチプレスに響かないよう、水曜は追い込みすぎないでください。
+              </p>
+              <p className="mt-2">
+                全身法を月・水・金に行う場合、毎回BIG3を入れると、ベンチプレスとスクワットが週3回になり、間が中1日しかあきません。そこで真ん中の水曜だけBIG3を入れない日にしたのが、上の週3回の組み方です。
+              </p>
+              <p className="mt-2">
+                週4回の組み方では、ロウやラットプルダウンなどの背中の種目を下の日（月・木）に入れ、上の日（火・金）は胸・肩・腕にします。デッドリフトで背中を使った木曜の翌日に、続けて背中を鍛えないようにするためです。上の日と下の日は、どちらから始めてもかまいません。
               </p>
               <p className="mt-2">
                 どの日も、BIG3のあとに補助種目を足して、1回のトレーニングを組みます。何を足すかは「
@@ -197,21 +203,21 @@ export default function Big3FrequencyPage() {
                 <Link href="/column/training-order" className="text-orange-600 font-bold underline">
                   筋トレの順番
                 </Link>
-                」を見てください。
+                」を参考にしてください。
               </p>
             </section>
 
             <section>
               <h2 className="font-bold text-orange-500 text-lg mb-3">「軽めのスクワット」はどのくらい？</h2>
               <p>
-                デッドリフトと同じ日のスクワットは、いつもより重さを一段落とし、セット数も減らします。目的はフォームを保つことと、週2回の間隔を守ることで、限界まで追い込む日ではありません。
+                デッドリフトと同じ日のスクワットは、重い日より重さを落とし、セット数も半分ほどにします。この日の目的は、フォームを保つことと、週2回のペースを守ることです。限界まで追い込む日ではありません。
               </p>
               <p className="mt-2">
-                重さの決め方は「
+                重さの選び方は「
                 <Link href="/column/sets-and-reps" className="text-orange-600 font-bold underline">
                   5×5・3×10の重量の決め方
                 </Link>
-                」と同じで、決めた回数より余裕を残して終えます。デッドリフトを先にやって疲れが大きい日は、スクワットを省いてもかまいません。
+                」と同じです。予定の回数を終えた時点で、まだ余裕が残る重さにしてください。デッドリフトを先にやって疲れが大きい日は、スクワットを省いてもかまいません。
               </p>
             </section>
 
@@ -225,23 +231,23 @@ export default function Big3FrequencyPage() {
                 」で紹介している3分割（押す日・引く日・脚の日）では、ベンチプレスは押す日、デッドリフトは引く日、スクワットは脚の日に入るので、<span className="font-bold">3種目とも週1回</span>になります。
               </p>
               <p className="mt-2">
-                3分割は、BIG3以外の種目も含めて、部位ごとに種目をしっかり入れられるのが良いところです。一方で、BIG3の重さを伸ばすことを優先するなら、ベンチプレスとスクワットを週2回にできる上の組み方のほうが向いています。どちらを選ぶかは、重さを伸ばしたいのか、部位ごとに鍛えたいのかで決めてください。
+                3分割の良いところは、BIG3以外も含めて、部位ごとに種目をしっかり入れられることです。一方で、BIG3の重さを伸ばすことを優先するなら、ベンチプレスとスクワットを週2回にできる上の組み方のほうが向いています。どちらを選ぶかは、重さを伸ばしたいのか、部位ごとに鍛えたいのかで決めてください。
               </p>
             </section>
 
             <section className="bg-orange-50 border border-orange-100 rounded-xl p-4">
               <p className="font-bold text-orange-600 mb-2">
-                筆者（筋トレ歴15年・フィジーク大会入賞）の場合
+                筆者（筋トレ歴15年・フィジーク大会入賞）のBIG3から言えること
               </p>
               <p className="text-xs leading-relaxed">
-                私のBIG3の自己ベストは、ベンチプレス{AUTHOR_LIFTS.bench}kg・スクワット{AUTHOR_LIFTS.squat}kg・デッドリフト{AUTHOR_LIFTS.deadlift}kgです。スクワットとベンチプレスが同じ重さで、スクワットが明らかに軽いBIG3です（
+                私のBIG3の自己ベストは、ベンチプレス{AUTHOR_LIFTS.bench}kg・スクワット{AUTHOR_LIFTS.squat}kg・デッドリフト{AUTHOR_LIFTS.deadlift}kgです。スクワットとベンチプレスが同じ重さで、スクワットが明らかに軽いバランスです（「
                 <Link href="/column/big3-balance" className="text-orange-600 font-bold underline">
                   BIG3のバランス
                 </Link>
-                ）。理由の一つは、フィジーク志向で上半身を優先してきたことです。
+                」）。
                 <br />
                 <br />
-                頻度の話に置きかえると、優先した種目ほど、週の中で良い位置と回数をもらいます。脚を伸ばしたいなら、まずスクワットを週{BIG3_WEEKLY.squat}回にそろえるところからです。何を優先するかを決めることが、週の組み方を決めることになります。
+                伸ばしたい種目があるなら、まずその種目を、週の中で回数を確保できる日に置くことから始めてください。スクワットを伸ばしたいなら、まずスクワットを週{BIG3_WEEKLY.squat}回にそろえます。何を優先するかが決まれば、週の組み方も決まります。
               </p>
             </section>
 
@@ -249,15 +255,19 @@ export default function Big3FrequencyPage() {
               <h2 className="font-bold text-orange-500 text-lg mb-3">よくある質問</h2>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">ベンチプレスを週3回やってもいいですか？</h3>
               <p>
-                胸は{large.interval}あけるのがサクトレの目安なので、週3回だと間が足りなくなります。どうしても回数を増やしたいなら、3回のうち1回を軽い日にして、重い日を週2回に保ってください。
+                胸は{large.interval}あけるのがサクトレの目安なので、週3回だと間が足りなくなります。どうしても回数を増やしたいなら、3回のうち1回を軽い日にして、重い日を週2回に保ってください。軽い日は重い日と重い日の間に置き、限界まで追い込みません。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">週1回しか行けません。BIG3はどうすればいいですか？</h3>
               <p>
-                その日に3種目ともやってかまいません。順番はスクワット → ベンチプレス → デッドリフトのように、脚の種目を続けないようにします。週1回では伸びるペースはゆっくりになるので、行ける日が増えたら、まずベンチプレスとスクワットを週2回にしてください。
+                1回で3種目ともやってかまいません。並びは上の全身Bと同じく、デッドリフト → スクワット（軽め）→ ベンチプレスにします。脚と背中を先に、胸を後にする順番です（「<Link href="/column/training-order" className="text-orange-600 font-bold underline">筋トレの順番</Link>」）。スクワットを重くしたい週はスクワットを先にしてデッドリフトを軽めにするなど、週ごとに入れ替えても大丈夫です。週1回だと重さの伸びはゆっくりになります。行ける日が増えたら、まずベンチプレスとスクワットを週2回にしてください。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">デッドリフトとスクワット、どちらを先にやりますか？</h3>
               <p>
-                この記事の組み方では、デッドリフトを先にします。週に1回しかない種目なので、疲れていないうちに重さを扱います。その日のスクワットは軽めにして、2種目とも限界まで追い込まないようにしてください。
+                この記事の組み方では、デッドリフトを先にします。週に1回しかない種目なので、疲れていないうちにしっかり重さを扱うためです。その日のスクワットは軽めにして、2種目とも限界まで追い込まないようにしてください。
+              </p>
+              <h3 className="font-bold text-gray-800 mt-5 mb-2">デッドリフトを週2回やってもいいですか？</h3>
+              <p>
+                やる場合は、1回を軽い日にします。重い日は週{BIG3_WEEKLY.deadlift}回のままにして、軽い日はスクワットの重い日とは別の日に置いてください。
               </p>
             </section>
 
@@ -267,9 +277,9 @@ export default function Big3FrequencyPage() {
               <h2 className="font-bold text-orange-500 text-lg mb-3">まとめ</h2>
               <ul className="space-y-2">
                 <li>▸ {LIFTS.map((l) => `${LIFT_NAME[l.id]}は週${BIG3_WEEKLY[l.id]}回`).join("、")}が目安</li>
-                <li>▸ 胸・背中・脚は{large.interval}あけるので、1種目は週2回まで</li>
-                <li>▸ デッドリフトは別の日に入れず、2回目のスクワットの日に入れて、その日のスクワットは軽めにする</li>
-                <li>▸ 週2回なら全身法、週3回なら全身法＋肩・腕の日、週4回なら上下2分割で組める</li>
+                <li>▸ 胸・背中・脚は{large.interval}あけるので、しっかり重さを扱うのは1種目につき週2回まで（サクトレの目安）</li>
+                <li>▸ デッドリフトは別の日にせず、2回目のスクワットの日に入れる。その日のスクワットは軽めにする</li>
+                <li>▸ 週2回なら全身法、週3回なら全身法＋肩・腕の日、週4回なら上下2分割（背中は下の日）で組める</li>
                 <li>▸ 3分割（押す・引く・脚）では3種目とも週1回。重さを伸ばすことを優先するなら、ベンチプレスとスクワットを週2回にする</li>
               </ul>
             </section>

@@ -42,13 +42,21 @@ function formatRest(gaps: number[]): string {
   return min === max ? `中${min}日` : `中${min}〜${max}日`;
 }
 
-export default function SplitWeekCalendar({ schedules }: { schedules: SplitSchedule[] }) {
+export default function SplitWeekCalendar({
+  schedules,
+  excludeFromRest = [],
+}: {
+  schedules: SplitSchedule[];
+  /**
+   * Groups left out of the rest line and the minimum (e.g. a small-muscle day whose muscles are
+   * also used on other days, so counting it by its own label would overstate the rest).
+   */
+  excludeFromRest?: string[];
+}) {
   const large = recoveryFor("large");
-  const minRest = Math.min(
-    ...schedules.flatMap((s) =>
-      Array.from(new Set(s.days.map((d) => d.group))).flatMap((g) => restDays(s.days, g)),
-    ),
-  );
+  const restGroups = (s: SplitSchedule) =>
+    Array.from(new Set(s.days.map((d) => d.group))).filter((g) => !excludeFromRest.includes(g));
+  const minRest = Math.min(...schedules.flatMap((s) => restGroups(s).flatMap((g) => restDays(s.days, g))));
 
   return (
     <div>
@@ -91,7 +99,9 @@ export default function SplitWeekCalendar({ schedules }: { schedules: SplitSched
                 })}
               </div>
               <p className="mt-1 text-xs text-gray-600">
-                {groups.map((g) => `${g}：${formatRest(restDays(s.days, g))}`).join("　")}
+                {restGroups(s)
+                  .map((g) => `${g}：${formatRest(restDays(s.days, g))}`)
+                  .join("　")}
               </p>
             </div>
           );
