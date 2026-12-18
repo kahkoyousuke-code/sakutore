@@ -6,6 +6,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import SisterArticleCard from "@/components/SisterArticleCard";
 import { AUTHOR_LIFTS, AUTHOR_START_BENCH_REPS } from "@/lib/author";
 import {
+  BIG3_WEEKLY,
   LEVEL_EXPERIENCE,
   LEVEL_STEP_PERIOD,
   MEN_WEIGHTS,
@@ -354,7 +355,7 @@ export default function BenchPressAveragePage() {
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">1</span>
                   <p>
-                    <span className="font-bold">頻度を週2回に固定する。</span>ベンチプレスは伸びが遅い種目なので、週1回では刺激が足りません。
+                    <span className="font-bold">頻度を週{BIG3_WEEKLY.bench}回に固定する。</span>ベンチプレスは伸びが遅い種目なので、週1回では刺激が足りません。
                     <Link href="/column/frequency" className="text-orange-600 font-bold underline">
                       週に何回筋トレすればいい？
                     </Link>

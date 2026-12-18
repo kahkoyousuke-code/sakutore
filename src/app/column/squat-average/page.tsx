@@ -8,6 +8,7 @@ import GearPick from "@/components/GearPick";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import SquatDepthFigures from "@/components/diagrams/SquatDepthFigures";
 import {
+  BIG3_WEEKLY,
   BELT_START_RATIO,
   LEVEL_EXPERIENCE,
   LEVEL_STEP_PERIOD,
@@ -500,7 +501,7 @@ export default function SquatAveragePage() {
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">3</span>
                   <p>
-                    <span className="font-bold">週2回に固定し、回復日を空ける。</span>下半身は回復に時間がかかるので、他の種目と同じ日に全力を出すのは現実的ではありません。
+                    <span className="font-bold">週{BIG3_WEEKLY.squat}回に固定し、回復日を空ける。</span>下半身は回復に時間がかかるので、デッドリフトと同じ日に両方全力を出すのは現実的ではありません。
                     <Link href="/column/split-routine" className="text-orange-600 font-bold underline">
                       筋トレ分割法の早見表
                     </Link>
