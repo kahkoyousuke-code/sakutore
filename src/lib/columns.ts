@@ -284,6 +284,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "ベンチプレスとスクワットは週2回、デッドリフトは週1回。回復の日数から決める理由と、週2回・3回・4回それぞれでBIG3をどの曜日に入れるかのカレンダー。",
       },
       {
+        href: "/column/deadlift-sets",
+        title: "デッドリフトは何回何セット？回数・セット数の目安と1RM別の重さ早見表",
+        description:
+          "デッドリフトは5回を1〜3セット。回数を増やすほど背中が丸まりやすいので10回前後では組まない。1RMから重さを出す早見表と、休憩・重さの上げ方・代わりの種目。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:
