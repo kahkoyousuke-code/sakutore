@@ -309,6 +309,14 @@ export const toPlateUp = (kg: number) => Math.ceil(kg / WEIGHT_STEP_KG - 1e-9) *
 export const repsWeightToReach = (oneRM: number, reps: number) =>
   toPlateUp(reps <= 1 ? oneRM : oneRM / (1 + reps / 30));
 
+/**
+ * デッドリフトの組み方の、サクトレの基準（/column/deadlift-sets）。
+ * 回数は5×5と同じ5回、セット数は5×5の5セットではなく1〜3セット（/column/sets-and-reps と同じ）。
+ * 回数が増えるほど後半で腰が丸まりやすいので、10回前後では組まない（big3-10reps・pyramid-sets と同じ方針）。
+ */
+export const DEADLIFT_REPS = SET_SCHEMES.find((s) => s.label === "5×5")!.reps;
+export const DEADLIFT_SETS = { min: 1, max: 3 } as const;
+
 /** 型の回数で全セットやり切れる重さ。1RM × 1/(1 + (回数＋余裕)/30)。 */
 export const schemeWeight = (oneRM: number, reps: number) =>
   weightForReps(oneRM, reps + SET_RESERVE_REPS);

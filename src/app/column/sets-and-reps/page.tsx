@@ -7,6 +7,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import ProgressionStairs from "@/components/diagrams/ProgressionStairs";
 import {
+  DEADLIFT_SETS,
   SET_SCHEMES,
   SET_RESERVE_REPS,
   WEIGHT_STEP_KG,
@@ -247,7 +248,7 @@ export default function SetsAndRepsPage() {
                 1つの型で全部の種目をやる必要はありません。よくある組み方は、<span className="font-bold">最初の重い種目を{fiveByFive.label}、2種目目以降（ラットプルダウンなど）や補助種目を{threeByTen.label}</span>にする方法です。重い種目は疲れていないうちに行って重さを伸ばし、軽い種目で回数をこなします。
               </p>
               <p className="mt-2">
-                デッドリフトは腰への負担が大きいので、{fiveByFive.sets}セットではなく1〜3セットに減らしてもかまいません。
+                デッドリフトは腰への負担が大きいので、{fiveByFive.sets}セットではなく{DEADLIFT_SETS.min}〜{DEADLIFT_SETS.max}セットに減らしてもかまいません（理由と重さの早見表は「<Link href="/column/deadlift-sets" className="text-orange-600 font-bold underline">デッドリフトは何回何セット？</Link>」）。
               </p>
               <p className="mt-2">
                 {fiveByFive.label}は1種目で{fiveByFive.sets}セットあるので、週2回やればその種目だけで週{fiveByFive.sets * 2}セットになります。その部位の1週間のセット数が、
