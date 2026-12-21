@@ -323,7 +323,7 @@ export default function Big3TenRepsPage() {
                   」に書きました
                 </li>
                 <li>
-                  ▸ <span className="font-bold">デッドリフトは5回前後で測る</span>：回数が増えるほど腰が丸まりやすい種目です。{REPS}回の限界を試すより、5回前後の記録から換算してください
+                  ▸ <span className="font-bold">デッドリフトは5回前後で測る</span>：回数が増えるほど腰が丸まりやすい種目です。{REPS}回の限界を試すより、5回前後の記録から換算してください。組むときの回数とセット数は「<Link href="/column/deadlift-sets" className="text-orange-600 font-bold underline">デッドリフトは何回何セット？</Link>」にあります
                 </li>
                 <li>
                   ▸ <span className="font-bold">毎回限界まで追い込まない</span>：{REPS}回の限界を確かめるのは、現在地を知りたいときだけで十分です。ふだんのセットは、余裕を{SET_RESERVE_REPS}回ほど残して終えます

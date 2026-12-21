@@ -285,7 +285,7 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
       },
       {
         href: "/column/deadlift-sets",
-        title: "デッドリフトは何回何セット？5回×1〜3セットで組む理由と、1RM別の重さの早見表",
+        title: "デッドリフトは何回何セット？回数・セット数の目安と1RM別の重さ早見表",
         description:
           "デッドリフトは5回を1〜3セット。回数を増やすほど背中が丸まりやすいので10回前後では組まない。1RMから重さを出す早見表と、休憩・重さの上げ方・代わりの種目。",
       },

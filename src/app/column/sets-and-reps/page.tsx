@@ -7,6 +7,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import ProgressionStairs from "@/components/diagrams/ProgressionStairs";
 import {
+  DEADLIFT_REPS,
   DEADLIFT_SETS,
   SET_SCHEMES,
   SET_RESERVE_REPS,
@@ -248,7 +249,7 @@ export default function SetsAndRepsPage() {
                 1つの型で全部の種目をやる必要はありません。よくある組み方は、<span className="font-bold">最初の重い種目を{fiveByFive.label}、2種目目以降（ラットプルダウンなど）や補助種目を{threeByTen.label}</span>にする方法です。重い種目は疲れていないうちに行って重さを伸ばし、軽い種目で回数をこなします。
               </p>
               <p className="mt-2">
-                デッドリフトは腰への負担が大きいので、{fiveByFive.sets}セットではなく{DEADLIFT_SETS.min}〜{DEADLIFT_SETS.max}セットに減らしてもかまいません（理由と重さの早見表は「<Link href="/column/deadlift-sets" className="text-orange-600 font-bold underline">デッドリフトは何回何セット？</Link>」）。
+                デッドリフトだけは、{fiveByFive.sets}セットではなく{DEADLIFT_SETS.min}〜{DEADLIFT_SETS.max}セットにします。回数が増えるほど後半で腰が丸まりやすく、疲れもほかの日に残りやすいためです（理由と重さの早見表は「<Link href="/column/deadlift-sets" className="text-orange-600 font-bold underline">デッドリフトは何回何セット？</Link>」）。
               </p>
               <p className="mt-2">
                 {fiveByFive.label}は1種目で{fiveByFive.sets}セットあるので、週2回やればその種目だけで週{fiveByFive.sets * 2}セットになります。その部位の1週間のセット数が、
@@ -283,7 +284,7 @@ export default function SetsAndRepsPage() {
                 初心者はどちらから始めればいいですか？
               </h3>
               <p>
-                {threeByTen.label}から始めるのがおすすめです。初心者記事で書いているとおり、最初は10〜15回くらいのほうがフォームが崩れにくいためです。フォームが毎回安定するようになってから、メインの種目を{fiveByFive.label}に移してください。
+                {threeByTen.label}から始めるのがおすすめです。初心者記事で書いているとおり、最初は10〜15回くらいのほうがフォームが崩れにくいためです。フォームが毎回安定するようになってから、メインの種目を{fiveByFive.label}に移してください。デッドリフトだけは{threeByTen.label}にせず、軽い重さで{DEADLIFT_REPS}回から始めます（「<Link href="/column/deadlift-sets" className="text-orange-600 font-bold underline">デッドリフトは何回何セット？</Link>」）。
               </p>
               <h3 className="font-bold text-gray-800 mt-5 mb-2">
                 ウォームアップのセットも数えますか？

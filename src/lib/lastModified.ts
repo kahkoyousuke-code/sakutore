@@ -87,7 +87,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/rest-interval": "2026-12-07",
   "/column/dumbbell-curl": "2026-12-04",
   "/column/plate-math": "2026-12-07",
-  "/column/big3-10reps": "2026-12-14",
+  "/column/big3-10reps": "2026-12-21",
   "/column/max-test": "2026-12-11",
   "/column/pyramid-sets": "2026-12-14",
   "/column/diet-big3": "2026-12-16",
