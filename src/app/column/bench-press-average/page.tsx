@@ -379,7 +379,7 @@ export default function BenchPressAveragePage() {
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">4</span>
                   <p>
-                    <span className="font-bold">限界を見てもらえる環境を作る。</span>補助者か、パワーラックのセーフティ。これが最後にして最大の一手です。
+                    <span className="font-bold">限界を見てもらえる環境を作る。</span>補助者か、パワーラックのセーフティ。これが最後にして最大の一手です。補助の頼み方とつき方は「<Link href="/column/bench-spotter" className="text-orange-600 font-bold underline">ベンチプレスの補助のやり方</Link>」にまとめました。
                   </p>
                 </div>
               </div>

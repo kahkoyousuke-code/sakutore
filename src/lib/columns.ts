@@ -290,6 +290,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "デッドリフトは5回を1〜3セット。回数を増やすほど背中が丸まりやすいので10回前後では組まない。1RMから重さを出す早見表と、休憩・重さの上げ方・代わりの種目。",
       },
       {
+        href: "/column/bench-spotter",
+        title: "ベンチプレスの補助のやり方｜補助者の立ち位置・手の添え方と、頼むときに伝える4つのこと",
+        description:
+          "補助の役目は、止まったバーを一緒にラックへ戻すこと。補助する側の立ち位置と手の添え方、頼む側が伝える4つのこと、補助が触った回の数え方。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:

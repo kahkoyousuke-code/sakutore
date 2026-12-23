@@ -34,7 +34,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/back-benefits": "2026-12-07",
   "/column/back-pain": "2026-11-19",
   "/column/beginner-guide": "2026-12-07",
-  "/column/bench-press-average": "2026-12-09",
+  "/column/bench-press-average": "2026-12-23",
   "/column/big3-accessory": "2026-10-19",
   "/column/big3-balance": "2026-11-02",
   "/column/big3-total": "2026-11-02",
@@ -60,7 +60,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/over40": "2026-08-02",
   "/column/personal-gym-cost": "2026-07-18",
   "/column/plateau": "2026-12-16",
-  "/column/power-rack": "2026-12-11",
+  "/column/power-rack": "2026-12-23",
   "/column/protein": "2026-11-08",
   "/column/protein-guide": "2026-11-08",
   "/column/pullup-progression": "2026-12-07",
@@ -93,6 +93,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/diet-big3": "2026-12-16",
   "/column/big3-frequency": "2026-12-18",
   "/column/deadlift-sets": "2026-12-21",
+  "/column/bench-spotter": "2026-12-23",
 };
 
 /**
