@@ -138,7 +138,7 @@ export const wristWraps: Product[] = [
     name: "ALLOUT リストラップ",
     id: "alloutWristWrap",
     asin: "B08B7WW75V",
-    tags: ["愛用", "ベンチプレスに必須"],
+    tags: ["愛用", "ベンチで手首が反る人に"],
     comment:
       "ベンチプレスで手首が反るのを抑えてくれる。Amazonベストセラー・FWJ公認で信頼性も高い。初心者は18インチ、高重量を扱う人は24インチがおすすめ。",
     points: [

@@ -183,7 +183,7 @@ export default function LiftingBeltPage() {
                 </table>
               </div>
               <p className="mt-3">
-                ポイントは<span className="font-bold">ベンチプレスにベルトはほぼ要らない</span>ことです。ベンチで道具が助けになるのは、腰ではなく手首です。重くなると反りやすくなる手首を、リストラップで支えます。ベンチの重量の目安は
+                ポイントは<span className="font-bold">ベンチプレスにベルトはほぼ要らない</span>ことです。ベンチで道具が助けになるのは、腰ではなく手首です。重くなると反りやすくなる手首を、リストラップで支えます（いつから使うか・巻き方は「<Link href="/column/wrist-wrap" className="text-orange-600 font-bold underline">リストラップはいつから必要？</Link>」）。ベンチの重量の目安は
                 <Link href="/column/bench-press-average" className="text-orange-600 font-bold underline">
                   ベンチプレスの平均は何kg？
                 </Link>
