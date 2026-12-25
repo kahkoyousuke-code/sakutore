@@ -52,7 +52,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/hip-training": "2026-11-16",
   "/column/home-back": "2026-11-05",
   "/column/leg-training": "2026-12-07",
-  "/column/lifting-belt": "2026-11-19",
+  "/column/lifting-belt": "2026-12-25",
   "/column/metabolism": "2026-09-18",
   "/column/motivation": "2026-11-12",
   "/column/muscle-soreness": "2026-10-26",
@@ -94,6 +94,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/big3-frequency": "2026-12-18",
   "/column/deadlift-sets": "2026-12-21",
   "/column/bench-spotter": "2026-12-23",
+  "/column/wrist-wrap": "2026-12-25",
 };
 
 /**

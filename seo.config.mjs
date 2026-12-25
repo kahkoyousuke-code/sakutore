@@ -144,6 +144,7 @@ const config = {
     { kw: "腕を太く", path: "/column/arm-training" },
     { kw: "二頭", path: "/column/arm-training" },
     { kw: "三頭", path: "/column/arm-training" },
+    { kw: "リストラップ", path: "/column/wrist-wrap" },
     { kw: "ベンチプレス 補助", path: "/column/bench-spotter" },
     { kw: "補助者", path: "/column/bench-spotter" },
     { kw: "スポッター", path: "/column/bench-spotter" },
