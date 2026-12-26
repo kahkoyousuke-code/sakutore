@@ -758,7 +758,7 @@ export default function ResultClient() {
             🎁 無料カウンセリングで自分に合ったプランを確認できます
           </p>
           <a
-            href="https://px.a8.net/svt/ejp?a8mat=2NIA6D+5B45YQ+3D3Q+62MDE"
+            href="https://px.a8.net/svt/ejp?a8mat=2NIA6D+5B4CWQ+3D3Q+62MDE"
             target="_blank"
             rel="noopener noreferrer"
             className="block w-full py-4 px-6 rounded-xl bg-red-500 text-white font-bold text-sm hover:bg-red-600 transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"

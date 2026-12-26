@@ -1,4 +1,4 @@
-const RIZAP_A8_URL = "https://px.a8.net/svt/ejp?a8mat=2NIA6D+5B45YQ+3D3Q+62MDE";
+const RIZAP_A8_URL = "https://px.a8.net/svt/ejp?a8mat=2NIA6D+5B4CWQ+3D3Q+62MDE";
 
 /**
  * コラム本文の文脈に合わせたRIZAP（A8）アフィリエイトCTA。
