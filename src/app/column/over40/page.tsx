@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
+import PrNotice from "@/components/PrNotice";
 import RizapCta from "@/components/RizapCta";
 
 export const metadata = pageMetadata({
@@ -17,6 +18,7 @@ export default function Over40Page() {
     <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
         <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
+          <PrNotice className="mb-4" />
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             40代からの筋トレ入門
@@ -239,7 +241,7 @@ export default function Over40Page() {
           </div>
         </div>
 
-        <RizapCta lead="40代からのスタートこそ、フォームや負荷の調整をプロに任せるとケガなく最短で変われます。" />
+        <RizapCta lead="40代からは、重さを追うより、フォームと負荷の調整が大切です。一人で判断するのが不安なら、プロに見てもらう、という選択もあります。" />
 
         <ShareButtons url="https://sakutore.jp/column/over40" title="40代からの筋トレ入門" />
         <Link

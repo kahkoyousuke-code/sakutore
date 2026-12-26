@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { FAT_KCAL_PER_KG, formatKcal } from "@/lib/fatConversion";
 import ShareButtons from "@/components/ShareButtons";
+import PrNotice from "@/components/PrNotice";
 import RizapCta from "@/components/RizapCta";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
@@ -93,6 +94,7 @@ export default function EffectTimelinePage() {
     <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
         <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
+          <PrNotice className="mb-4" />
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             筋トレの効果はいつから出る？1ヶ月・3ヶ月・6ヶ月の変化の目安

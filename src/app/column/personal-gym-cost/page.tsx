@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
+import PrNotice from "@/components/PrNotice";
 import RizapCta from "@/components/RizapCta";
 
 export const metadata = pageMetadata({
@@ -50,6 +51,7 @@ export default function PersonalGymCostPage() {
     <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
         <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
+          <PrNotice className="mb-4" />
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             パーソナルジムの費用相場｜普通のジムと比べて高いのか
@@ -137,7 +139,7 @@ export default function PersonalGymCostPage() {
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">▸</span>
                   <p>
-                    <span className="font-bold">一人だとサボる自覚がある人</span>：予約と担当者がいる強制力は、意志力より確実に働きます。ダイエットの失敗が「続かないこと」なら、買うべきは知識ではなく強制力です。
+                    <span className="font-bold">一人だとサボる自覚がある人</span>：予約があり、担当者もいると、意志の力だけに頼らずに済みます。ダイエットに失敗する原因が「続かないこと」なら、買うべきは知識ではなく強制力です。
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
@@ -167,28 +169,28 @@ export default function PersonalGymCostPage() {
 
             <section>
               <h2 className="font-bold text-orange-500 text-lg mb-3">
-                無料カウンセリングで確認すべき3つのこと
+                契約前のカウンセリングで確認すべき3つのこと
               </h2>
               <p>
-                多くのパーソナルジムには無料カウンセリングがあります。行くこと自体はタダなので、契約を迷っているなら話だけ聞いて比較材料にするのが賢い使い方です。その際、次の3点は必ず確認してください。
+                多くのパーソナルジムでは、契約前にカウンセリングを受けられます。入会を考えているなら、その場で決める前に次の3点を必ず確認してください。
               </p>
               <div className="space-y-2 mt-3">
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">1.</span>
                   <p>
-                    <span className="font-bold">総額</span>：入会金・コース料金・指定サプリなどを含めた「支払い総額」で比較する。月額表示だけで判断しない。
+                    <span className="font-bold">総額</span>：入会金・コース料金・指定サプリなどを含めた「支払い総額」で比較しましょう。月額表示だけで判断しないでください。
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">2.</span>
                   <p>
-                    <span className="font-bold">卒業後のサポート</span>：契約終了後に自分で続けられるよう、メニューの組み方や食事の考え方まで教えてくれるか。
+                    <span className="font-bold">卒業後のサポート</span>：契約終了後に自分で続けられるよう、メニューの組み方や食事の考え方まで教えてくれるかを確認しましょう。
                   </p>
                 </div>
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">3.</span>
                   <p>
-                    <span className="font-bold">返金保証の条件</span>：「30日間全額返金」などの条件の細部（対象・手続き・期限）を書面で確認する。
+                    <span className="font-bold">返金保証の条件</span>：「30日間全額返金」などの保証は、細かい条件（対象・手続き・期限）を書面で確認しましょう。
                   </p>
                 </div>
               </div>
@@ -214,7 +216,7 @@ export default function PersonalGymCostPage() {
           </div>
         </div>
 
-        <RizapCta lead="「時間を買う」と決めたなら、まずは無料カウンセリングで総額と卒業後サポートを確認するところから。" />
+        <RizapCta lead="「時間」と「強制力」を買うと決めたなら、総額・卒業後のサポート・返金保証の条件を確かめてから選びましょう。" />
 
         <ShareButtons url="https://sakutore.jp/column/personal-gym-cost" title="パーソナルジムの費用相場｜普通のジムと比べて高いのか" />
         <Link

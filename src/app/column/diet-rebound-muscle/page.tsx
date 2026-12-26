@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
+import PrNotice from "@/components/PrNotice";
 import RizapCta from "@/components/RizapCta";
 import DiagramFigure from "@/components/diagrams/DiagramFigure";
 import ReboundLoopDiagram from "@/components/diagrams/ReboundLoopDiagram";
@@ -19,6 +20,7 @@ export default function DietReboundMusclePage() {
     <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
         <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
+          <PrNotice className="mb-4" />
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             食事制限だけでリバウンドする理由と筋トレの関係
@@ -290,7 +292,7 @@ export default function DietReboundMusclePage() {
           </div>
         </div>
 
-        <RizapCta lead="何度もリバウンドを繰り返してきたなら、今度こそ「自己流をやめる」のが近道かもしれません。" />
+        <RizapCta lead="食事制限だけで痩せて、体重が戻ってしまった経験があるなら、次は食事と筋トレの両方を人に見てもらう、という選び方もあります。" />
 
         <ShareButtons url="https://sakutore.jp/column/diet-rebound-muscle" title="食事制限だけでリバウンドする理由と筋トレの関係" />
         <Link

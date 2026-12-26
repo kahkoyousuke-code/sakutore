@@ -5,6 +5,8 @@ import { useEffect, useState, useCallback, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { TrainingMenu } from "@/lib/mockResult";
+import PrNotice from "@/components/PrNotice";
+import RizapCta from "@/components/RizapCta";
 import { findExerciseDetail } from "@/lib/exercises";
 import { recordWorkout } from "@/lib/workoutLog";
 import { saveMenuHistory, getMenuHistoryEntry } from "@/lib/menuHistory";
@@ -586,6 +588,7 @@ export default function ResultClient() {
 
   return (
     <div className="max-w-md w-full animate-slideUp">
+      <PrNotice className="mb-4 text-center" />
       <p className="text-center text-gray-500 mb-6">
         今日のあなたのメニュー
       </p>
@@ -743,31 +746,9 @@ export default function ResultClient() {
         </div>
       </div>
 
-      <div className="mt-6 rounded-2xl overflow-hidden shadow-lg border-2 border-red-400 bg-gradient-to-br from-red-50 to-orange-50">
-        <div className="bg-red-500 px-4 py-2 text-center">
-          <p className="text-white text-xs font-bold tracking-wide">💪 せっかく始めるなら、最短で結果を出したい方へ</p>
-        </div>
-        <div className="px-6 py-5 text-center">
-          <p className="text-gray-800 font-bold text-base mb-1">
-            AIメニューで迷わず動ける。次は「確実に変わる」ための一歩を。
-          </p>
-          <p className="text-gray-500 text-sm mb-1">
-            ライザップなら専属トレーナーが結果にコミット
-          </p>
-          <p className="text-red-500 font-semibold text-sm mb-4">
-            🎁 無料カウンセリングで自分に合ったプランを確認できます
-          </p>
-          <a
-            href="https://px.a8.net/svt/ejp?a8mat=2NIA6D+5B4CWQ+3D3Q+62MDE"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="block w-full py-4 px-6 rounded-xl bg-red-500 text-white font-bold text-sm hover:bg-red-600 transition-all duration-200 hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"
-          >
-            無料カウンセリングを予約する（完全無料）→
-          </a>
-          <p className="text-gray-400 text-xs mt-3">※ 本リンクはアフィリエイトリンクです</p>
-        </div>
-      </div>
+      <RizapCta
+        lead="メニューが決まったら、次は続けるための仕組みづくり。一人だと止まりがちなら、人の手を借りる方法もあります。"
+      />
     </div>
   );
 }

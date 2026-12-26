@@ -58,7 +58,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/muscle-soreness": "2026-10-26",
   "/column/muscle-vs-cardio-women": "2026-09-18",
   "/column/over40": "2026-08-02",
-  "/column/personal-gym-cost": "2026-07-18",
+  "/column/personal-gym-cost": "2026-12-26",
   "/column/plateau": "2026-12-16",
   "/column/power-rack": "2026-12-23",
   "/column/protein": "2026-11-08",

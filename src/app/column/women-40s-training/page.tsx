@@ -3,6 +3,7 @@ import ShareButtons from "@/components/ShareButtons";
 import { pageMetadata } from "@/lib/metadata";
 import AuthorBox from "@/components/AuthorBox";
 import RelatedLinks from "@/components/RelatedLinks";
+import PrNotice from "@/components/PrNotice";
 import RizapCta from "@/components/RizapCta";
 
 export const metadata = pageMetadata({
@@ -17,6 +18,7 @@ export default function Women40sTrainingPage() {
     <main className="min-h-screen flex flex-col items-center px-3 md:px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp">
         <div className="bg-white rounded-2xl shadow-lg px-5 py-6 md:p-6 mb-6">
+          <PrNotice className="mb-4" />
           <p className="text-xs text-orange-500 font-bold mb-2">コラム</p>
           <h1 className="text-xl md:text-2xl font-bold text-gray-800 mb-6">
             40代女性が筋トレで痩せにくい理由と対策
@@ -286,7 +288,7 @@ export default function Women40sTrainingPage() {
           </div>
         </div>
 
-        <RizapCta lead="40代の体は変化が出るまで時間がかかるぶん、正しいやり方で迷わず続けられるかが分かれ道です。" />
+        <RizapCta lead="40代の体は、変化が出るまでに時間がかかります。やり方に迷って止まりそうなら、人に見てもらいながら続ける方法もあります。" />
 
         <ShareButtons url="https://sakutore.jp/column/women-40s-training" title="40代女性が筋トレで痩せにくい理由と対策" />
         <Link
