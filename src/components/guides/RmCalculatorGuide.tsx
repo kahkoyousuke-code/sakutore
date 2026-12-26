@@ -22,7 +22,8 @@ export default function RmCalculatorGuide() {
           </p>
         </GuideNote>
         <p>
-          換算表のほうは、この式を逆向きに解いて「推定1RMなら○RMは何kgか」を並べたものです。
+          「ベンチプレス換算表」はこの式をそのまま使ったもの、「1RM別・重量換算表」は式を逆向きに解いて
+          「1RMが100kgの人なら、8RMは何kgか」を並べたものです。
           RM（Repetition Maximum）は「その重量で挙げられる最大回数」を指すので、
           8RM＝8回が限界の重量、という意味になります。
         </p>
@@ -63,7 +64,7 @@ export default function RmCalculatorGuide() {
       <GuideCard title="出た数字をメニューに落とし込む">
         <GuideSubheading>目的から逆算して重量を決める</GuideSubheading>
         <p>
-          推定1RMが出たら、換算表から目的に合うレンジを選びます。
+          推定1RMが出たら、「1RM別・重量換算表」から目的に合うレンジを選びます。
           筋肥大が目的なら8〜12RM、筋力を伸ばしたいなら4〜6RMのゾーンです。
         </p>
         <p>

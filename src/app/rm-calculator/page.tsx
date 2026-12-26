@@ -5,7 +5,7 @@ import Link from "next/link";
 import GearPick from "@/components/GearPick";
 import ShareButtons from "@/components/ShareButtons";
 import RmCalculatorGuide from "@/components/guides/RmCalculatorGuide";
-import RmConversionTables from "@/components/RmConversionTables";
+import RmConversionTables, { RM_TABLE_LINKS } from "@/components/RmConversionTables";
 import SisterArticleCard from "@/components/SisterArticleCard";
 import { GOAL_ZONES, goalZoneForReps } from "@/lib/strengthStandards";
 
@@ -70,9 +70,25 @@ export default function RMCalculatorPage() {
       <div className="max-w-md w-full animate-slideUp space-y-4">
 
         <div className="text-center mb-2">
-          <h1 className="text-2xl font-bold text-gray-800">RM計算機</h1>
-          <p className="text-gray-500 text-sm mt-1">ビッグ3対応・1RM換算・Epley式</p>
+          <h1 className="font-bold text-gray-800">
+            <span className="block text-2xl">RM換算表・1RM計算機</span>
+            <span className="block text-sm mt-1">（ベンチプレス・スクワット・デッドリフト）</span>
+          </h1>
+          <p className="text-gray-500 text-sm mt-1">挙げた重量と回数から、1RM（MAX）の目安が分かります</p>
         </div>
+
+        <nav aria-label="換算表へのリンク" className="bg-white rounded-2xl shadow-lg p-4">
+          <p className="text-sm font-bold text-gray-700 mb-2">換算表をすぐ見る</p>
+          <ul className="space-y-1 text-sm">
+            {RM_TABLE_LINKS.map(({ id, label }) => (
+              <li key={id}>
+                <a href={`#${id}`} className="block py-1.5 text-orange-600 font-bold hover:underline">
+                  {label} ↓
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="bg-orange-50 rounded-2xl p-4 text-sm text-gray-700 leading-relaxed">
           <p className="font-bold text-orange-600 mb-1">RMとは？</p>

@@ -6,14 +6,17 @@ import { ReactNode } from "react";
  * サーバーコンポーネントのままにして確実にHTMLへ出力する。
  */
 export function GuideCard({
+  id,
   title,
   children,
 }: {
+  /** Anchor target for in-page links. */
+  id?: string;
   title: string;
   children: ReactNode;
 }) {
   return (
-    <section className="bg-white rounded-2xl shadow-lg p-6">
+    <section id={id} className="bg-white rounded-2xl shadow-lg p-6 scroll-mt-4">
       <h2 className="font-bold text-orange-500 text-lg mb-3">{title}</h2>
       <div className="space-y-3 text-sm text-gray-700 leading-relaxed">
         {children}

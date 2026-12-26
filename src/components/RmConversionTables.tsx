@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { GuideCard, GuideNote } from "@/components/GuideCard";
-import { GOAL_ZONES, goalZoneForReps } from "@/lib/strengthStandards";
+import { GOAL_ZONES, estimate1RM, goalZoneForReps } from "@/lib/strengthStandards";
 
 /**
  * /rm-calculator に静的に出力する換算表。
@@ -10,8 +10,8 @@ import { GOAL_ZONES, goalZoneForReps } from "@/lib/strengthStandards";
  * 「rm 換算 表」「ベンチプレス 換算」で探している人に表を返すため、
  * 入力なしでも読める表をサーバーコンポーネントとして置く。
  *
- * /column/strength-standards の換算表とは向きを変えてある。
- * あちらは「使用重量×回数 → 1RM」（順方向）、こちらは「1RM → 各RMの重量」（逆方向）。
+ * 先頭の表は「使用重量×回数 → 1RM」（順方向）、続く2つは「1RM → 各RMの重量」（逆方向）。
+ * 「ベンチプレス 換算表」で探す人が見たいのは順方向なので、最初に置く（2026-12-26 追加）。
  */
 
 // Epley: 1RM = weight x (1 + reps / 30).
@@ -31,6 +31,18 @@ const BASE_1RM = [40, 60, 80, 100, 120, 140];
 const COMPARE_REPS = [1, 3, 5, 8, 10, 12, 15];
 const COMPARE_WEIGHT = 80;
 
+// Forward table: 40-140kg in 5kg steps x 2-10 reps.
+const LIFT_WEIGHTS = Array.from({ length: 21 }, (_, i) => 40 + i * 5);
+const LIFT_REPS = Array.from({ length: 9 }, (_, i) => i + 2);
+const EXAMPLE = { weight: 80, reps: 10 };
+
+/** In-page links shown at the top of /rm-calculator. Ids match the GuideCards below. */
+export const RM_TABLE_LINKS = [
+  { id: "bench-table", label: "ベンチプレス換算表（重量×回数→1RM）" },
+  { id: "percent-table", label: "1RMに対する割合の早見表" },
+  { id: "weight-table", label: "1RM別・重量換算表（1RM→重量）" },
+] as const;
+
 // 目的の帯は GOAL_ZONES（/column/beginner-guide・/rm-calculator と同じ区切り）から読む。
 const zoneOf = (reps: number) => goalZoneForReps(reps).goal;
 const SIZE_ZONE = GOAL_ZONES[1];
@@ -41,10 +53,51 @@ const td = "border border-gray-200 px-2 py-2 text-gray-700 whitespace-nowrap";
 const tdHead =
   "border border-gray-200 px-2 py-2 font-bold text-gray-800 whitespace-nowrap";
 
+// Tighter cells so all 10 columns of the forward table fit the card on desktop.
+const liftTh = th.replace("px-2", "px-1.5");
+const liftTd = td.replace("px-2", "px-1.5");
+
 export default function RmConversionTables() {
   return (
     <>
-      <GuideCard title="RM換算表：1RMに対する割合（早見表）">
+      <GuideCard id="bench-table" title="ベンチプレス換算表（重量×回数→1RM）">
+        <p>
+          <span className="font-bold">使った重量</span>を左の列から、<span className="font-bold">限界まで挙げた回数</span>を上の行から選びます。交わるところが推定1RM（MAX重量）です。
+          たとえば<span className="font-bold">{EXAMPLE.weight}kgを{EXAMPLE.reps}回なら約{Math.round(estimate1RM(EXAMPLE.weight, EXAMPLE.reps))}kg</span>。
+          スクワットとデッドリフトも同じ表で換算できますが、回数が多いと外れやすいので、3〜5回の列で見てください。
+        </p>
+        <p className="text-xs text-gray-500 sm:hidden">表は横にスクロールできます（10回まで）。</p>
+        {/* No side padding here: cells would show through beside the sticky column. */}
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs border-collapse">
+            <thead>
+              <tr className="bg-orange-50">
+                <th className={`${liftTh} sticky -left-px bg-orange-50`}>重量</th>
+                {LIFT_REPS.map((reps) => (
+                  <th key={reps} className={liftTh}>{reps}回</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {LIFT_WEIGHTS.map((w) => (
+                <tr key={w}>
+                  <th scope="row" className={`${liftTh} sticky -left-px bg-white`}>{w}kg</th>
+                  {LIFT_REPS.map((reps) => (
+                    <td key={reps} className={liftTd}>{Math.round(estimate1RM(w, reps))}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-gray-500">
+          単位はkg。Epley式の値を1kg単位に丸めています。回数が増えるほど誤差が大きくなるため、10回までにしています。
+          ベンチプレスでは5〜8回の値がいちばん当てになります。重量はバーを含めた合計です。
+          表にない重量は、ページ上部の計算機に入れてください。
+        </p>
+      </GuideCard>
+
+      <GuideCard id="percent-table" title="RM換算表：1RMに対する割合（早見表）">
         <p>
           計算機を使わずに暗算したいとき用の早見表です。
           <span className="font-bold">1RM（1回だけ挙げられる最大重量）に何%を掛ければ、その回数が限界の重量になるか</span>
@@ -81,7 +134,7 @@ export default function RmConversionTables() {
         </p>
       </GuideCard>
 
-      <GuideCard title="1RM別・重量換算表（ベンチプレス／スクワット／デッドリフト共通）">
+      <GuideCard id="weight-table" title="1RM別・重量換算表（ベンチプレス／スクワット／デッドリフト共通）">
         <p>
           上の割合を実際のkgに直した表です。自分の1RMに近い列を縦に読むと、
           その日に組むべき重量がそのまま出ます。

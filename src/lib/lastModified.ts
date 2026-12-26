@@ -16,7 +16,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/": "2026-08-11",
   "/column": "2026-12-07",
   "/questions": "2026-08-01",
-  "/rm-calculator": "2026-12-07",
+  "/rm-calculator": "2026-12-26",
   "/weight-checker": "2026-12-07",
   "/calorie-calculator": "2026-09-18",
   "/guide": "2026-07-04",
