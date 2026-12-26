@@ -39,10 +39,15 @@ export default function GearPage() {
     <main className="min-h-screen flex flex-col items-center px-4 py-8">
       <div className="max-w-md md:max-w-2xl w-full animate-slideUp space-y-6">
 
+        {/* アフィリエイト表記 */}
+        <p className="text-xs text-gray-600 bg-gray-100 rounded px-3 py-2 leading-relaxed">
+          【PR】このページの商品リンクは、Amazonアソシエイトのアフィリエイトリンクです。リンクから商品が購入されると、運営者が報酬を受け取ることがあります。
+        </p>
+
         {/* ヘッダー */}
         <div className="text-center">
           <h1 className="text-2xl font-bold text-gray-800">おすすめトレーニングギア</h1>
-          <p className="text-gray-500 text-sm mt-1">運営者が実際に使って選んだギア</p>
+          <p className="text-gray-500 text-sm mt-1">運営者が選んだトレーニングギア</p>
         </div>
 
         {/* プロフィール */}
@@ -79,11 +84,6 @@ export default function GearPage() {
             }
           />
         </div>
-
-        {/* アフィリエイト表記 */}
-        <p className="text-center text-xs text-gray-400 leading-relaxed px-2">
-          ※ 当ページのリンクはAmazonアソシエイト・プログラムによるアフィリエイトリンクを含みます。
-        </p>
 
         {/* CTA */}
         <div className="text-center space-y-3 pb-4">

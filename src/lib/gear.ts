@@ -6,6 +6,13 @@
 
 export const AFFILIATE_TAG = "sakutore-22";
 
+/**
+ * Statement required by the Amazon Associates Operating Agreement (article 5).
+ * Keep the wording as is. It must stay visible on the site (shown in the footer).
+ */
+export const AMAZON_ASSOCIATE_STATEMENT =
+  "Amazonのアソシエイトとして、サクトレは適格販売により収入を得ています。";
+
 export function amazonUrl(asin: string) {
   return `https://www.amazon.co.jp/dp/${asin}/?tag=${AFFILIATE_TAG}`;
 }

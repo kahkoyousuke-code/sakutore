@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AMAZON_ASSOCIATE_STATEMENT } from "@/lib/gear";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
@@ -34,10 +35,23 @@ export default function PrivacyPage() {
 
             <section>
               <h2 className="font-bold text-gray-800 mb-2">
+                アフィリエイト広告について
+              </h2>
+              <p>
+                当サービスは、Amazonアソシエイト・プログラムと、アフィリエイトサービス「A8.net」に参加しています。サイト内の商品・サービスのリンクから購入や申し込みがあると、運営者が報酬を受け取ることがあります。
+              </p>
+              <p className="mt-2">{AMAZON_ASSOCIATE_STATEMENT}</p>
+              <p className="mt-2">
+                リンクをクリックすると、Amazon、A8.net、リンク先の事業者が、成果の計測のためにCookieを使用することがあります。商品やサービスの内容・価格は、リンク先の公式サイトでご確認ください。
+              </p>
+            </section>
+
+            <section>
+              <h2 className="font-bold text-gray-800 mb-2">
                 Cookieの使用について
               </h2>
               <p>
-                当サービスでは、広告配信やアクセス解析のためにCookieを使用する場合があります。Cookieはブラウザの設定により無効にすることが可能ですが、一部の機能が正しく動作しなくなる場合があります。
+                当サービスでは、広告配信、アクセス解析、アフィリエイトの成果計測のためにCookieを使用する場合があります。Cookieはブラウザの設定で無効にできますが、一部の機能が正しく動作しなくなることがあります。
               </p>
             </section>
 

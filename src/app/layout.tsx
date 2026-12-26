@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Noto_Sans_JP } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
+import { AMAZON_ASSOCIATE_STATEMENT } from "@/lib/gear";
 import ServiceWorkerRegistration from "@/components/ServiceWorkerRegistration";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { AUTHOR, AUTHOR_SAME_AS } from "@/lib/author";
@@ -215,6 +216,7 @@ export default function RootLayout({
               利用規約
             </Link>
           </div>
+          <p className="mt-4 px-4 text-gray-600">{AMAZON_ASSOCIATE_STATEMENT}</p>
           <p className="mt-2">&copy; 2025-2026 サクトレ</p>
         </footer>
       </body>

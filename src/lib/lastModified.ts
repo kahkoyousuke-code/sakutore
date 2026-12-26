@@ -21,9 +21,9 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/calorie-calculator": "2026-09-18",
   "/guide": "2026-07-04",
   "/faq": "2026-07-04",
-  "/gear": "2026-09-26",
+  "/gear": "2026-12-26",
   "/about": "2026-08-09",
-  "/privacy": "2026-07-04",
+  "/privacy": "2026-12-26",
   "/terms": "2026-07-04",
 
   "/column/10years": "2026-11-12",
