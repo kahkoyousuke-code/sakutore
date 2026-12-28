@@ -199,7 +199,7 @@ export default function SetsAndRepsPage() {
                 <span className="font-bold">全セットで決めた回数ができたら、次のトレーニングで{WEIGHT_STEP_KG}kg（バーの片側{WEIGHT_STEP_KG / 2}kgずつ）上げます。</span>1セットでも回数が届かなかったら、次も同じ重さです。この「全セットそろったら上げる」というルールを守ると、上げるのが早すぎて挙がらなくなることも、遅すぎて伸びが止まることも減ります。
               </p>
               <p className="mt-2">
-                回数に数えるのは、<span className="font-bold">深さやバーの通り道がいつもと同じフォームでできた回だけ</span>です。フォームが崩れて挙げた回は数えません。ベンチプレスとスクワットは、セーフティバーを正しい高さに合わせるか、補助者（そばでバーを支えてくれる人）についてもらってから行ってください（高さの決め方は
+                回数に数えるのは、<span className="font-bold">深さやバーの通り道がいつもと同じフォームでできた回だけ</span>です。フォームが崩れて挙げた回は数えません（動画での確かめ方は「<Link href="/column/form-check-video" className="text-orange-600 font-bold underline">フォームを動画で確かめる方法</Link>」）。ベンチプレスとスクワットは、セーフティバーを正しい高さに合わせるか、補助者（そばでバーを支えてくれる人）についてもらってから行ってください（高さの決め方は
                 <Link href="/column/power-rack" className="text-orange-600 font-bold underline">
                   パワーラックの使い方
                 </Link>

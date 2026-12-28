@@ -302,6 +302,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "何kgからではなく、手首の反り方で決める。必要になる3つのサイン、買う前に握り方を見直す理由、巻く位置と締め方、使うのは重いセットだけにする理由。",
       },
       {
+        href: "/column/form-check-video",
+        title: "スクワット・ベンチプレス・デッドリフトのフォームを動画で確かめる方法｜撮る角度と見るところ",
+        description:
+          "スマホで真横から撮って、見るところを1〜2か所に絞る。種目ごとの撮る角度と動画で見るところ、カメラの置き場所とマナー、撮った動画の見方。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:
