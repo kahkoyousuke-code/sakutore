@@ -116,6 +116,8 @@ const config = {
     { kw: "休息", path: "/column/rest" },
     { kw: "回復", path: "/column/rest" },
     { kw: "睡眠", path: "/column/sleep" },
+    { kw: "病み上がり", path: "/column/after-illness" },
+    { kw: "風邪", path: "/column/after-illness" },
     { kw: "ストレッチ", path: "/column/stretch" },
     { kw: "順番", path: "/column/training-order" },
     { kw: "有酸素", path: "/column/muscle-vs-cardio-women" },

@@ -393,6 +393,21 @@ export const warmupSets = (workKg: number): WarmupSet[] => {
 };
 
 /**
+ * 病み上がりに重さを戻すときの、サクトレの基準（/column/after-illness）。
+ * pct は休む前に本番のセットで使っていた重さ（1RMではない）に対する割合。3回かけて上げ、4回目で元の重さに戻す。
+ * 医学的に決まった割合ではないので、記事では必ず「目安」と断って使うこと。
+ */
+export const RETURN_STEPS = [
+  { pct: 0.5, sets: "1〜2セット" },
+  { pct: 0.7, sets: "2セット" },
+  { pct: 0.85, sets: "いつもどおり" },
+] as const;
+
+/** 休む前の本番の重さ（kg）から、再開1〜3回目の重さ（プレートで組める重さ・バーより軽くはしない）を出す。 */
+export const returnWeights = (workKg: number) =>
+  RETURN_STEPS.map((s) => Math.max(BAR_KG, toPlate(workKg * s.pct)));
+
+/**
  * 1RMを実際に測るときの、サクトレの基準（/column/max-test）。
  * 基準は直近の「◯kgを◯回」から出した推定1RM（estimate1RM）。
  * 流れ：warmupSets(推定1RM) → 推定1RMの MAX_TEST_SINGLE_PCT で1回 → 挑戦を最大 MAX_ATTEMPT_PCTS.length + 1 本。

@@ -153,6 +153,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "超回復のメカニズム、オーバートレーニングのリスク、効果的な休息の取り方を解説します。",
       },
       {
+        href: "/column/after-illness",
+        title: "病み上がりの筋トレはいつから？再開の目安と重さの戻し方",
+        description:
+          "風邪やインフルエンザのあとに再開していいかの4つのチェックと、休む前の重さの半分から戻す早見表。運動せずに受診したほうがいいサインも。",
+      },
+      {
         href: "/column/sleep",
         title: "筋トレと睡眠の関係",
         description:

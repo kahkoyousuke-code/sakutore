@@ -65,7 +65,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/protein-guide": "2026-11-08",
   "/column/pullup-progression": "2026-12-07",
   "/column/pushup-pullup-average": "2026-12-07",
-  "/column/rest": "2026-12-02",
+  "/column/rest": "2026-12-29",
   "/column/sauna-bath": "2026-10-26",
   "/column/sets-and-reps": "2026-12-28",
   "/column/shoulder-training": "2026-10-29",
@@ -96,6 +96,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/bench-spotter": "2026-12-23",
   "/column/wrist-wrap": "2026-12-25",
   "/column/form-check-video": "2026-12-28",
+  "/column/after-illness": "2026-12-29",
 };
 
 /**
