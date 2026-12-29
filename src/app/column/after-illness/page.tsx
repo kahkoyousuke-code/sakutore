@@ -215,6 +215,15 @@ export default function AfterIllnessPage() {
               </p>
             </section>
 
+            <section className="bg-orange-50 border border-orange-100 rounded-xl p-4">
+              <p className="font-bold text-orange-600 mb-2">
+                筆者（筋トレ歴15年・フィジーク大会入賞）の場合
+              </p>
+              <p className="text-xs leading-relaxed">
+                この記事を書いている私も、同じ失敗をしました。熱が下がったのでトレーニングをしたら、また熱が出ました。「熱が下がった」と「治った」は別ものです。
+              </p>
+            </section>
+
             <section>
               <h2 className={H2}>よくある質問</h2>
               <h3 className={H3}>鼻水だけ残っています。筋トレしてもいいですか？</h3>
