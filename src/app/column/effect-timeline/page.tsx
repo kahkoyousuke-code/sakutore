@@ -348,7 +348,7 @@ export default function EffectTimelinePage() {
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">3.</span>
                   <p>
-                    <span className="font-bold">扱った重量と回数を毎回書く</span>：一番早く動く数字です。ここが3ヶ月伸びていないなら、負荷が足りていません。
+                    <span className="font-bold">扱った重量と回数を毎回書く</span>：一番早く動く数字です。ここが3ヶ月伸びていないなら、負荷が足りていません。BIG3は、記録を推定1RMに直すと伸びが見えやすくなります（「<Link href="/column/training-log" className="text-orange-600 font-bold underline">筋トレの記録は何を書く？</Link>」）。
                   </p>
                 </div>
               </div>

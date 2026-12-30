@@ -314,6 +314,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "スマホで真横から撮って、見るところを1〜2か所に絞る。種目ごとの撮る角度と、動画を止めたときに見るチェックの問い、カメラの高さと置き場所、撮った動画の見方。",
       },
       {
+        href: "/column/training-log",
+        title: "筋トレの記録は何を書く？BIG3は「重さ×回数」を推定1RMに直すと伸びが見える",
+        description:
+          "書くのは日付・種目・重さ・回数・セット数の5つ。重さだけ見ると上下するBIG3も、推定1RMに直して並べると伸びが分かる。記録例の表と換算の注意。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:
