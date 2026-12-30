@@ -146,6 +146,8 @@ const config = {
     { kw: "腕を太く", path: "/column/arm-training" },
     { kw: "二頭", path: "/column/arm-training" },
     { kw: "三頭", path: "/column/arm-training" },
+    { kw: "記録 つけ方", path: "/column/training-log" },
+    { kw: "筋トレ 記録", path: "/column/training-log" },
     { kw: "フォーム 撮影", path: "/column/form-check-video" },
     { kw: "フォームチェック", path: "/column/form-check-video" },
     { kw: "フォーム 動画", path: "/column/form-check-video" },

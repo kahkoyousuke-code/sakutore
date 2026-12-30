@@ -348,12 +348,12 @@ export default function EffectTimelinePage() {
                 <div className="flex items-start gap-2">
                   <span className="text-orange-500 font-bold">3.</span>
                   <p>
-                    <span className="font-bold">扱った重量と回数を毎回書く</span>：一番早く動く数字です。ここが3ヶ月伸びていないなら、負荷が足りていません。
+                    <span className="font-bold">扱った重量と回数を毎回書く</span>：一番早く動く数字です。ここが3ヶ月伸びていないなら、負荷が足りていません。BIG3は、記録を推定1RMに直すと伸びが見えやすくなります（「<Link href="/column/training-log" className="text-orange-600 font-bold underline">筋トレの記録は何を書く？</Link>」）。
                   </p>
                 </div>
               </div>
               <p className="mt-3">
-                サクトレでは、メニューの各種目に重量と回数をその場で記録できます。トレーニングした日はカレンダーに残るので、「今月何回やったか」も後から確認できます。ノートを別に用意しなくても3番目は自動でたまります。
+                サクトレでは、メニューの各種目に重量と回数をその場で入力できます。「今日のトレーニング完了！」を押した日はカレンダーに残るので、「今月何回やったか」も後から確認できます。過去の重量と回数を一覧で見返す機能はまだないので、3番目はノートやメモにも書き写しておくと比べやすくなります。
               </p>
             </section>
 
