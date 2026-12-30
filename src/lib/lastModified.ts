@@ -19,7 +19,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/rm-calculator": "2026-12-26",
   "/weight-checker": "2026-12-07",
   "/calorie-calculator": "2026-09-18",
-  "/guide": "2026-07-04",
+  "/guide": "2026-12-30",
   "/faq": "2026-07-04",
   "/gear": "2026-12-26",
   "/about": "2026-08-09",

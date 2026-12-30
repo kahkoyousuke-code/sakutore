@@ -315,7 +315,7 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
       },
       {
         href: "/column/training-log",
-        title: "筋トレの記録は何を書く？BIG3は「重さ×回数」を推定1RMに直すと伸びが見える",
+        title: "筋トレの記録のつけ方｜何を書く？BIG3は推定1RMに直すと伸びが分かる",
         description:
           "書くのは日付・種目・重さ・回数・セット数の5つ。重さだけ見ると上下するBIG3も、推定1RMに直して並べると伸びが分かる。記録例の表と換算の注意。",
       },
