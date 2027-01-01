@@ -51,7 +51,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/gym-beginner": "2026-11-23",
   "/column/hip-training": "2026-11-16",
   "/column/home-back": "2026-11-05",
-  "/column/leg-training": "2026-12-07",
+  "/column/leg-training": "2027-01-01",
   "/column/lifting-belt": "2026-12-25",
   "/column/metabolism": "2026-09-18",
   "/column/motivation": "2026-11-12",
@@ -97,6 +97,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/wrist-wrap": "2026-12-25",
   "/column/form-check-video": "2026-12-28",
   "/column/training-log": "2026-12-30",
+  "/column/squat-stance": "2027-01-01",
   "/column/after-illness": "2026-12-29",
 };
 
