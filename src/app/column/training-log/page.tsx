@@ -136,7 +136,7 @@ export default function TrainingLogPage() {
                   ▸ <span className="font-bold">余裕を残したセットは、推定1RMが低めに出る</span>：計算式は「その回数で限界が来た」場合を前提にしています。5×5のように、あと{SET_RESERVE_REPS}回できる余裕を残して終えたセットをそのまま換算すると、実力より低い値になります。今のレベルを確かめるときは、残した余裕の回数を足して換算します（例：80kgを5回挙げて、あと{SET_RESERVE_REPS}回できそうだった → 80kg×{5 + SET_RESERVE_REPS}回で換算）
                 </li>
                 <li>
-                  ▸ <span className="font-bold">比べるのは同じ条件どうし</span>：道具のあり・なしや、スクワットのしゃがむ深さが違う記録は混ぜません
+                  ▸ <span className="font-bold">比べるのは同じ条件どうし</span>：道具のあり・なしや、スクワットのしゃがむ深さ・足幅が違う記録は混ぜません
                 </li>
                 <li>
                   ▸ <span className="font-bold">毎回同じ位置のセットで比べる</span>：同じ日に何セットもやった場合は、毎回同じ位置のセット（5×5なら1セット目）を、その日の値にします。疲れてくる後半のセットと比べると、伸びが分かりにくくなります

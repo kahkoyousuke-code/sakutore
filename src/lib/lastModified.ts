@@ -96,7 +96,7 @@ export const PAGE_LAST_MODIFIED: Record<string, string> = {
   "/column/bench-spotter": "2026-12-23",
   "/column/wrist-wrap": "2026-12-25",
   "/column/form-check-video": "2026-12-28",
-  "/column/training-log": "2026-12-30",
+  "/column/training-log": "2027-01-01",
   "/column/squat-stance": "2027-01-01",
   "/column/after-illness": "2026-12-29",
 };
