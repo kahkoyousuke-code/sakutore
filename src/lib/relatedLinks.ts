@@ -65,6 +65,7 @@ const RELATED: Record<string, string[]> = {
   over40: ["women-40s-training", "back-pain", "frequency"],
   "personal-gym-cost": ["gym-beginner", "beginner-guide", "/questions"],
   plateau: ["sleep", "warmup-sets", "big3-accessory"],
+  "squat-stance": ["squat-weight-level", "leg-training", "warmup-sets"],
   "training-log": ["max-test", "pyramid-sets", "big3-total"],
   "form-check-video": ["warmup-sets", "squat-weight-level", "deadlift-sets"],
   "wrist-wrap": ["bench-spotter", "bench-press-average", "chest-training"],

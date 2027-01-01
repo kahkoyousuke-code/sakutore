@@ -320,6 +320,12 @@ export const COLUMN_CATEGORIES: { name: string; articles: ColumnArticle[] }[] = 
           "書くのは日付・種目・重さ・回数・セット数の5つ。重さだけ見ると上下するBIG3も、推定1RMに直して並べると伸びが分かる。記録例の表と換算の注意。",
       },
       {
+        href: "/column/squat-stance",
+        title: "スクワットの足幅とつま先の向きの決め方｜肩幅から始めて、しゃがんで合わせる3ステップ",
+        description:
+          "肩幅・つま先やや外から始めて、しゃがみながら合わせる。しゃがめない・かかとが浮く・膝が内に入るなど困りごと別の直し方と、決めた足幅を毎回そろえる理由。",
+      },
+      {
         href: "/column/sauna-bath",
         title: "筋トレ後のサウナ・お風呂はいい？入るタイミングと水風呂・アイスバスの注意点",
         description:
